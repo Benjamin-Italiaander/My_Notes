@@ -1,7 +1,7 @@
 ---
 title: "Esther Perel: What We Seek in Love"
 date: 2025-11-18
-description: "Esther Perel on the paradox of security and desire in long-term relationships, and how to live with it."
+description: "Esther Perel on the paradox of security and desire in long-term relationships, and how to overcome it."
 category: "relationships"
 translated_by_ai: true
 translated_from: "nl"
@@ -74,7 +74,7 @@ So according to Perel, boredom is not proof that the relationship is “broken�
 
 ## 💡 Her core idea
 
-A healthy long relationship has to tolerate paradoxes:
+A healthy long-term relationship has to tolerate paradoxes:
 
 * We want to feel safe
 * and we want to be surprised

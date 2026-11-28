@@ -1,5 +1,5 @@
 ---
-title: "YubiKey on Linux — Get started the safe way"
+title: "YubiKey on Linux — Get Started the Safe Way"
 date: 2025-09-01T12:30:21+01:00
 description: "A chapter-by-chapter guide to setting up and using a YubiKey from the Linux CLI (Debian/Ubuntu and Fedora)"
 draft: false

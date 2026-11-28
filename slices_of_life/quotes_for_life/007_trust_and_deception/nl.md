@@ -13,7 +13,7 @@ translated_from: "en"
 
 **Álvaro Obregón** (1880–1928), Mexicaans generaal, revolutionair leider en later president van Mexico, zei ooit:
 
-> *“Vrees niet de vijanden die u aanvallen, vrees de vrienden die u vleien.”*
+> *“Vrees niet de vijanden die je aanvallen, vrees de vrienden die je vleien.”*
 
 **Context:**
 

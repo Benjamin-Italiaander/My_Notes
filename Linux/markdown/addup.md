@@ -1,5 +1,5 @@
 ---
-title: "CSS addup for alert boxes"
+title: "CSS add-on for alert boxes"
 date: 2022-09-09
 description: "The CSS I added to easy-pandoc-templates to support coloured alert boxes."
 author:

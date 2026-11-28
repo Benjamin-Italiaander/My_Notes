@@ -6,7 +6,7 @@ description: "The main components of Bareos and the bconsole commands I use to r
 
 *🇳🇱 [Lees deze pagina in het Nederlands](bearos-start-point_nl.md)*
 
-# The first basics of Bareos
+# The basics of Bareos
 
 ## Main components of Bareos
 Bareos is made up of the following major components or services:
@@ -28,7 +28,7 @@ It is specific to the operating system on which it runs and is responsible for p
 The Bareos File Daemon is also responsible for the file system dependent part of restoring the file attributes and data during a recovery operation. This program runs as a daemon on the machine to be backed up.
 
 ### Bareos Storage Daemon
-The Storage daemon, sometimes referred to as the SD, is the code that writes the attributes and data to a storage Volume (usually a tape or disk). The Bareos Storage Daemon is responsible, at the Bareos Director request, for accepting data from a Bareos File Daemon and storing the file attributes and data to the physical backup media or volumes. In the case of a restore request, it is responsible for finding the data and sending it to the Bareos File Daemon.
+The Storage daemon, sometimes referred to as the SD, is the code that writes the attributes and data to a storage Volume (usually a tape or disk). The Bareos Storage Daemon is responsible, at the request of the Bareos Director, for accepting data from a Bareos File Daemon and storing the file attributes and data to the physical backup media or volumes. In the case of a restore request, it is responsible for finding the data and sending it to the Bareos File Daemon.
 There can be multiple Bareos Storage Daemons in your environment, all controlled by the same Bareos Director.
 The Storage service runs as a daemon on the machine that has the backup device (such as a tape drive).
 

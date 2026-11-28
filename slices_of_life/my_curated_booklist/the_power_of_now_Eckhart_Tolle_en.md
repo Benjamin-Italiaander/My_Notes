@@ -100,7 +100,7 @@ That stillness is not empty — it is the place where clarity, love and intuitio
 ## 7. 🔄 **Recognising the pain-body**
 
 The pain-body is a collection of old emotions and pain that is activated from time to time.
-By observing it consciously, it loses its power.
+When you observe it consciously, it loses its power.
 
 **Essence:**
 

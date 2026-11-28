@@ -94,7 +94,7 @@ fetchmail: This could mean that the root CA's signing certificate is not in the 
 fetchmail: OpenSSL reported: error:0A000086:SSL routines::certificate verify failed
 ```
 
-Dit bleek dus een Let's Encrypt-kwestie te zijn. Je lost het op door het rootcertificaat in de nieuwe SSL-map van fetchmail op te slaan:
+Dit bleek een Let's Encrypt-kwestie te zijn. Je lost het op door het rootcertificaat in de nieuwe SSL-map van fetchmail op te slaan:
 
 ```bash
 cd ~/.fetchmail/ssl

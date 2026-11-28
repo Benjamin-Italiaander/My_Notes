@@ -8,7 +8,7 @@ aliases: ["/slices_of_life/reminders/NL/NL_whats_behind_the_emotions/"]
 
 # Echte gevoelens versus afweerreacties
 
-Het verschil tussen **echte gevoelens** en **afweerreacties** die ontstaan vanuit een oude pijn.
+Het verschil tussen **echte gevoelens** en **afweerreacties** die voortkomen uit oude pijn.
 
 ## 🌱 1. **Basisemoties (echte gevoelens)**
 Dit zijn de *oorspronkelijke, zuivere emoties* die bij een kind horen en die in het heden opnieuw getriggerd kunnen worden:
@@ -31,7 +31,7 @@ Deze emoties zijn *echt*, maar vaak te pijnlijk om bewust te voelen — vooral a
 
 # 🔥 2. **Oerpijn (de oude, opgeslagen pijn)**
 
-Diepe, oude kindgevoelens worden in het heden weer geactiveerd.
+Diepe, oude gevoelens uit de kindertijd worden in het heden weer geactiveerd.
 Deze oerpijn bestaat meestal uit een mix van:
 
 * **verlatenheid**
@@ -58,7 +58,7 @@ Geen echte angst, maar een angst die overdreven groot voelt.
 Dit dient als afleiding van de oerpijn.
 
 ### **❌ Verdovingsreacties (afstand)**
-Bijv.: afgesloten voelen, kilheid, rationaliseren, of niets meer voelen.
+Bijvoorbeeld: je afgesloten voelen, kilheid, rationaliseren, of niets meer voelen.
 Dit voorkomt dat de echte pijn naar boven komt.
 
 ---
@@ -132,7 +132,7 @@ Oerpijn bestaat vaak uit:
 
 Wanneer deze oude pijn wordt aangeraakt, reageert ons lichaam alsof het opnieuw gebeurt.
 Dat kan verwarrend voelen.
-Maar juist in dit herkennen ligt de mogelijkheid tot heling.
+Maar juist in het herkennen ervan ligt de mogelijkheid tot heling.
 
 ---
 

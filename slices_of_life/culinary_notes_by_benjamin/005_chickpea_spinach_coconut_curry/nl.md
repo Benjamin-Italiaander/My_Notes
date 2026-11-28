@@ -8,7 +8,7 @@ category: "main"
 
 # 🥥🌿 Kikkererwten & Spinazie Kokoscurry
 
-voor 4 personen
+Voor 4 personen
 
 ![Kikkererwten & Spinazie Kokoscurry](photo.png)
 
@@ -33,7 +33,7 @@ voor 4 personen
 ## 🍳 Bereidingswijze:
 
 1. **Fruit de aromaten**  
-   Verhit olijfolie in een grote pan op middelhoog vuur. Voeg de ui toe en bak 4–5 minuten tot deze glazig is.
+   Verhit olijfolie in een grote pan op middelhoog vuur. Voeg de ui toe en bak 4–5 minuten tot hij zacht en glazig is.
 
 2. **Voeg knoflook, gember en kerrie toe**  
    Bak 1 minuut tot het mengsel geurig is.

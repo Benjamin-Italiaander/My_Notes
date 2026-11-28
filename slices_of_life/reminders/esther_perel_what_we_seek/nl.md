@@ -123,7 +123,7 @@ Heel concreet:
 
 Niet alleen samen Netflixen.
 
-* Wekelijks moment waarin je echt praat
+* Een wekelijks moment waarop je echt praat
 * Elkaar vragen: “Wat leeft er bij je?”
 * Kleine rituelen (zondagwandeling, samen koken, etc.)
 
@@ -147,7 +147,7 @@ Je partner hoeft niet je hele binnenwereld te bezitten om je lief te hebben.
 
 ## 3️⃣ Zie je partner in een andere context
 
-Perel zegt: verlangen komt vaak terug wanneer je je partner ziet in hun eigen element.
+Perel zegt: verlangen komt vaak terug wanneer je je partner ziet in zijn/haar eigen element.
 
 Dus:
 
@@ -179,7 +179,7 @@ Nieuwsgierigheid = levendigheid.
 
 ## 5️⃣ Stop met verwachten dat één persoon alles moet zijn
 
-Moderne relaties verwachten:
+In moderne relaties verwachten we dat een partner dit allemaal is:
 
 * beste vriend
 * therapeut
@@ -192,7 +192,7 @@ Dat is veel.
 Soms mag de spanning ook uit andere bronnen komen:
 vrienden, werk, projecten, creativiteit.
 
-Dat haalt druk van de relatie.
+Dat haalt de druk van de relatie.
 
 ---
 
@@ -214,5 +214,5 @@ En kijk wat daar anders was:
 
 En misschien nog belangrijker:
 Verveling is soms niet het einde van liefde.
-Het is een uitnodiging tot evolutie.
+Het is een uitnodiging om te groeien.
 

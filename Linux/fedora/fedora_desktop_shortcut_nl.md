@@ -1,7 +1,7 @@
 ---
 title: "Sneltoetsen op het Fedora-bureaublad"
 date: 2025-11-18
-description: "Sneltoetsen om vensters tussen werkbladen te verplaatsen op het Fedora (GNOME)-bureaublad."
+description: "Sneltoetsen om vensters tussen werkbladen te verplaatsen op het Fedora-bureaublad (GNOME)."
 translated_by_ai: true
 translated_from: "en"
 original: "fedora_desktop_shortcut.MD"

@@ -1,7 +1,7 @@
 ---
 title: "YubiKey 6 — Versleutelen met age (PIV)"
 date: 2025-11-18
-description: "Versleutel bestanden met age met sleutels op de PIV-toepassing van de YubiKey, en waarom dat niet post-quantumveilig is."
+description: "Versleutel bestanden met age met sleutels op de PIV-toepassing van de YubiKey."
 translated_by_ai: true
 translated_from: "en"
 original: "06_age_piv.md"

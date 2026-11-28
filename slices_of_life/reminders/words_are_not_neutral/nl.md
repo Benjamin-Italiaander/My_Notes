@@ -68,7 +68,7 @@ Het wordt tegenwoordig gebruikt alsof het een neutrale beschrijving is, terwijl 
 
 Juist in **Judea en Samaria** doet dat beeld de geschiedenis tekort.
 
-Joden woonden daar niet pas sinds 1967. Lang vóór de stichting van de staat Israël bestonden Joodse gemeenschappen in onder meer **Hebron, Gush Etzion en Neve Yaakov** en andere plaatsen.
+Joden woonden daar niet pas sinds 1967. Lang vóór de stichting van de staat Israël bestonden Joodse gemeenschappen in onder meer **Hebron, Gush Etzion en Neve Yaakov**.
 
 Tijdens en rond de oorlog van 1948 verdwenen die gemeenschappen uit het gebied dat onder Jordaanse heerschappij kwam. Gush Etzion werd veroverd en zijn Joodse dorpen werden vernietigd. De Joodse bevolking van de Oude Stad van Jeruzalem werd verdreven.
 

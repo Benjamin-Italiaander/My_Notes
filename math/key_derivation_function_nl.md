@@ -1,7 +1,7 @@
 ---
 title: "Key Derivation Function"
 date: 2016-10-28
-description: "Key Derivation Function uitgelegd in het nederlands"
+description: "Key Derivation Function uitgelegd in het Nederlands"
 math: true
 ---
 
@@ -100,7 +100,7 @@ Door verschillende contextwaarden te gebruiken, kunnen sleutels onafhankelijk va
 
 ---
 
-## 3. Key Stretching en Key Strengthening
+## 3. Key stretching en key strengthening
 
 Menselijke wachtwoorden bevatten doorgaans onvoldoende entropie om rechtstreeks als sterke cryptografische sleutel te dienen.
 
@@ -151,7 +151,7 @@ Hierdoor worden grootschalige brute-forceaanvallen duurder.
 
 ---
 
-## 4. Het gebruik van een Salt
+## 4. Het gebruik van een salt
 
 Een **salt** is een willekeurige waarde die wordt toegevoegd aan het proces waarmee een wachtwoord wordt verwerkt.
 
@@ -189,7 +189,7 @@ Hoewel beide gebruikers hetzelfde wachtwoord hebben, verschillen de resultaten.
 ### Eigenschappen van een salt
 
 - Een salt moet voldoende willekeurig zijn.
-- Voor iedere wachtwoordregistratie wordt een nieuwe salt gegenereerd.
+- Voor ieder opgeslagen wachtwoord wordt een nieuwe salt gegenereerd.
 - Een salt hoeft niet geheim te blijven.
 - Een salt kan samen met de afgeleide waarde worden opgeslagen.
 - Een salt beperkt de bruikbaarheid van vooraf berekende tabellen, zoals rainbow tables.
@@ -271,7 +271,7 @@ PBKDF2(
 
 PBKDF2 is voornamelijk rekenintensief en vereist relatief weinig geheugen.
 
-Hierdoor kunnen gespecialiseerde GPU's en andere hardware veel berekeningen parallel uitvoeren.
+Hierdoor kunnen GPU's en andere gespecialiseerde hardware veel berekeningen parallel uitvoeren.
 
 Moderne geheugenintensieve algoritmen zoals Argon2id bieden doorgaans betere mogelijkheden om dergelijke aanvallen duurder te maken.
 

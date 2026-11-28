@@ -1,7 +1,7 @@
 ---
 title: "YubiKey 5 — OpenPGP: GPG en SSH"
 date: 2025-11-18
-description: "Maak GPG-sleutels, zet de subsleutels op je YubiKey en gebruik ze voor ondertekenen, versleutelen en SSH via gpg-agent."
+description: "Maak GPG-sleutels, zet de subsleutels op je YubiKey en gebruik ze voor ondertekenen, versleutelen en SSH."
 translated_by_ai: true
 translated_from: "en"
 original: "05_openpgp_gpg_ssh.md"
@@ -249,7 +249,7 @@ ssh-add -L          # → ssh-ed25519 AAAA... cardno:XXXXXXXX
 gpg --export-ssh-key <KEYID> > ~/.ssh/yubikey-gpg.pub
 ```
 
-### Zet hem op de server
+### Op de server zetten
 
 ```bash
 ssh-copy-id -f -i ~/.ssh/yubikey-gpg.pub user@server

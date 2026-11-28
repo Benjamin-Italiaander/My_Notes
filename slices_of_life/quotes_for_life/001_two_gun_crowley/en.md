@@ -14,7 +14,7 @@ Before he was caught, **Francis “Two Gun” Crowley** left this note on a piec
 > Under my coat is a weary heart — but a kind one,
 > one that would do nobody any harm.”*
 
-Crowley was later sentenced to death by the electric chair.
+Crowley was later sentenced to die in the electric chair.
 When he arrived at the death house in **Sing Sing Prison**, the guards told him what awaited him.
 
 > **They told him:**

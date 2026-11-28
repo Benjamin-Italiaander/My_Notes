@@ -276,7 +276,7 @@ PBKDF2(
 
 PBKDF2 is primarily computationally intensive and requires relatively little memory.
 
-As a result, specialized GPUs and other hardware can execute many calculations in parallel.
+As a result, GPUs and other specialized hardware can execute many calculations in parallel.
 
 Modern memory-hard algorithms such as Argon2id generally provide stronger resistance to large-scale parallel password guessing attacks.
 

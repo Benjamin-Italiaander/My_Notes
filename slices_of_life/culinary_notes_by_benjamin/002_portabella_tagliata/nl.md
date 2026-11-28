@@ -6,7 +6,7 @@ emoji: "🌿"
 category: "main"
 ---
 
-# 🌿 Portabella Aardappelen pastinaak Tagliata (Vegetarische Stijl)
+# 🌿 Portabella Tagliata (Vegetarisch, Italiaanse Stijl)
 
 ![Portabella Tagliata](photo.png)
 
@@ -46,18 +46,18 @@ category: "main"
 1. **Maak de marinade:**  
    Pel de knoflook. Rasp de schil van de limoen en pers het sap uit. Meng in een kom: olijfolie, tamari, uitgeperste knoflook, limoensap, zout en chilipeper.
 
-2. **Marineer de portabella:**  
-   Veeg de portabella’s schoon en snijd in dikke plakken. Wentel door de marinade of bestrijk met een kwastje. Laat intrekken terwijl je de rest voorbereidt.
+2. **Marineer de portabella’s:**  
+   Veeg de portabella’s schoon en snijd ze in dikke plakken. Wentel door de marinade of bestrijk met een kwastje. Laat intrekken terwijl je de rest voorbereidt.
 
 3. **Maak de puree:**  
-   Breng een pan met gezouten water aan de kook. Schil of was de aardappelen en pastinaak, snijd in gelijke stukken. Kook 20 min gaar, giet af (bewaar kookvocht). Stamp met wat kookvocht tot een smeuïge puree. Breng op smaak met zout en peper.  
+   Breng een pan met gezouten water aan de kook. Schil of was de aardappelen en pastinaak en snijd ze in gelijke stukken. Kook ze in 20 min gaar en giet af (bewaar wat kookvocht). Stamp met wat kookvocht tot een smeuïge puree. Breng op smaak met zout en peper.  
    💡 *Tip:* Voeg een scheutje olijfolie toe voor extra romigheid zonder zuivel.
 
 4. **Bak de groenten:**  
-   Pel de ui en snijd in halve ringen. Snijd de bosui in staafjes. Verhit olie in een pan (of 2) en bak de portabella’s met ui en bosui bruin op middelhoog vuur. Blus af met overgebleven marinade.
+   Pel de uien en snijd ze in halve ringen. Snijd de bosui in staafjes. Verhit olie in een pan (of 2) en bak de portabella’s met ui en bosui bruin op middelhoog vuur. Blus af met de overgebleven marinade.
 
 5. **Serveren:**  
-   Verdeel de puree over borden. Leg er een handje rucola op. Schep de gebakken portabella en jus er royaal overheen.
+   Verdeel de puree over borden. Leg er een handje rucola op. Schep de gebakken portabella’s en de jus er royaal overheen.
 
 ---
 

@@ -72,7 +72,7 @@ mogrify -format jpg *.psd
 
 ### Heads Up
 
-If your `.psd` files have multiple layers, `mogrify` might create multiple output versions (`-0`, `-1`, etc.) for each layer.
+If your `.psd` files have multiple layers, `mogrify` might create a separate output file for each layer (`-0`, `-1`, etc.).
 
 ## Using `mogrify` with Additional Options
 

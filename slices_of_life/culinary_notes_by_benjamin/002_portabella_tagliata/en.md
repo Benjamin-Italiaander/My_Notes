@@ -28,7 +28,7 @@ category: "main"
 - 2 garlic cloves *(Irjimpa SL Demeter)*
 - 1 lime, juice and zest *(Fairtrasa)*
 - 6 portabella mushrooms *(’t Paddestoelenrijk)*
-- 1000 g salty potatoes *(Waddengebied)*
+- 1000 g saline-grown potatoes *(Waddengebied)*
 - 800 g parsnips *(de eerste)*
 - 3 red onions *(TVA Organics)*
 - 1 bunch spring onions *(Biolatina)*
@@ -47,7 +47,7 @@ category: "main"
    Peel the garlic. Zest and juice the lime. In a bowl, mix the olive oil, tamari (or soy sauce), pressed garlic, lime juice, salt, and chili pepper.
 
 2. **Prepare the portabellas:**  
-   Gently wipe the portabellas clean and slice into thick strips. Coat them in the marinade or brush them generously. Let sit to absorb flavor.
+   Gently wipe the portabellas clean and slice into thick strips. Coat them in the marinade or brush them generously. Let them absorb the flavor while you prepare the rest.
 
 3. **Make the mash:**  
    Bring a pot of salted water to a boil. Wash or peel the potatoes and parsnips, and cut into equal-sized pieces. Boil for 20 minutes until tender. Drain, reserving some cooking water. Mash with a splash of the water to achieve a creamy texture. Season with salt and pepper.  

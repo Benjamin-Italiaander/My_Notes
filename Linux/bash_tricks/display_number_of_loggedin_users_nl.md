@@ -17,7 +17,7 @@ Bijhouden hoeveel gebruikers op een systeem zijn ingelogd kan heel handig zijn. 
 who -q | grep "users=" | sed 's/# users=//g'
 ```
 
-Wil je het aantal doorlopend en live zien, stuur het dan door `watch`:
+Wil je het aantal doorlopend en live zien, voer het dan uit met `watch`:
 
 ```bash
 watch "who -q | grep 'users=' | sed 's/# users=//g'"

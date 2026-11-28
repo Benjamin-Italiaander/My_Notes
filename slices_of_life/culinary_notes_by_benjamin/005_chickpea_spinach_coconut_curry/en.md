@@ -45,7 +45,7 @@ Serves 4
    Stir in the chickpeas and cook for 10 minutes. Add spinach during the last 2–3 minutes and let it wilt.
 
 5. **Season and finish**  
-   Add salt and pepper to taste. Squeeze lemon juice for brightness, if using.
+   Add salt and pepper to taste. Squeeze in the lemon juice for brightness, if using.
 
 6. **Serve**  
    Spoon over rice or scoop up with warm naan. Garnish with cilantro if desired.
@@ -62,7 +62,7 @@ Serves 4
 - Iron: 30% DV  
 - Vitamin A: 80% DV  
 
-> *Note: Based on typical ingredients, actual values may vary.*
+> *Note: Based on typical ingredients; actual values may vary.*
 
 ---
 

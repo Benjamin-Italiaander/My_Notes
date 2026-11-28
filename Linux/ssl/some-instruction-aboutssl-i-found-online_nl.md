@@ -159,7 +159,7 @@ Of het onderwerp een CA is, en eventueel de maximale lengte van certificeringske
 Stel dat we een ondertekend certificaat nodig hebben voor een HTTPS-server.
 Dan hebben we een certificaat nodig voor het domein (of de domeinen) waarop de server bereikbaar is.
 
-We hebben een certificaat nodig dat de browser kan controleren, zodat hij de gebruiker kan vertellen dat hij bij de juiste servers is van het domein dat hij intypte, en dat er een veilige verbinding is.
+We hebben een certificaat nodig dat de browser kan controleren, zodat de gebruiker te zien krijgt dat hij bij de juiste servers is van het domein dat hij heeft ingetypt, en dat er een veilige verbinding is.
 
 Browsers gebruiken een certificaatopslag met een lijst van CA's. Om die te bekijken ga je naar de instellingen van je browser en zoek je het onderdeel Certificaten, misschien onder Beveiliging of Geavanceerd; daar zit meestal een soort certificaatbeheer.
 
@@ -191,7 +191,7 @@ De meeste OpenSSL-tools werken met de parameters `-in` en `-out`. Meestal kun je
 
 ### Sleutels en een Certificate Signing Request (CSR) maken
 
-Maak een RSA-sleutel voor de CA:
+Maak een RSA-sleutel voor het onderwerp:
 ```
 $ openssl genrsa -out example.org.key 2048
 Generating RSA private key, 2048 bit long modulus
@@ -432,7 +432,7 @@ Een CA kan deze velden nog steeds verwijderen of overschrijven bij het uitgeven 
 
 Nu spelen we zelf de CA.
 
-Maak een sleutel aan (voor de CA). Dat gaat op dezelfde manier als voor ons onderwerp.
+Maak een sleutel voor de CA. Dat gaat op dezelfde manier als voor ons onderwerp.
 
 ```
 $ openssl genrsa -out ca.key 2048
@@ -534,7 +534,7 @@ Dus opende ik de instellingen van mijn browser en voegde het CA-certificaat toe 
 
 ![](https://i.cloudup.com/OhL6UKbvkM.png)
 
-Nou ja... De browser geeft geen waarschuwing meer. Maar hij toont niet het groene icoontje dat je waarschijnlijk gewend bent
+Nou ja... De browser geeft geen waarschuwing meer. Maar hij toont niet het groene icoontje dat je waarschijnlijk gewend bent.
 
 ![](https://i.cloudup.com/tpp1u2bPAr.png)
 

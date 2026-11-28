@@ -8,14 +8,14 @@ description: "Wat een neoliberale samenleving is, waar het vandaan komt en wat v
 
 Een neoliberale samenleving is een maatschappij waarin veel nadruk ligt op **vrije marktwerking, concurrentie en individuele verantwoordelijkheid**. Het idee is dat bedrijven en markten vaak efficiënter werken dan de overheid.
 
-Kort gezegd zegt neoliberalisme ongeveer:
+Kort gezegd stelt neoliberalisme ongeveer:
 
 * de overheid moet zich minder bemoeien met economie en bedrijven
 * meer dingen mogen geprivatiseerd worden
 * concurrentie zorgt voor betere prijzen en innovatie
 * mensen zijn grotendeels zelf verantwoordelijk voor hun succes
 
-Bekende onderwerpen die vaak met neoliberalisme worden verbonden:
+Bekende onderwerpen die vaak met neoliberalisme in verband worden gebracht:
 
 * privatisering van zorg, energie of openbaar vervoer
 * flexibilisering van arbeid

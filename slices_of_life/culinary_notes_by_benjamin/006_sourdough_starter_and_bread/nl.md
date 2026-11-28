@@ -7,11 +7,11 @@ category: "bread"
 ---
 
 # Zuurdesembrood
-Voor zuurdesembrood heb je een starter nodig, je kan altijd een stukje starter van iemand die er een heeft overnemen, een cultuur die al langer bestaat is sterker en makkelijker te onderhouden, maar je kan ook een eigen starter maken, het proces daarvoor heb ik hieronder beknopt uitgelegd:
+Voor zuurdesembrood heb je een starter nodig. Je kunt altijd een stukje starter overnemen van iemand die er een heeft; een cultuur die al langer bestaat, is sterker en makkelijker te onderhouden. Maar je kunt ook zelf een starter maken. Het proces daarvoor leg ik hieronder beknopt uit:
 
 ---
 
-# Home made zuurdesemstarter in 1 week
+# Zelfgemaakte zuurdesemstarter in 1 week
 
 **Maak je eigen natuurlijke rijsmiddel met slechts meel, water en tijd.**
 
@@ -20,7 +20,7 @@ Voor zuurdesembrood heb je een starter nodig, je kan altijd een stukje starter v
 * Biologisch volkoren roggemeel
 * Biologisch tarwemeel en tarwebloem (mix 1:3)
 * Water (±35°C)
-* Schone glazen pot & lepel
+* Een schone glazen pot & lepel
 
 ---
 
@@ -30,11 +30,11 @@ Meng 50 g roggemeel met 50 g water. Roer glad, dek losjes af met een doek en zet
 
 ## Dag 2 – Rust
 
-Laat staan, controleer op eerste belletjes.
+Laat staan en kijk of de eerste belletjes verschijnen.
 
 ## Dag 3 – Eerste voeding
 
-Houd 20 g starter over, voeg 40 g water en 40 g bloem/meel-mix toe. Meng goed. Zet warm, markeer het niveau met een elastiekje.
+Houd 20 g starter over, voeg 40 g water en 40 g bloem/meel-mix toe. Meng goed. Zet warm weg en markeer het niveau met een elastiekje.
 
 ## Dag 4–7 – Dagelijks voeden
 
@@ -47,7 +47,7 @@ De starter wordt steeds actiever en luchtiger.
 ## Dag 8 – Klaar!
 
 Je starter is levendig, ruikt friszuur en verdubbelt in volume: klaar voor gebruik.
-Bewaar in de koelkast als je niet bakt; voed 1x per week om hem actief te houden.
+Bewaar hem in de koelkast als je niet bakt; voed hem 1x per week om hem actief te houden.
 
 ---
 
@@ -74,7 +74,7 @@ Meng 300 gram water van ca. 45 graden met 350 gram tarwebloem en 100 gram volkor
 ### 2.
 
 Meng de actieve starter door het deeg tot deze helemaal is opgenomen, kneed zo’n 3 minuten en voeg dan het zout toe. Kneed minimaal 3 minuten door.
-Check of je een vlies kan trekken van het deeg: als je een stukje zover kan uitrekken dat er licht doorheen valt zonder dat het scheurt, dan is het goed, zo niet, kneed nog een paar minuten door.
+Check of je een vlies van het deeg kunt trekken: als je een stukje zo ver kunt uitrekken dat er licht doorheen valt zonder dat het scheurt, dan is het goed; zo niet, kneed dan nog een paar minuten door.
 Maak af en toe je handen nat tegen het plakken.
 
 ### 3.
@@ -111,7 +111,7 @@ Leg het deeg met de bovenkant naar onderen in een rijsmandje en bewaar minimaal 
 
 ### 8.
 
-Verwarm de oven mét gietijzeren pan of Dutch oven naar 240°C.
+Verwarm de oven mét gietijzeren pan of Dutch oven voor op 240°C.
 
 ### 9.
 
@@ -125,7 +125,7 @@ Deksel erop, pan terug in de oven. Bak 15 minuten.
 ### 11.
 
 Neem de pan uit de oven, verlaag de temperatuur naar 200°C en haal het brood uit de pan.
-Zet op een rooster en bak nog 15–20 minuten goudbruin en gaar.
+Zet het op een rooster en bak het nog 15–20 minuten goudbruin en gaar.
 
 ### 12.
 

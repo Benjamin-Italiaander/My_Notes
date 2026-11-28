@@ -21,13 +21,13 @@ category: "bowls"
 ---
 
 ## 🧠 Interessant Weetje
-**Quinoa** is één van de weinige plantaardige voedingsmiddelen die alle negen essentiële aminozuren bevat. Het is dus een **volwaardige eiwitbron**, ideaal voor veganisten.
+**Quinoa** is een van de weinige plantaardige voedingsmiddelen die alle negen essentiële aminozuren bevat. Het is dus een **volwaardige eiwitbron**, ideaal voor veganisten.
 
 ---
 
 ## 🥗 Ingrediënten
 
-- 1 kop quinoa (ongekookt)
+- 1 kopje quinoa (ongekookt)
 - 2 blikken kikkererwten (400 g elk), afgespoeld en uitgelekt
 - 1 grote avocado, in plakjes
 - 2 kopjes spinazie of boerenkool, grof gehakt
@@ -46,7 +46,7 @@ category: "bowls"
 ## 🔪 Instructies
 
 1. **Kook de quinoa:**  
-   Spoel de quinoa goed af. Kook met 2 kopjes water in een pan. Breng aan de kook, zet dan het vuur lager, dek af en laat 15 minuten sudderen. Roer los met een vork.  
+   Spoel de quinoa goed af. Doe ze met 2 kopjes water in een pan. Breng aan de kook, zet dan het vuur lager, dek af en laat 15 minuten sudderen. Roer los met een vork.  
    💡 *Tip:* Kook quinoa in groentebouillon voor extra smaak.
 
 2. **Bak de kikkererwten:**  
@@ -60,7 +60,7 @@ category: "bowls"
    Verdeel de quinoa over 4 kommen. Voeg de kikkererwten, bladgroenten, paprika, komkommer en avocado toe.
 
 5. **Werk af met dressing en toppings.**  
-   Druppel de tahindressing erover en strooi optionele toppings eroverheen.
+   Druppel de tahindressing erover en strooi er naar wens de toppings over.
 
 ---
 

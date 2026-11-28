@@ -17,7 +17,7 @@ Voordat hij werd gepakt, liet **Francis “Two Gun” Crowley** dit briefje acht
 > Onder mijn jas klopt een vermoeid hart — maar wel een goed hart,
 > een hart dat niemand kwaad zou doen.”*
 
-Crowley werd later ter dood veroordeeld op de elektrische stoel.
+Crowley werd later veroordeeld tot de elektrische stoel.
 Toen hij aankwam in het dodenhuis van de **Sing Sing-gevangenis**, vertelden de bewakers hem wat hem te wachten stond.
 
 > **Zij zeiden:**

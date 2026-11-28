@@ -1,7 +1,7 @@
 ---
 title: "YubiKey 3 — TOTP-codes (OATH)"
 date: 2025-11-18
-description: "Bewaar authenticatorcodes (TOTP) op je YubiKey en haal ze op in de terminal, het klembord of een rofi-menu."
+description: "Bewaar authenticatorcodes (TOTP) op je YubiKey en haal ze op via de CLI of een rofi-menu."
 translated_by_ai: true
 translated_from: "en"
 original: "03_totp_oath.md"
@@ -83,7 +83,7 @@ ykman oath accounts code github        # matching accounts (partial name is fine
 
 ---
 
-## 3.4 Handige snelkoppelingen
+## 3.4 Handige hulpjes
 
 ### Een code naar het klembord kopiëren
 

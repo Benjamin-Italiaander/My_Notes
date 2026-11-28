@@ -23,7 +23,7 @@ keywords: quiz
    - 52
    - 60
 
-4. **Welke groente kan je vormen met de letters PIER?**
+4. **Welke groente kun je vormen met de letters PIER?**
 
 5. **Wat is een TOMAHAWK?**
    - Een strijdbijl van de indianen

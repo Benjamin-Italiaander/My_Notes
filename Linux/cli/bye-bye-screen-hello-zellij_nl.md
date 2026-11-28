@@ -11,7 +11,7 @@ original: "bye-bye-screen-hello-zellij.md"
 
 # [Zellij](https://zellij.dev/) is een prima alternatief voor screen!
 
-Ik kwam onlangs Zellij tegen, een hele fijne vervanger voor terminal-multiplexers zoals tmux en screen. Ik was meteen fan!
+Ik kwam onlangs Zellij tegen, een heel fijne vervanger voor terminal-multiplexers zoals tmux en screen. Ik was meteen fan!
 
 [Zellij vind je hier](https://zellij.dev/). Het zit nog niet in de pakketbronnen van elke distributie, maar je kunt het makkelijk vanuit de broncode bouwen, of de binary downloaden en naar een map in je `PATH` kopiëren, zoals `/usr/local/bin`.
 

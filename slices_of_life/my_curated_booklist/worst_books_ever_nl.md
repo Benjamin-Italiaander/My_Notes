@@ -1,7 +1,7 @@
 ---
-title: "Slechtste boek ooit"
+title: "Slechtste boeken ooit geschreven"
 date: 2024-03-24
-description: "Een nog te bouwen lijst met boeken die ik niet zou aanraden"
+description: "Een lijst in wording met boeken die ik niet zou aanraden"
 draft: false
 original: "worst_books_ever_en.md"
 translated_by_ai: true
@@ -23,7 +23,7 @@ Waarom beschouw ik dit boek als gevaarlijk?
 
 Omdat het mensen aanmoedigt om belachelijk vroeg op te staan, soms al om vijf of zes uur 's ochtends, alsof het opofferen van slaap een magische formule is voor succes, geluk en persoonlijke groei.
 
-**mensen hebben slaap nodig. Mensen hebben rust nodig. En slaapgebrek is geen weg naar zelfverbetering.**
+Maar hier zit het probleem: **mensen hebben slaap nodig. Mensen hebben rust nodig. En slaapgebrek is geen weg naar zelfverbetering.**
 
 Wat dit boek bijzonder verontrustend maakt, is de doelgroep. Mensen die zelfhulpboeken lezen, zijn vaak op zoek naar iets meer in hun leven. Misschien zijn ze ongelukkig, uitgeput, worstelen ze ergens mee of hopen ze simpelweg een betere versie van zichzelf te worden.
 
@@ -41,7 +41,7 @@ Natuurlijk is om vijf uur 's ochtends opstaan op zichzelf niet gevaarlijk. Als j
 
 Wat mij misschien nog wel het meest stoort, is de onderliggende boodschap: dat we nóg meer productiviteit uit onszelf moeten persen, zelfs als dat ten koste gaat van iets zo fundamenteels als onze nachtrust.
 
-geen zelfverbetering. **Het is zelfuitbuiting, vermomd als persoonlijke ontwikkeling.**
+Voor mij is dat geen zelfverbetering. **Het is zelfuitbuiting, vermomd als persoonlijke ontwikkeling.**
 
 ### Mijn oordeel
 

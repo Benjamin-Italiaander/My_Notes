@@ -43,7 +43,7 @@ Say something to yourself like:
 * “It's allowed to be here.”
 * “I don't have to force myself.”
 
-**No:**
+**Avoid:**
 
 * pushing it away
 * judging yourself

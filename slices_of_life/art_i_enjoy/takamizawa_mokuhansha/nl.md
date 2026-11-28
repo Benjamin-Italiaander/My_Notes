@@ -15,9 +15,9 @@ Tijdens mijn zoektocht naar *Takamizawa Mokuhansha*, een Japanse uitgever van ho
 
 Op zijn site schrijft hij (oorspronkelijke Engelse tekst):
 
-> “Any person is hereby authorized to view, copy, print and distribute this document subject to the following conditions:
-> – The document may be used for personal informational purposes only;
-> – The document may only be used for non-commercial purposes;
+> “Any person is hereby authorized to view, copy, print and distribute this document subject to the following conditions:  
+> – The document may be used for personal informational purposes only;  
+> – The document may only be used for non-commercial purposes;  
 > – Any copy of this document, or any portion thereof, must include this copyright notice.”
 
 *(In het kort: iedereen mag het document bekijken, kopiëren, afdrukken en verspreiden, alleen voor persoonlijke informatie, niet commercieel, en altijd met deze copyrightvermelding.)*
@@ -48,46 +48,46 @@ De werkplaats combineerde het vakmanschap van met de hand gesneden blokken en me
 ## Geselecteerde werken van Takamizawa Mokuhansha
 
 ### 🌸 1. Bloemenprent — kersenbloesem (ca. jaren vijftig)
-![Kersenbloesem – Takamizawa Mokuhansha](./../../img/Cherry_Blossoms–Takamizawa_Mokuhansha.jpg)
-**Uitgever:** Takamizawa Mokuhansha (Tokio)
-**Datum:** ca. jaren vijftig
-**Techniek:** kleurenhoutsnede op *washi*-papier
-**Beschrijving:** een fijne weergave van kersenbloesem in bloei.
+![Kersenbloesem – Takamizawa Mokuhansha](./../../img/Cherry_Blossoms–Takamizawa_Mokuhansha.jpg)  
+**Uitgever:** Takamizawa Mokuhansha (Tokio)  
+**Datum:** ca. jaren vijftig  
+**Techniek:** kleurenhoutsnede op *washi*-papier  
+**Beschrijving:** een fijne weergave van kersenbloesem in bloei.  
 **Opmerkingen:** laat de verfijnde *bokashi* (kleurverloop) en subtiele kleurlagen zien die typisch zijn voor Takamizawa-prenten uit het midden van de eeuw.
 
 ---
 
 ### 🗻 2. De 53 stations van de Tōkaidō – scène I
-![De 53 stations van de Tōkaidō – herdruk door Takamizawa](./../../img/The_53_Stations_of_the_Tokaido–Takamizawa_reprint.jpg)
-**Oorspronkelijke kunstenaar:** Utagawa Hiroshige (1797–1858)
-**Uitgever:** Takamizawa Mokuhansha
-**Uitgave:** naoorlogse herdruk, ca. 1950
-**Reeks:** *De 53 stations van de Tōkaidō* (東海道五十三次)
+![De 53 stations van de Tōkaidō – herdruk door Takamizawa](./../../img/The_53_Stations_of_the_Tokaido–Takamizawa_reprint.jpg)  
+**Oorspronkelijke kunstenaar:** Utagawa Hiroshige (1797–1858)  
+**Uitgever:** Takamizawa Mokuhansha  
+**Uitgave:** naoorlogse herdruk, ca. 1950  
+**Reeks:** *De 53 stations van de Tōkaidō* (東海道五十三次)  
 **Opmerkingen:** een van de mooiste naoorlogse reproducties van Hiroshige’s klassieke reisreeks, zorgvuldig gesneden en gedrukt door de vaklieden van Takamizawa.
 
 ---
 
 ### 🌊 3. De 53 stations van de Tōkaidō – scène II
-![De 53 stations van de Tōkaidō – andere scène](./../../img/The_53_Stations_of_the_Tokaido–alternate_view.jpg)
-**Oorspronkelijke kunstenaar:** Utagawa Hiroshige
-**Uitgever:** Takamizawa Mokuhansha
-**Datum:** ca. 1950
-**Techniek:** meerkleurige houtsnede
+![De 53 stations van de Tōkaidō – andere scène](./../../img/The_53_Stations_of_the_Tokaido–alternate_view.jpg)  
+**Oorspronkelijke kunstenaar:** Utagawa Hiroshige  
+**Uitgever:** Takamizawa Mokuhansha  
+**Datum:** ca. 1950  
+**Techniek:** meerkleurige houtsnede  
 **Opmerkingen:** nog een voorbeeld uit dezelfde reeks herdrukken, met de uitzonderlijke aandacht van Takamizawa voor lijnvoering en precieze registratie (het passend drukken van de kleuren).
 
 ---
 
 ### 🉐 4. Uitgeverszegel – Takamizawa Mokuhansha (高見沢木版社)
-![Zegel van Takamizawa Mokuhansha](./../../img/Takamizawa_Mokuhansha.jpg)
-**Opdruk:** 高見沢木版社 / Takamizawa Mokuhansha
-**Gebruik:** te vinden op echte Takamizawa-uitgaven (in de marge of op de achterkant)
+![Zegel van Takamizawa Mokuhansha](./../../img/Takamizawa_Mokuhansha.jpg)  
+**Opdruk:** 高見沢木版社 / Takamizawa Mokuhansha  
+**Gebruik:** te vinden op echte Takamizawa-uitgaven (in de marge of op de achterkant)  
 **Doel:** bevestigt de echtheid en onderscheidt echte Takamizawa-werken van latere reproducties.
 
 ---
 
 ## Tot slot
 
-Het verdiepen in de prenten van Takamizawa Mokuhansha gaf me meer waardering voor hoe de Japanse houtsnedetraditie tot ver in de moderne tijd voortleefde.
+Door me te verdiepen in de prenten van Takamizawa Mokuhansha kreeg ik meer waardering voor hoe de Japanse houtsnedetraditie tot ver in de moderne tijd voortleefde.
 Elk werk verbindt klassieke kunst met twintigste-eeuws vakmanschap — een stil bewijs van hoe kunstvormen zich ontwikkelen en toch tijdloos blijven.
 
 ---

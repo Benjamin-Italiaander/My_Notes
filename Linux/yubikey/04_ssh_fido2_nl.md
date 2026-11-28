@@ -1,7 +1,7 @@
 ---
 title: "YubiKey 4 — SSH met FIDO2"
 date: 2025-11-18
-description: "Maak met FIDO2 een SSH-sleutel die op je YubiKey staat (ed25519-sk) en gebruik hem op elke computer."
+description: "Maak met FIDO2 een SSH-sleutel die op je YubiKey staat (ed25519-sk)."
 translated_by_ai: true
 translated_from: "en"
 original: "04_ssh_fido2.md"

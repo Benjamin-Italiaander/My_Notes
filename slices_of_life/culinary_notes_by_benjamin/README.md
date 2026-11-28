@@ -6,7 +6,7 @@ description: "My recipe collection, every recipe in English and Dutch."
 
 # 📖 Benjamin’s Culinary Logbook
 
-*Welcome to my personal recipe collection, all is made by AI, and tested by myself.*
+*Welcome to my personal recipe collection: every recipe was made with AI and tested by me.*
 
 ---
 
@@ -60,7 +60,7 @@ description: "My recipe collection, every recipe in English and Dutch."
 
 ## 🥄 What Is This?
 
-**Benjamin’s Culinary Logbook** is a archive of my favorite dishes, ideas, and kitchen experiments. Each recipe is carefully generated with the help of advanced AI, tailored to be both **nutritious** and **delicious**, then curated by me.
+**Benjamin’s Culinary Logbook** is an archive of my favorite dishes, ideas, and kitchen experiments. Each recipe is carefully generated with the help of advanced AI, tailored to be both **nutritious** and **delicious**, then curated by me.
 
 These aren't just AI recipes copied and pasted — they’re meals I actually love, trust, and remember. That’s why I keep them right here, in one place.
 

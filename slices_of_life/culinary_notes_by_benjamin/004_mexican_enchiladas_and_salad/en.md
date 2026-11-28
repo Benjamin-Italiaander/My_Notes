@@ -56,9 +56,9 @@ This easy vegetarian enchilada recipe is a fresh twist on a Mexican classic. Ins
 2. **Chop** onion, garlic, and bell pepper.  
 3. **Sauté** onion and garlic in oil for 2 minutes. Add bell pepper, tomato paste, and Mexican spices. Cook for 4 minutes.  
 4. Add chopped tomatoes, corn, and 50 ml water. Let simmer uncovered for 5 minutes. Season with salt and pepper.  
-5. **Spread sour cream** on each tortilla, add veggie filling and cilantro, roll up, and place in a baking dish.  
-6. Top with remaining sauce and grated cheese.  
-7. **Bake for 15 minutes** until cheese is melted and golden.
+5. **Spread sour cream** on each tortilla, add the veggie filling and cilantro, roll up, and place in a baking dish.  
+6. Top with the remaining sauce and the grated cheese.  
+7. **Bake for 15 minutes** until the cheese is melted and golden.
 
 ---
 
@@ -77,7 +77,7 @@ Squeeze some **fresh lime or lemon** juice over the top for a zesty finish!
 ---
 
 ### 🧠 Quick Insight  
-A colorful and vibrant salad full of beans, vegetables, and a light lime dressing. Perfect side dish for any Mexican main!
+A colorful and vibrant salad full of beans, vegetables, and a light lime dressing. A perfect side dish for any Mexican main!
 
 ---
 

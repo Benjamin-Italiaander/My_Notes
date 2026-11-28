@@ -75,7 +75,7 @@ waarbij `=` betekent: *zelden of nooit*.
 ---
 
 ## Afwijkingstheorema
-Het verschil tussen de digitale logica en de wet van Murphy is, dat je er volgens de digitale logica eigenlijk van uit moet gaan, dat alles altijd op dezelfde manier misgaat.
+Het verschil tussen de digitale logica en de wet van Murphy is dat je er volgens de digitale logica eigenlijk van uit moet gaan dat alles altijd op dezelfde manier misgaat.
 
 ---
 

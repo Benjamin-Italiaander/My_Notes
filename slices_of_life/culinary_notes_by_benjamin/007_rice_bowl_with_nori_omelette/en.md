@@ -40,11 +40,11 @@ A colourful bowl with vegetables, rice and a nori omelette: easy, quick, tasty, 
 
 ### 1
 
-Cook the poke rice according to the instructions on the package. Divide it over the bowls, season each bowl with 1 tbsp rice vinegar and let it cool.
+Cook the poke rice according to the instructions on the package. Divide it between the bowls, season each bowl with 1 tbsp rice vinegar and let it cool.
 
 ### 2
 
-In the meantime, peel and coarsely grate the carrots and mix with the rest of the rice vinegar. Thinly slice the cucumbers and radishes.
+In the meantime, peel and coarsely grate the carrots and mix them with the rest of the rice vinegar. Thinly slice the cucumbers and radishes.
 
 ### 3
 

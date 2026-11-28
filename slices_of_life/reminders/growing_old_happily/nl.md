@@ -39,10 +39,10 @@ Het helpt ook om beter te slapen en stress te verminderen.
 
 ---
 
-## 4. 🌸 Stressvrij proberen te leven
+## 4. 🌸 Proberen met minder stress te leven
 
 Stress hoort bij het leven, maar te veel ervan kan je gezondheid onder druk zetten.
-**Helpt daarbij:**
+**Wat helpt:**
 
 * praten over je gevoelens
 * ontspanning zoeken (muziek, natuur, hobby’s)
@@ -53,7 +53,7 @@ Stress hoort bij het leven, maar te veel ervan kan je gezondheid onder druk zett
 
 ## 5. 🚫 Geen alcohol, drugs of andere verslavingen
 
-Verslavingen maken lichaam en geest kwetsbaar en verstoren gezond gedrag.
+Verslavingen maken lichaam en geest kwetsbaar en verstoren gezonde routines.
 Afstand houden van alcohol, drugs, vapen of andere gewoontes die verslavend zijn, helpt je om helder, energiek en sterk in het leven te staan.
 
 ---

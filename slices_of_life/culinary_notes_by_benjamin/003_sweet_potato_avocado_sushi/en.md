@@ -47,7 +47,7 @@ Sushi isn't just for fish lovers! These colourful, flavourful rolls combine the 
    
    - Spread the strips on a baking tray.  
    - Drizzle with olive oil, salt and pepper.  
-   - Toss well and roast for 25–30 minutes. Turn them halfway for even browning.
+   - Toss well and roast for 25–30 minutes. Turn them halfway through for even browning.
 
 3. **Season the rice:**  
    
@@ -57,7 +57,7 @@ Sushi isn't just for fish lovers! These colourful, flavourful rolls combine the 
 4. **Roll the sushi:**  
    
    - Place a sheet of nori on a bamboo mat or a clean tea towel.  
-   - Spread 1/4 of the rice over the nori, leaving the top edge free (about 2 cm).  
+   - Spread 1/10 of the rice over the nori, leaving the top edge free (about 2 cm).  
    - Lay the roasted sweet potato, avocado and kimchi across the middle.  
    - Roll up tightly with wet hands.  
    - Cut each roll into 6–8 pieces with a sharp, wet knife.

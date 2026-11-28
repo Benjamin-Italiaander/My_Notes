@@ -11,7 +11,7 @@ aliases: ["/math/KaTex_funtion_list/"]
 
 This is a list of TeX functions supported by KaTeX. It is sorted into logical groups.
 
-There is a similar [Support Table](https://katex.org/docs/support_table.html), sorted alphabetically, that lists both supported and un-supported functions.
+There is a similar [Support Table](https://katex.org/docs/support_table.html), sorted alphabetically, that lists both supported and unsupported functions.
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
 <style>
@@ -150,7 +150,7 @@ or for just some URLs via the `trust` [option](https://katex.org/docs/options.ht
 
 `\includegraphics` supports `height`, `width`, `totalheight`, and `alt` in its first argument. `height` is required.
 
-HTML extension (`\html`-prefixed) commands are non-standard, so loosening `strict` option for `htmlExtension` is required.
+HTML extension (`\html`-prefixed) commands are non-standard, so loosening the `strict` option for `htmlExtension` is required.
 
 
 ## Letters and Unicode
@@ -258,7 +258,7 @@ KaTeX 0.10.0+ will insert automatic line breaks in inline math after relations o
 
 Hard line breaks are `\\` and `\newline`.
 
-In display math, KaTeX does not insert automatic line breaks. It ignores display math hard line breaks when rendering option `strict: true`.
+In display math, KaTeX does not insert automatic line breaks. It ignores hard line breaks in display math when the rendering option is `strict: true`.
 
 ### Vertical Layout
 
@@ -282,7 +282,7 @@ In display math, KaTeX does not insert automatic line breaks. It ignores display
 
 $\displaystyle\sum_{\mathclap{1\le i\le j\le n}} x_{ij}$ `\sum_{\mathclap{1\le i\le j\le n}} x_{ij}`
 
-KaTeX also supports `\llap`, `\rlap`, and `\clap`, but they will take only text, not math, as arguments.
+KaTeX also supports `\llap`, `\rlap`, and `\clap`, but they take only text, not math, as arguments.
 
 </div>
 <div class="katex-cards" id="spacing-tbl">
@@ -565,7 +565,7 @@ Direct Input: $← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙ ↚ ↛ ↞ ↠ ↢ ↣ �
 |$\xtofrom{abc}$ `\xtofrom{abc}`                      |$\xmapsto{abc}$ `\xmapsto{abc}`
 |$\xlongequal{abc}$ `\xlongequal{abc}`
 
-Extensible arrows all can take an optional argument in the same manner<br>as `\xrightarrow[under]{over}`.
+All extensible arrows can take an optional argument in the same manner<br>as `\xrightarrow[under]{over}`.
 
 ## Special Notation
 
@@ -594,7 +594,7 @@ $\textcolor{#228B22}{F=ma}$ `\textcolor{#228B22}{F=ma}`<br>
 $\colorbox{aqua}{$F=ma$}$ `\colorbox{aqua}{$F=ma$}`<br>
 $\fcolorbox{red}{aqua}{$F=ma$}$ `\fcolorbox{red}{aqua}{$F=ma$}`
 
-Note that, as in LaTeX, `\colorbox` & `\fcolorbox` renders its third argument as text, so you may want to switch back to math mode with `$` as in the examples above.
+Note that, as in LaTeX, `\colorbox` & `\fcolorbox` render their last argument as text, so you may want to switch back to math mode with `$` as in the examples above.
 
 For color definition, KaTeX color functions will accept the standard HTML [predefined color names](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#Color_keywords). They will also accept an RGB argument in CSS hexa­decimal style. The "#" is optional before a six-digit specification.
 
@@ -616,7 +616,7 @@ For color definition, KaTeX color functions will accept the standard HTML [prede
 
 One can stack font family, font weight, and font shape by using the `\textXX` versions of the font functions. So `\textsf{\textbf{H}}` will produce $\textsf{\textbf{H}}$. The other versions do not stack, e.g., `\mathsf{\mathbf{H}}` will produce $\mathsf{\mathbf{H}}$.
 
-In cases where KaTeX fonts do not have a bold glyph, `\pmb` can simulate one. For example, `\pmb{\mu}` renders as : $\pmb{\mu}$
+In cases where KaTeX fonts do not have a bold glyph, `\pmb` can simulate one. For example, `\pmb{\mu}` renders as: $\pmb{\mu}$
 
 **Size**
 
@@ -691,7 +691,7 @@ Direct Input: § ¶ $ £ ¥ ∇ ∞ · ∠ ∡ ∢ ♠ ♡ ♢ ♣ ♭ ♮ ♯ �
 ## Units
 
 In KaTeX, units are proportioned as they are in TeX.<br>
-KaTeX units are different than CSS units.
+KaTeX units are different from CSS units.
 
 </div>
 <div class="katex-cards" id="unit-tbl">

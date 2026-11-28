@@ -15,7 +15,7 @@ category: "main"
 #### **Noedels & tofu**
 
 * **225 g** linguine (of rijstnoedels)
-* **400 g** extra-firm tofu (1 blok), uitgelekt en geperst
+* **400 g** extra stevige tofu (1 blok), uitgelekt en geperst
 * **2 el maïzena** (≈ **16 g**)
 * **2 el olie** (≈ **30 ml**, verdeeld)
 
@@ -23,10 +23,10 @@ category: "main"
 
 ### **Saus**
 
-* **60 ml** sojasaus (low sodium)
+* **60 ml** sojasaus (zoutarm)
 * **15 ml** hoisinsaus
 * **15 ml** sesamolie
-* **15 ml** maple syrup
+* **15 ml** ahornsiroop
 * **15 g** gochujang
 * **15 ml** rijstazijn
 * **1 tl** sesamzaadjes (≈ **3 g**)
@@ -69,7 +69,7 @@ Meng in een kom of pot:
 * 60 ml sojasaus
 * 15 ml hoisinsaus
 * 15 ml sesamolie
-* 15 ml maple syrup
+* 15 ml ahornsiroop
 * 15 g gochujang
 * 15 ml rijstazijn
 * 3 g sesamzaadjes
@@ -87,7 +87,7 @@ Roer tot een gladde saus.
 3. Verhit **15 ml olie** in een grote pan op middelhoog vuur.
 4. Bak de tofu tot alle zijden goudbruin zijn.
 5. Voeg **de helft** van de saus toe en laat karamelliseren.
-6. Haal de tofu uit de pan en zet apart.
+6. Haal de tofu uit de pan en zet hem apart.
 
 ---
 
@@ -103,8 +103,8 @@ Roer tot een gladde saus.
 
 1. Voeg de gekookte noedels toe aan de pan met groenten.
 2. Giet de **rest van de saus** erbij.
-3. Roer tot alles goed is opgenomen.
-4. Voeg de tofu terug en roer door tot alles heet is.
+3. Hussel tot alles goed met saus bedekt is.
+4. Doe de tofu terug in de pan en roer door tot alles heet is.
 
 ---
 

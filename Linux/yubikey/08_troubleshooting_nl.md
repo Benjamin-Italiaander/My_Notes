@@ -52,7 +52,7 @@ ssh -vvv host                            # what happens during login?
 
 ### `ykman` werkt maar `gpg` niet (of andersom)
 
-Maar één programma tegelijk kan de kaart gebruiken. Stop het andere:
+Er kan maar één programma tegelijk de kaart gebruiken. Stop het andere:
 
 ```bash
 gpgconf --kill scdaemon      # frees the card for ykman

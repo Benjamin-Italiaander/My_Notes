@@ -26,7 +26,7 @@ math: true
 * 52
 * 60
 
-4. **Welke groente kan je vormen met de letters PIER?**
+4. **Welke groente kun je vormen met de letters PIER?**
 
 
 5. **Wat is een TOMAHAWK?**
@@ -67,7 +67,7 @@ Appel ---  Peer ---  Pruim ---  Wortel
 
 TAK ---  DARAP ---  OEK ---  FLAB
 
-11. **Wat heeft Fransman Louis Braille in de 19e eeuw uitgevonden?**
+11. **Wat heeft de Fransman Louis Braille in de 19e eeuw uitgevonden?**
 
 * Het blindenschrift
 * De televisie

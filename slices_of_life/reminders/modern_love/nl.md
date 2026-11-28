@@ -6,7 +6,7 @@ category: "relationships"
 aliases: ["/slices_of_life/reminders/NL/NL_modern_love/"]
 ---
 
-# Moderne liefde en emotionele verdediging
+# Moderne liefde en emotionele afweer
 
 Mensen zijn tegenwoordig niet meer in staat om lief te hebben.
 Ze zijn te beschermend.

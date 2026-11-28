@@ -69,7 +69,7 @@ For this recipe you need **115 grams of active homemade sourdough starter** and 
 
 ### 1.
 
-In a large bowl, mix 300 grams of water at about 45 degrees with 350 grams of white wheat flour and 100 grams of wholemeal wheat flour using a wooden spoon until well combined, about 3 minutes. Cover with a damp tea towel and leave for half an hour to an hour.
+In a large bowl, mix 300 grams of water at about 45°C with 350 grams of white wheat flour and 100 grams of wholemeal wheat flour using a wooden spoon until well combined, about 3 minutes. Cover with a damp tea towel and leave for half an hour to an hour.
 
 ### 2.
 

@@ -69,7 +69,7 @@ Na het instellen van het vertrouwensniveau zou GPG zonder fouten moeten kunnen v
 
 ## Opmerkingen
 
-* Vertrouwensniveau `5` betekent "ultiem vertrouwen" en is bedoeld voor je eigen sleutels.
+* Vertrouwensniveau `5` betekent "ultiem vertrouwen" en is geschikt voor je eigen sleutels.
 * Je kunt ook de vingerafdruk van de sleutel gebruiken in plaats van het e-mailadres, voor een preciezere identificatie.
 * Zorg dat de sleutel een subsleutel voor versleuteling heeft (`[E]`) als je hem gebruikt met tools zoals `pass`.
 

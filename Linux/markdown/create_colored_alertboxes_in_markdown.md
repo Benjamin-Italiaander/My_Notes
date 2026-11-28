@@ -16,7 +16,7 @@ keywords:
 
 Alert boxes in pandoc-goodies or easy-pandoc-templates.
 
-**UPDATE**: my [addup](addup.md) has been [committed by Ryan Rose](https://github.com/ryangrose/easy-pandoc-templates/commit/337d251bdc5c3577ebf8f128e418f6428398fb46), so the easy-pandoc-templates now support alert boxes.
+**UPDATE**: my [CSS add-on](addup.md) has been [committed by Ryan Rose](https://github.com/ryangrose/easy-pandoc-templates/commit/337d251bdc5c3577ebf8f128e418f6428398fb46), so easy-pandoc-templates now supports alert boxes.
 
 My current favourite is [easy-pandoc-templates](https://github.com/ryangrose/easy-pandoc-templates).
 

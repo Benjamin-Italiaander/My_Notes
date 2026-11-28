@@ -65,7 +65,7 @@ The propagandists understood what such words can do:
 
 ## What does “settler” mean?
 
-The word **“settler”** therefore deserves scrutiny itself.
+The word **“settler”** therefore itself deserves scrutiny.
 
 Today it is used as if it were a neutral description, while it can already contain a historical and political conclusion. It evokes the image of a stranger who moves from a colonial mother country into a territory with which he has no historical bond.
 
@@ -115,7 +115,7 @@ The mechanism is not fundamentally different from Donald Trump's attempt to rena
 
 Only here it happens in the opposite direction: not by adding a new name to history, but by removing old names from it.
 
-That Judea and Samaria are age-old names does not, in itself, prove who should govern there today under constitutional law.
+That Judea and Samaria are age-old names does not, in itself, prove who should rightfully govern there today.
 
 > **History is not a land registry.**
 
@@ -179,7 +179,7 @@ The overwhelming majority of Israelis in the settlements in the West Bank are of
 
 When precisely that ideology is the subject of an article, their Jewish identity can be journalistically relevant.
 
-But that is something else than making **“Jewish”** a standard adjective whenever an Israeli in such a settlement is the subject of negative news.
+But that is something other than making **“Jewish”** a standard adjective whenever an Israeli in such a settlement is the subject of negative news.
 
 ## When words contaminate each other
 
@@ -197,7 +197,7 @@ That is precisely where the danger lies.
 
 > **Antisemitic imagery needs no antisemitic intent to feed antisemitic associations.**
 
-Those who are rightly wary of stigmatising language when it comes to other minorities should recognise this mechanism like no other when it comes to Jews.
+Those who are rightly wary of stigmatising language when it comes to other minorities should be the first to recognise this mechanism when it comes to Jews.
 
 ## Journalistic precision
 

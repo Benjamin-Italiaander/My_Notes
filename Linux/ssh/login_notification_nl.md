@@ -125,7 +125,7 @@ Bewerk de PAM-configuratie van SSH:
 nano /etc/pam.d/sshd
 ```
 
-Voeg deze regel onderaan toe:
+Voeg deze regel ergens onderaan toe:
 
 ```text
 session optional pam_exec.so seteuid /usr/local/bin/login-notify.sh

@@ -8,7 +8,7 @@ aliases: ["/slices_of_life/reminders/NL/NL_deal_with_situations/"]
 
 # 🌿 De formule van Eckhart Tolle voor het omgaan met ongemakkelijke situaties
 
-Eckhart Tolle beschrijft dat je in elke lastige of ongemakkelijke situatie uiteindelijk drie bewuste keuzes hebt. Deze keuzes brengen rust, helderheid en verantwoordelijkheid terug naar jouzelf.
+Eckhart Tolle beschrijft dat je in elke lastige of ongemakkelijke situatie uiteindelijk drie bewuste keuzes hebt. Deze keuzes brengen rust, helderheid en verantwoordelijkheid bij jezelf terug.
 
 ## 1. ✔️ Accepteren
 
@@ -33,10 +33,10 @@ Wanneer accepteren geen optie is en veranderen niet mogelijk is, blijft er één
 
 # 🌱 Samenvatting
 
-De drie stappen van Tolle helpen je om bewust, kalm en eerlijk naar jezelf te blijven in elke moeilijke situatie:
+De drie stappen van Tolle helpen je om bewust, kalm en eerlijk tegenover jezelf te blijven in elke moeilijke situatie:
 
 * **Accepteren**
 * **Veranderen**
 * **Weggaan**
 
-Als je geen van deze drie kiest, blijft het lijden voortduren. Door één van deze paden te kiezen, neem je de leiding over je eigen innerlijke rust.
+Als je geen van deze drie kiest, blijft het lijden bestaan. Door één van deze paden te kiezen, krijg je weer zelf de regie over je innerlijke rust.

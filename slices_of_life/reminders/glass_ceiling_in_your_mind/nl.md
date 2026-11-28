@@ -15,7 +15,7 @@ Het voelt vaak alsof er een **glazen plafond** boven ons hoofd hangt waar we maa
 Eén ding weten we zeker: dit komt **niet** door een gebrek aan middelen of kansen.
 We leven in een tijd waarin er meer mogelijkheden zijn dan ooit.
 
-Sommige mensen hebben alle voordelen en bereiken toch middelmatige resultaten, terwijl anderen — met **geen** middelen of kansen — boven zichzelf uitstijgen en iets magisch creëren. Denk aan mensen als Colonel Sanders, Oprah, Helen Keller of Albert Einstein (die op zijn 15e van school ging en zakte voor het toelatingsexamen van de Polytechnische School in Zürich).
+Sommige mensen hebben alle voordelen en bereiken toch middelmatige resultaten, terwijl anderen — **zonder** middelen of kansen — boven zichzelf uitstijgen en iets magisch creëren. Denk aan mensen als Colonel Sanders, Oprah, Helen Keller of Albert Einstein (die op zijn 15e van school ging en zakte voor het toelatingsexamen van de Polytechnische School in Zürich).
 
 Als je bewijs wilt dat middelen en kansen niet de hoofdreden van succes of falen zijn, bestudeer dan de levens van deze mensen.
 
@@ -45,7 +45,7 @@ Zoals een oud jezuïetengezegde (vaak toegeschreven aan Aristoteles) luidt:
 
 Stel je dit voorbeeld voor:
 
-Een gestreste vader neemt kleine Johnny mee boodschappen doen. Vader maakt zich zorgen over rekeningen, zijn baan en een ruzie met zijn vrouw die ochtend. Johnny ziet speelgoed bij de kassa en vraagt:
+Een gestreste vader neemt kleine Johnny mee boodschappen doen. Vader maakt zich zorgen over rekeningen, zijn baan en een ruzie die hij die ochtend met zijn vrouw had. Johnny ziet speelgoed bij de kassa en vraagt:
 
 > “Papa, mag ik een speelgoedje?”
 
@@ -70,7 +70,7 @@ Veel volwassenen leven hun hele leven volgens deze overtuigingen — en sabotere
 
 > **Mensen zullen nooit boven de mening uitstijgen die ze over zichzelf hebben.**
 
-En die zelfmening wordt bij de meeste mensen gevormd in de vroege kindertijd — gebaseerd op hoe zij dachten dat ze liefde kregen of niet kregen.
+En die zelfmening wordt bij de meeste mensen gevormd in de vroege kindertijd — gebaseerd op hoe ze de liefde die ze wel of niet kregen hebben ervaren.
 
 Dit sluit aan bij een andere wet:
 
@@ -142,7 +142,7 @@ De grootste onbewuste invloeden zijn:
 * Mainstream media
 * Je sociale omgeving
 
-Mainstream media is niet ontworpen om te informeren — maar om de **amygdala** te activeren met negativiteit, zodat je aandacht wordt vastgehouden.
+Mainstream media is niet ontworpen om te informeren, maar om de **amygdala** te activeren met negativiteit, zodat je aandacht wordt vastgehouden.
 
 Je kunt niet dagelijks negatief nieuws kijken en positief denken.
 Net zoals je niet gezond kunt zijn als je blijft roken.
@@ -154,7 +154,7 @@ We hebben nu toegang tot:
 * Boeken
 * Podcasts
 * Inspirerende interviews
-* Biografieën van grote mensen
+* Biografieën van grote persoonlijkheden
 
 Voed je geest met wat jouw potentie ondersteunt.
 
@@ -169,7 +169,7 @@ Een cliënt dacht dat hij tijdmanagementproblemen had.
 Het echte probleem? Angst voor afwijzing.
 Hij kon geen “nee” zeggen, dus overlaadde hij zijn agenda.
 
-Los de wortel op, en het symptoom verdwijnt.
+Pak de oorzaak aan, en de symptomen verdwijnen.
 
 ---
 

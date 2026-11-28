@@ -47,7 +47,7 @@ Sushi is niet alleen voor visliefhebbers! Deze kleurrijke en smaakvolle sushirol
    
    - Leg de reepjes op een bakplaat.  
    - Besprenkel met olijfolie, zout en peper.  
-   - Hussel goed en rooster 25–30 minuten. Halverwege keren voor gelijkmatige bruining.
+   - Hussel goed en rooster 25–30 minuten. Keer ze halverwege, zodat ze gelijkmatig bruin worden.
 
 3. **Rijst op smaak brengen:**  
    
@@ -57,7 +57,7 @@ Sushi is niet alleen voor visliefhebbers! Deze kleurrijke en smaakvolle sushirol
 4. **Sushi rollen:**  
    
    - Leg een vel nori op een bamboemat of een schone theedoek.  
-   - Verdeel 1/4 van de rijst over het nori, laat bovenste rand vrij (ongeveer 2 cm).  
+   - Verdeel 1/10 van de rijst over het vel nori en laat de bovenste rand vrij (ongeveer 2 cm).  
    - Leg in het midden de geroosterde zoete aardappel, avocado en kimchi.  
    - Rol strak op met natte handen.  
    - Snijd de rol in 6–8 stukjes met een scherp, natgemaakt mes.

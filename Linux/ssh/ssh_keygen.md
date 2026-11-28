@@ -27,7 +27,7 @@ A public/private key pair is a pair of mathematically related keys used in asymm
 
 
 
-#### Preferred ED25519 key type
+#### Preferred key type: Ed25519
 I prefer the [Ed25519](https://ed25519.cr.yp.to/) key type. It was added to OpenSSH in 2014 and is supported by all current OpenSSH versions. Some old clients, servers and network devices don't support it yet, so check their documentation if you run into problems.
 
 Generate a key pair by running this command in a Linux/Unix terminal. It creates two files in your `~/.ssh` folder (`id_ed25519` and `id_ed25519.pub`):
@@ -39,7 +39,7 @@ ssh-keygen -t ed25519 -a 100 -C my@email.tld
 
 
 
-* -a  The number of KDF ([Key Derivation Function English](https://github.com/Benjamin-Italiaander/My_Notes/blob/main/math/key_derivation_function_en.md)  ([Key Derivation Function English](https://github.com/Benjamin-Italiaander/My_Notes/blob/main/math/key_derivation_function_nl.md) rounds. Higher numbers make passphrase verification slower, which increases resistance to brute-force password cracking if the private key is stolen. Use at least 100 rounds.
+* -a  The number of KDF rounds (Key Derivation Function: [English](https://github.com/Benjamin-Italiaander/My_Notes/blob/main/math/key_derivation_function_en.md) / [Dutch](https://github.com/Benjamin-Italiaander/My_Notes/blob/main/math/key_derivation_function_nl.md)). Higher numbers make passphrase verification slower, which increases resistance to brute-force password cracking if the private key is stolen. Use at least 100 rounds.
 * -t  The type of key to create, in our case Ed25519.
 * -f  The filename of the generated key file. If you want SSH to find it automatically, store it in the default `.ssh` directory in your home directory.
 * -C  A comment. It's purely informational and can be anything, but it's usually `<login>@<hostname>` of whoever generated the key.

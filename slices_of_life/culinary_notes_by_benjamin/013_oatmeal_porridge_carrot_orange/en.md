@@ -41,7 +41,7 @@ Two breakfast recipes, plus how to toast your own buckwheat and make pumpkin spi
 2. Add orange juice to taste.
 3. Stir well and add extra coconut drink or maple syrup if you like.
 4. Roughly chop the pecans.
-5. Divide over the bowls and sprinkle the pecans and toasted buckwheat on top.
+5. Divide between the bowls and sprinkle the pecans and toasted buckwheat on top.
 
 **Tip:** add the buckwheat just before eating, so it stays crunchy.
 
@@ -66,7 +66,7 @@ Two breakfast recipes, plus how to toast your own buckwheat and make pumpkin spi
 2. Put the oats, coconut drink, apple, cinnamon and salt in a saucepan.
 3. Simmer gently for 8–10 minutes, or follow the instructions on the packet.
 4. Add the blueberries during the last 3 minutes and heat them through.
-5. Divide over the bowls and garnish with toasted buckwheat and pecans if you like.
+5. Divide between the bowls and garnish with toasted buckwheat and pecans if you like.
 
 ## 3. Toasting buckwheat in the oven or air fryer
 

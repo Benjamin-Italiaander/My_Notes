@@ -25,7 +25,7 @@ mkdir -p ~/.fetchmail/ssl
 openssl s_client -connect sub.domain.tld:993 </dev/null 2>/dev/null | openssl x509 > ~/.fetchmail/ssl/sub_domain_tld.cert
 ```
 
-## Add the sslcertpath to your config
+## Add sslcertpath to your config
 
 Fetchmail does not understand `~/` (home directory expansion), so you have to write out the full path to your home folder.
 
@@ -93,7 +93,7 @@ fetchmail: This could mean that the root CA's signing certificate is not in the 
 fetchmail: OpenSSL reported: error:0A000086:SSL routines::certificate verify failed
 ```
 
-So this turned out to be a Let's Encrypt issue. You can solve it by saving the root certificate in the new fetchmail SSL folder:
+This turned out to be a Let's Encrypt issue. You can solve it by saving the root certificate in the new fetchmail SSL folder:
 
 ```bash
 cd ~/.fetchmail/ssl

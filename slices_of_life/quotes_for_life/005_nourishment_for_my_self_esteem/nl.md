@@ -1,7 +1,7 @@
 ---
 title: "Voedsel voor mijn eigenwaarde"
 date: 2025-11-18
-description: "Alfred Lunt: er is niets wat ik zo hard nodig heb als voeding voor mijn gevoel van eigenwaarde."
+description: "Alfred Lunt: er is niets dat ik zo nodig heb als voedsel voor mijn gevoel van eigenwaarde."
 source: "Alfred Lunt"
 translated_by_ai: true
 translated_from: "en"

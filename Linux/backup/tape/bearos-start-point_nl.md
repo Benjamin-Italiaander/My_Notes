@@ -9,7 +9,7 @@ original: "bearos-start-point.md"
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](bearos-start-point.md).*
 
-# De eerste basis van Bareos
+# De basis van Bareos
 
 ## De belangrijkste onderdelen van Bareos
 Bareos bestaat uit deze hoofdonderdelen of diensten:

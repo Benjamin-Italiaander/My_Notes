@@ -18,12 +18,12 @@ category: "main"
 
 **⏱️ Bereidingstijd:** 30 minuten  
 **🍽️ Porties:** 4  
-**🌱 Vegetarisch – met optie tot vegan aanpassing**
+**🌱 Vegetarisch – eenvoudig vegan te maken**
 
 ---
 
 ### 🧠 Korte Uitleg  
-Deze snelle vegetarische enchiladas zijn een twist op het traditionele Mexicaanse gerecht. In plaats van vlees gebruiken we een rijke vulling van paprika, maïs, tomaat en Mexicaanse kruiden. Afgetopt met zure room en geraspte cheddar. **Binnen 30 minuten op tafel!**
+Deze snelle vegetarische enchiladas zijn een twist op het traditionele Mexicaanse gerecht. In plaats van vlees gebruiken we een rijke vulling van paprika, maïs, tomaat en Mexicaanse kruiden. Afgemaakt met zure room en geraspte cheddar. **Binnen 30 minuten op tafel!**
 
 ---
 
@@ -37,7 +37,7 @@ Deze snelle vegetarische enchiladas zijn een twist op het traditionele Mexicaans
 - 70 g tomatenpuree  
 - 200 g tomaat  
 - 200 g maïs, uitgelekt  
-- 4 tortilla wraps (volkoren of extra vezel)  
+- 4 tortillawraps (volkoren of vezelrijk)  
 - 65 ml zure room  
 - ½ bosje verse koriander  
 - 75 g geraspte cheddar  
@@ -55,8 +55,8 @@ Deze snelle vegetarische enchiladas zijn een twist op het traditionele Mexicaans
 2. **Snijd** ui, knoflook en paprika.  
 3. **Fruit** ui en knoflook 2 min in olie. Voeg paprika, tomatenpuree en Mexicaanse kruiden toe en bak 4 min.  
 4. Voeg tomaat, maïs en 50 ml water toe. Laat 5 min pruttelen. Breng op smaak.  
-5. **Besmeer tortilla’s** met zure room, vul met groentemix en koriander, rol op en leg in ovenschaal.  
-6. Top af met resterende saus en geraspte cheddar.  
+5. **Besmeer tortilla’s** met zure room, vul ze met de groentemix en koriander, rol ze op en leg ze in een ovenschaal.  
+6. Verdeel de resterende saus en de geraspte cheddar erover.  
 7. **Bak 15 min** in de oven tot de bovenkant goudbruin is.
 
 ---
@@ -71,7 +71,7 @@ Knijp wat **verse limoen of citroen** over de enchiladas voor een frisse smaakbo
 
 **⏱️ Bereidingstijd:** 15 minuten  
 **🍽️ Porties:** 4  
-**🌱 Vegan mogelijk**
+**🌱 100% vegan**
 
 ---
 
@@ -98,12 +98,12 @@ Een kleurrijke, frisse salade vol bonen, groenten en een limoen-olijfoliedressin
 ### 🔪 Bereidingswijze
 
 1. Meng alle groenten en bonen in een grote kom.  
-2. Klop het limoensap, olijfolie, zout en peper tot een dressing.  
+2. Klop het limoensap, de olijfolie, zout en peper tot een dressing.  
 3. Giet de dressing over de salade en hussel voorzichtig.
 
 ---
 
-### 🍴 Serveer Suggestie
+### 🍴 Serveersuggestie
 
 - Serveer samen met de enchiladas.  
 - Ook lekker met wat **tortillachips** erbij.

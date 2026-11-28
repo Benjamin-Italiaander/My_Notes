@@ -104,13 +104,13 @@ Stir into a smooth sauce.
 1. Add the cooked noodles to the pan with the vegetables.
 2. Pour in the **rest of the sauce**.
 3. Toss until everything is well coated.
-4. Return the tofu and stir until everything is hot.
+4. Return the tofu to the pan and stir until everything is hot.
 
 ---
 
 ### **6. Serve**
 
-Divide over bowls and garnish with:
+Divide between bowls and garnish with:
 
 * Spring onion
 * Sesame seeds

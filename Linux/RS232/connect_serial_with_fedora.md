@@ -44,7 +44,7 @@ set parity none
 set stop-bits 1
 ```
 
-In my case the device was `/dev/ttyUSB0`; use whatever your device is.
+In my case the device was `/dev/ttyUSB0`; use whichever device yours is.
 
 After starting Kermit, type `connect` and Kermit will set up a working connection.
 

@@ -47,7 +47,7 @@ But the word is also often used as criticism. Critics argue, for example, that:
 
 Supporters, on the other hand, say:
 
-* innovation goes faster
+* innovation happens faster
 * the economy grows faster
 * people get more freedom of choice
 * governments become less sluggish and expensive

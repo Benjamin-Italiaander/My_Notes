@@ -6,11 +6,11 @@ category: "emotions"
 aliases: ["/slices_of_life/reminders/NL/NL_Selfcare_Janice_w/", "/slices_of_life/reminders/NL/NL_zelfzorg_checklist/"]
 ---
 
-# 🧩 Zelfzorg-Checklist (Dagelijks)
+# 🧩 Zelfzorg-checklist (dagelijks)
 
 *Gebaseerd op inzichten uit* ***Running on Empty*** *van Jonice Webb*
 
-## 🌿 Basis lichamelijke zorg
+## 🌿 Lichamelijke basiszorg
 
 * [ ] Heb ik genoeg water gedronken vandaag?
 * [ ] Heb ik op tijd gegeten (niet te weinig, niet te veel)?
@@ -48,8 +48,8 @@ aliases: ["/slices_of_life/reminders/NL/NL_Selfcare_Janice_w/", "/slices_of_life
 
 ---
 
-## 🌼 Vriendelijkheid naar mezelf
+## 🌼 Vriendelijkheid voor mezelf
 
-* [ ] Heb ik vandaag één kleine vriendelijke actie voor mezelf gedaan?
+* [ ] Heb ik vandaag iets kleins en liefs voor mezelf gedaan?
 * [ ] Heb ik mezelf niet gekleineerd of streng benaderd?
 * [ ] Heb ik mezelf behandeld zoals ik een vriend(in) zou behandelen?

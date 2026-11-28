@@ -34,7 +34,7 @@ Sta even stil en vraag jezelf:
 
 Laat het gevoel er zijn zonder oordeel.
 
-Zeg intern iets als:
+Zeg in jezelf iets als:
 
 * “Dit is wat ik nu voel.”
 * “Het mag er zijn.”
@@ -57,7 +57,7 @@ Neem **90 seconden tot 2 minuten** om het gevoel gewoon te laten bestaan.
 * niet weglopen, niet afleiden
 * gewoon *zijn* met het gevoel
 
-Let op: emoties werken vaak als een golf — als je blijft zitten, zakt het vanzelf.
+Let op: emoties werken vaak als een golf — als je erbij blijft, zakt hij vanzelf.
 
 ---
 

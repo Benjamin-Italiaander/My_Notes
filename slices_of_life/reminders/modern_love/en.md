@@ -9,7 +9,7 @@ aliases: ["/slices_of_life/reminders/EN/EN_modern_love/"]
 # Modern Love and Emotional Defensiveness
 People nowadays aren't capable of loving. 
 They're too protective. 
-They're too defensive.
+They're too defensive.  
 They don't want to feel hurt because they don't want to be hurt. 
 They don't want to give so much of themselves. 
 They don't want to be generous with their spirit. 

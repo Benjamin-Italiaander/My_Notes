@@ -56,4 +56,4 @@ From the bottom of my heart
 
 
 
-or [follow this instruction](./Feliz_Navidad.mp4) for the more jazzy version
+Or [follow this video](./Feliz_Navidad.mp4) for a jazzier version.

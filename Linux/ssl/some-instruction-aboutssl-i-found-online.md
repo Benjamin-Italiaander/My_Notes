@@ -16,23 +16,23 @@ Here is what I learned.
 
 # First things first
 
-Lets get some context first.
+Let's get some context first.
 
 ## Public Key Cryptography
 
-AKA asymmetric cryptography solves the problem of two entities communicating
+Public key cryptography, AKA asymmetric cryptography, solves the problem of two entities communicating
 securely without ever exchanging a common key, by using two related keys,
 one private, one public.
 
-Ciphered text with the public key can only be deciphered by the corresponding
+Text enciphered with the public key can only be deciphered by the corresponding
 private key, and verifiable signatures with the public key can only be created
 with the private key.
 
-But if the two entities do not know each other yet they a way to know for sure
-that a public key corresponds to the private key of the other identity.
+But if the two entities do not know each other yet they need a way to know for sure
+that a public key corresponds to the private key of the other entity.
 
 In other words, when Alice speaks to Bob, Bob tells Alice "this is my public
-key K, use it to communicate with me" Alice needs to know it is really Bob's
+key K, use it to communicate with me", Alice needs to know it is really Bob's
 public key and not Eve's.
 
 The usual solution to this problem is to use a PKI.
@@ -47,7 +47,7 @@ A CA is a centralized trusted third party whose public key is already known.
 This way when Alice speaks to Bob, Bob shows Alice a signed message by Trent,
 who Alice knows and trusts, that says "this public key K belongs to Bob".
 That signed message is called a certificate, and it can contain other info.
-Alice is able to verify the signature using Trent's public key, and can know
+Alice is able to verify the signature using Trent's public key, and can now
 speak confidently to Bob.
 
 It is also common to have a chain of trust. Alice speaks to Bob, Trent does
@@ -58,7 +58,7 @@ can verify the certificate from Trent, be sure of Carol's key, and if her trust
 in Trent is transitive then she can also trust Carol as to who Bob is.
 
 **Note**:  
-There is an interesting solution for public authentication of public-key
+An interesting solution for public authentication of public-key
 information is the [web-of-trust][wot] scheme, which uses third party
 attestations of self-signed certificates.
 
@@ -74,7 +74,7 @@ Defined over these RFCs:
 - Version 2 - [RFC2459][]
 - Version 3 - [RFC5280][]
 
-A X.509 v3 digital certificate has this structure:
+An X.509 v3 digital certificate has this structure:
 
 - Certificate
     - Version
@@ -121,13 +121,13 @@ Example:
 The signing CA may not require all values.
 
 When connecting to an HTTPS server, browsers will check the CN value and it
-should be conforming to the domain. Wildcard certificates usually start with
-a `*` in CN to allow any subdomain. e.g. `CN=*.example.com`
+should match the domain. Wildcard certificates usually start with
+a `*` in CN to allow any subdomain, e.g. `CN=*.example.com`.
 
 Note that browsers will reject the wildcard for the naked domain, i.e.
-`example.com` is not conforming to `*.example.com`.
+`example.com` does not match `*.example.com`.
 
-However, a certificate can be used for an HTTPS server that replies in multiple
+However, a certificate can be used for an HTTPS server that replies on multiple
 different domains. Additional domains can be specified in the extension
 Subject Alternative Names.
 
@@ -154,7 +154,7 @@ Unsurprisingly, IETF recommends that no issuer and subject names be reused.
 
 Introduced in version 3.
 A CA can use extensions to issue a certificate only for a specific purpose,
-e.g only for http servers.
+e.g. only for HTTP servers.
 
 Extensions can be critical or non-critical. Non-critical can be ignored, while
 critical must be enforced and the whole certificate must be rejected if the
@@ -173,8 +173,8 @@ Used where an entity has multiple signing keys.
 Identity can be verified by either name and serial number or by this key
 identifier.
 
-An identifier is the 160-bit SHA-1 hash of the public key, or just the first
-60 bits preceded with the bits 0100.
+An identifier is the 160-bit SHA-1 hash of the public key, or just the last
+60 bits preceded by the bits 0100.
 
 
 ##### Subject Alternative Name
@@ -197,12 +197,12 @@ We need a certificate that the browser can verify and tell the user
 that he is on the right servers of the domain of the URL he typed and
 that a safe connection is established.
 
-Browsers use a certificate store which has a list of CAs. To check your
+Browsers use a certificate store which has a list of CAs. To check yours,
 you can go to your browser's settings, search for the Certificates section,
 maybe in Security or Advanced, there should be some kind of certificate manager.
 
 The browser's certificate store should have several sections, one of them,
-probably empty is for client certificates, since HTTPS can also authenticate
+probably empty, is for client certificates, since HTTPS can also authenticate
 the client through certificates, although this isn't used except for some
 very specific corporate environments.
 The section you want to look at is the 'Authorities' section where the CA
@@ -216,7 +216,7 @@ certificates.
 
 If you do a web search for 'SSL Certificates' you'll find many sellers of
 digital certificates. You'll find that "wildcard" certificates are usually
-a bit  more expensive.
+a bit more expensive.
 
 ### Wildcard certificates
 
@@ -233,14 +233,14 @@ domain `example.org` will not work.
 Additional domains (including the naked domain) may be added in the extension
 "SubjectAltName".
 
-To check this out point your browser to `https://mozilla.org` (or some other
+To check this out, point your browser to `https://mozilla.org` (or some other
 HTTPS server), then click the lock icon before the URL, there should be a way
 to see the certificate being used. Check the subject Common Name and the
 extension Subject Alt Name.
 
 ## OpenSSL
 
-OpenSSL is a cryptography toolkit. Contains many subcommands, each with a
+OpenSSL is a cryptography toolkit. It contains many subcommands, each with a
 manpage of its own e.g. `ca(1)`, `req(1)` , `x509(1)`.
 
 Most of OpenSSL's tools deal with `-in` and `-out` parameters. Usually you
@@ -251,7 +251,7 @@ specify which part of the contents you're interested in, to see all use
 
 ### Generate Keys and Certificate Signing Request (CSR)
 
-Generate an RSA key for the CA:
+Generate an RSA key for the subject:
 ```
 $ openssl genrsa -out example.org.key 2048
 Generating RSA private key, 2048 bit long modulus
@@ -310,7 +310,7 @@ Modulus:
 Exponent: 65537 (0x10001)
 ```
 
-Any copy of the private key should only be help by the entity who is going to
+Any copy of the private key should only be held by the entity who is going to
 be certified. This means the key should never be sent to anyone else,
 **including the certificate issuer**.
 
@@ -368,14 +368,14 @@ Certificate Request:
          ...
 ```
 
-The certificate is then sent to the issuer, and if he approves the request
+The CSR is then sent to the issuer, and if he approves the request
 a certificate should be sent back.
 
 **Make sure** your Signature Algorithm is not MD5. Old OpenSSL configurations
 have `default_md = md5` as default. Browsers reject certificates that use md5
 as a signature algorithm because it has been [found to be insecure][md5harmful].
 
-Notice that there are no extensions, to add extensions an additional config
+Notice that there are no extensions. To add extensions, an additional config
 file is needed. This makes the process a bit more complicated so when you
 buy a wildcard certificate you don't usually need to specify the extension
 SubjectAltName for the naked domain because the issuer will do it for you.
@@ -467,7 +467,7 @@ writing new private key to 'oats.key'
 Because we did not specify a key, OpenSSL uses the information on our
 configuration (`default_bits` and `default_keyfile`) to create one.
 
-Lets see the result:
+Let's see the result:
 
 ```
 $ openssl req -in oats.csr -noout -text
@@ -497,7 +497,7 @@ Certificate Request:
          ...
 ```
 
-Now we can see that there is a `Request Extensions` section with our coveted
+Now we can see that there is a `Requested Extensions` section with our coveted
 `Subject Alternative Name` field.
 
 A CA can still remove these fields or override them when issuing your
@@ -508,7 +508,7 @@ in the final certificate.
 
 Now let's play the CA part.
 
-Generate a key for the subject. It is the same as we did for our subject.
+Generate a key for the CA. It is the same as we did for our subject.
 
 ```
 $ openssl genrsa -out ca.key 2048
@@ -518,7 +518,7 @@ Generating RSA private key, 2048 bit long modulus
 e is 65537 (0x10001)
 ```
 
-Generate a self signed certificate for the CA:
+Generate a self-signed certificate for the CA:
 
 ```
 $ openssl req -new -x509 -key ca.key -out ca.crt
@@ -538,7 +538,7 @@ Common Name (e.g. server FQDN or YOUR name) []:
 Email Address []:An optional company name []:
 ```
 
-OpenSSL uses the information you specify to compile a X.509 certificate using
+OpenSSL uses the information you specify to compile an X.509 certificate using
 the information prompted to the user, the public key that is extracted from the
 specified private key which is also used to generate the signature.
 
@@ -560,7 +560,7 @@ Getting CA Private Key
 Each issued certificate must contain a unique serial number assigned by the CA.
 It must be unique for each certificate given by a given CA.
 OpenSSL keeps the used serial numbers on a file, by default it has the same
-name as the CA certificate file with the extension replace by `srl`.
+name as the CA certificate file with the extension replaced by `srl`.
 So a file named `ca.srl` is created:
 
 ```
@@ -595,10 +595,10 @@ Certificate:
 
 ```
 
-Notice the serial number, in hex is exactly the contents of the created
+Notice that the serial number, in hex, is exactly the contents of the created
 `ca.srl` file.
 
-I then setup an https server using the certificate and the key on port 1443
+I then set up an HTTPS server using the certificate and the key on port 1443
 using [bud][]. Bud is a TLS terminator, i.e. it unwraps https incoming
 connections and proxies them into a backend server as simple http. I forwarded
 bud connections into a static http server with a very simple `index.html`.
@@ -607,7 +607,7 @@ I also added the line `127.0.0.1 www.example.org` to my `/etc/hosts` to make my
 machine resolve the domain into the loopback address.
 
 I then pointed my browser to `https://www.example.org:1443/`. The browser
-immediately complained that certificate was invalid because it did not include
+immediately complained that the certificate was invalid because it did not include
 the signing chain. What this means is the certificate says that the entity
 `C=PT, ST=Lisboa, L=Lisboa, O=Example Org, CN=*.example.org` is certified by
 the entity `C=PT, ST=Lisboa, L=Lisboa, O=Sz CA, OU=SZ CA` but there is no
@@ -631,7 +631,7 @@ Authorities section in the certificate store. And now it works!
 ![](https://i.cloudup.com/OhL6UKbvkM.png)
 
 Well... The browser doesn't give any warning. But it doesn't show the green
-icon you're probably already used to seeing
+icon you're probably already used to seeing.
 
 ![](https://i.cloudup.com/tpp1u2bPAr.png)
 
@@ -702,13 +702,13 @@ Certificate:
 The relevant extension for Extended Validation (EV) is `Certificate Policies`.
 
 Certificate sellers will refuse to issue wildcard certificates with EV, because
-cabforum.org, the regulatory body governing the issuance of EV SSL Certificates
-decided this is a big no no. EV certificates can, however, have as much
-SubjectAltName as you wish.
+cabforum.org, the regulatory body governing the issuance of EV SSL Certificates,
+decided this is a big no-no. EV certificates can, however, have as many
+SubjectAltNames as you wish.
 
 #### `openssl ca`
 
-You can also sign CSRs with the `ca(1)`.
+You can also sign CSRs with `ca(1)`.
 
 First we need a configuration file `ca.conf`:
 
@@ -804,7 +804,7 @@ commonName = supplied
 Remember, you can use `man ca` not only to see details about flags and command
 usage but also about the respective configuration sections and settings.
 
-We need to setup some structure first. The configuration file expects a
+We need to set up some structure first. The configuration file expects a
 `newcerts` directory, and the `index.txt` and `serial` files:
 
 ```
@@ -922,7 +922,7 @@ oats.crt: OK
 
 # That is all
 
-I know there a whole lot of stuff I didn't cover, important things like CRL.
+I know there is a whole lot of stuff I didn't cover, important things like CRL.
 I'm sorry for that. This whole deal looks really messy and I hope we can ditch
 it for something better in the future.
 

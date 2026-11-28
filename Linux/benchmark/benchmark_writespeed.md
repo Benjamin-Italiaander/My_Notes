@@ -37,7 +37,7 @@ Measure how long it takes:
 time dd if=/dev/urandom of=random_file bs=1G count=1
 ```
 
-> 💡 Increase `count=10` for ~10GB, etc.
+> 💡 Use `count=10` for ~10GB, etc.
 
 Alternative example (slightly smaller blocks):
 
@@ -109,7 +109,7 @@ time cp -r random_dir random_dir2
 
 ## 5️⃣ Metadata / IOPS Test (Many Small Files)
 
-To stress metadata performance:
+To stress-test metadata performance:
 
 ```bash
 time bash -c 'for i in $(seq 1 1000); do touch random_dir/$i; done'

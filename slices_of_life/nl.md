@@ -21,7 +21,7 @@ Wat je hier vindt:
 - 🍲 Heerlijke **recepten** die ik graag maak (en natuurlijk opeet!)
 - 📚 Mijn **favoriete boeken** die me inspireren, verrassen of gewoon laten glimlachen
 - 💬 Opbeurende **citaten en gedachten** die me rust en positiviteit geven
-- 🎸 Leuke **muziek** die ik graag speel en leer
+- 🎸 Leuke **muziektabs** die ik graag speel en leer
 - 💻 Mijn handige **Linux-notities** — want ook techniek kan een beetje vreugde brengen!
 
 Dit is mijn **gelukkige plek** — een kleurrijke mix van creativiteit, nieuwsgierigheid en zonnige vibes! ☀️💫

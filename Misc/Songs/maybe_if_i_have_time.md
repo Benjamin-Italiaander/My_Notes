@@ -17,12 +17,12 @@ description: "Songs I would like to learn to play when I have time."
 - [Fly Me to the Moon – Frank Sinatra](https://youtube.com/shorts/wOfQHkaU5mQ?si=1hppwcJVMI3GY0Ks)
 - Ik zou weleens willen weten – Jules de Corte
 
-#### Met Louis en Felix
+#### With Louis and Felix
 
 - Tietenlied
 - Tuintje in mijn hart – Jan Smit
-- [Perfect Day in het Nederlands](https://youtu.be/_olf3ZwHpTg?si=VblHm-FeZcBHBcpO)
+- [Perfect Day in Dutch](https://youtu.be/_olf3ZwHpTg?si=VblHm-FeZcBHBcpO)
 
-Vertalen naar het Engels, of nog spelen:
+To translate into English, or still to play:
 
 - [Ik draag geen foto van je mee](https://youtu.be/6ZWR1FdEMrQ?si=b6rTvb7vtLbnlux9)

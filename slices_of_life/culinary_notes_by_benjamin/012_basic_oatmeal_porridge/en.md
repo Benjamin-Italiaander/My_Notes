@@ -32,7 +32,7 @@ is easy to combine with fruit, nuts, seeds and spices.
 4. Stir regularly to prevent sticking and burning.
 5. Add extra plant-based milk if the porridge is too thick.
 6. Let the porridge rest for 2 minutes.
-7. Divide over four bowls and add toppings if you like.
+7. Divide between four bowls and add toppings if you like.
 
 ## Ratios
 

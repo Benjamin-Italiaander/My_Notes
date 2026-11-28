@@ -35,7 +35,7 @@ Managing the tension between the comfort zone and the call of our potential is w
 
 What separates us from almost all of the animal kingdom is the front part of the brain—the **neocortex** or frontal lobe. It operates in the alpha and beta brainwave states, but it doesn’t fully activate until around **age seven**.
 
-Children operate in delta and theta waves—hence why they sleep a lot and why their world is full of imagination but little critical thinking.
+Children operate in delta and theta waves—which is why they sleep a lot and why their world is full of imagination but little critical thinking.
 This also makes them extremely **impressionable**.
 
 As an old Jesuit saying (often attributed to Aristotle) goes:

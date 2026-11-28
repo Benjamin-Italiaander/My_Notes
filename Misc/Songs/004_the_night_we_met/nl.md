@@ -13,8 +13,8 @@ original: "README.md"
 
 *The Night We Met* (Lord Huron, 2015) is een melancholisch liefdeslied.
 
-- De zanger voelt zich een reiziger die zijn schuld nog niet heeft afgelost en zoekt een spoor terug.
-- Hij wil terug naar **de nacht dat ze elkaar ontmoetten**, zodat hij zichzelf kan vertellen wat hij moet doen — en misschien niet met haar mee te gaan.
+- De zanger is niet de enige reiziger die zijn schuld nog niet heeft afgelost, en hij zoekt opnieuw een spoor om te volgen.
+- Hij wil terug naar **de nacht dat ze elkaar ontmoetten**, zodat hij zichzelf kan vertellen wat hij moet doen — en dat hij niet met haar mee moet gaan.
 - Hij had haar eerst helemaal, toen grotendeels, toen een beetje, en nu helemaal niet meer; hij wordt achtervolgd door haar geest.
 - Hij denkt terug aan het begin, toen de nacht vol angst was, haar ogen vol tranen, en ze elkaar nog niet hadden aangeraakt.
 

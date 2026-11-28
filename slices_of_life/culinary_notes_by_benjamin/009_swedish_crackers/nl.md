@@ -11,7 +11,7 @@ category: "bread"
 ## Ingrediënten
 
 - 6 dl havermout
-- 1 dl haverzemelen (of ander)
+- 1 dl haverzemelen (of andere zemelen)
 - 2 dl zonnebloempitten
 - 2 dl pompoenpitten
 - 2 dl lijnzaad

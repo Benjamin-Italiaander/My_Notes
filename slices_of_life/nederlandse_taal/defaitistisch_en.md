@@ -19,7 +19,7 @@ original: "defaitistisch.md"
 2. **Feeling:** Discouragement, pessimism and resignation.
 3. **Synonyms (Dutch):** moedeloos, mismoedig, pessimistisch, berustend — discouraged, dispirited, pessimistic, resigned.
 
-So a defeatist attitude goes further than mere pessimism. A pessimist expects that something will probably end badly; someone who is **defeatist** may conclude from that that **further effort is pointless**.
+So a defeatist attitude goes further than mere pessimism. A pessimist expects that something will probably end badly; someone who is **defeatist** may conclude from this that **further effort is pointless**.
 
 ### Origin of the word
 

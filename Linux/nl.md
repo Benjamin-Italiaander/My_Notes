@@ -113,7 +113,7 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 | 🇬🇧 English | 🇳🇱 Nederlands |
 |---|---|
 | [Create colored alert boxes in Markdown (MD)](markdown/create_colored_alertboxes_in_markdown.md) | [Gekleurde meldingsvakken maken in Markdown](markdown/create_colored_alertboxes_in_markdown_nl.md) 🤖 |
-| [CSS addup for alert boxes](markdown/addup.md) | [CSS-aanvulling voor meldingsvakken](markdown/addup_nl.md) 🤖 |
+| [CSS add-on for alert boxes](markdown/addup.md) | [CSS-aanvulling voor meldingsvakken](markdown/addup_nl.md) 🤖 |
 
 ### Permissions
 
@@ -151,7 +151,7 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 
 | 🇬🇧 English | 🇳🇱 Nederlands |
 |---|---|
-| [YubiKey on Linux — Get started the safe way](yubikey/README.md) | [YubiKey op Linux — veilig beginnen](yubikey/nl.md) 🤖 |
+| [YubiKey on Linux — Get Started the Safe Way](yubikey/README.md) | [YubiKey op Linux — veilig beginnen](yubikey/nl.md) 🤖 |
 | [YubiKey 1 — Installation (Debian/Ubuntu and Fedora)](yubikey/01_installation.md) | [YubiKey 1 — Installatie (Debian/Ubuntu en Fedora)](yubikey/01_installation_nl.md) 🤖 |
 | [YubiKey 2 — First-time setup (the bare minimum)](yubikey/02_first_time_setup.md) | [YubiKey 2 — Eerste instelling (het absolute minimum)](yubikey/02_first_time_setup_nl.md) 🤖 |
 | [YubiKey 3 — TOTP codes (OATH)](yubikey/03_totp_oath.md) | [YubiKey 3 — TOTP-codes (OATH)](yubikey/03_totp_oath_nl.md) 🤖 |

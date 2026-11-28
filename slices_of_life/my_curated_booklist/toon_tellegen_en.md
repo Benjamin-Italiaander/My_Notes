@@ -20,13 +20,13 @@ eating pies and enormous puddings —
 
 If you now, behind me, on tiptoe, walk out the door
 
-my mouth is full and I can't go on.
+my mouth is full and I can't take any more.
 But footmen, my footmen, prise my jaws open
 and whisper: just think of God, our god...
 
 and slowly I slump down, slide downwards
 and think of God,
 on the big gleaming floor,
-with in the doorway just the heel of your foot.
+with just the heel of your foot still in the doorway.
 
 **If you leave me *now*...**

@@ -9,7 +9,7 @@ draft: false
 
 # Discovering Takamizawa Mokuhansha and the Art of Japanese Woodblock Printing
 
-During my search for *Takamizawa Mokuhansha*, a Japanese wood-block print publisher, I came across the website of **George C. Baxley**, who shares some wonderful images showing how woodblock prints and lithographs are made.  
+During my search for *Takamizawa Mokuhansha*, a Japanese woodblock print publisher, I came across the website of **George C. Baxley**, who shares some wonderful images showing how woodblock prints and lithographs are made.  
 
 On his site, he states:
 
@@ -18,7 +18,7 @@ On his site, he states:
 > – The document may only be used for non-commercial purposes;  
 > – Any copy of this document, or any portion thereof, must include this copyright notice.”
 
-Based on that, I believe I’m allowed to use some of these beautiful images from his site to illustrate how the different wood-block and lithographic prints were created.  
+Based on that, I believe I’m allowed to use some of these beautiful images from his site to illustrate how the different woodblock and lithographic prints were created.  
 
 Baxley’s website also includes a fascinating history of the **Fujiya Hotel**, complete with images, drawings, and lithographs.  
 I decided to keep these here because I really enjoy them and want to share them, especially the Japanese art, which I find particularly inspiring.  
@@ -28,15 +28,15 @@ I decided to keep these here because I really enjoy them and want to share them,
 ## About Takamizawa Mokuhansha (高見沢木版社)
 
 ### Origins & Background  
-Takamizawa Mokuhansha (高見沢木版社) was a **Tokyo-based publisher** specializing in *mokuhanga* (木版画, wood-block printing).  
+Takamizawa Mokuhansha (高見沢木版社) was a **Tokyo-based publisher** specialising in *mokuhanga* (木版画, woodblock printing).  
 The company appears to have been founded or led by brothers **Masuro Takamizawa** and **Tadao Takamizawa** (高見沢 忠雄).  
 Active roughly from the **1930s through the 1980s**, the firm was renowned for **high-quality colour reproductions** of classical ukiyo-e prints as well as a number of original designs.
 
 Their reproductions often included complete sets of historic works, such as **Hiroshige’s _The 53 Stations of the Tōkaidō_**, rendered with remarkable fidelity.  
-Prints by Takamizawa were typically marked with the company’s seal “高見沢木版社”, which confirmed authenticity and separated them from lower-quality reproductions of the era.
+Prints by Takamizawa were typically marked with the company’s seal “高見沢木版社”, which confirmed their authenticity and distinguished them from lower-quality reproductions of the era.
 
 ### Significance  
-Takamizawa Mokuhansha played an important role in preserving and popularizing **traditional Japanese printmaking** during the 20th century.  
+Takamizawa Mokuhansha played an important role in preserving and popularising **traditional Japanese printmaking** during the 20th century.  
 Their studio combined the craftsmanship of hand-carved blocks and hand-printed colours with modern distribution, allowing global audiences to experience the beauty of classic ukiyo-e designs.
 
 ---
@@ -47,7 +47,7 @@ Their studio combined the craftsmanship of hand-carved blocks and hand-printed c
 ![Cherry Blossoms – Takamizawa Mokuhansha](./../../img/Cherry_Blossoms–Takamizawa_Mokuhansha.jpg)  
 **Publisher:** Takamizawa Mokuhansha (Tokyo)  
 **Date:** circa 1950s  
-**Medium:** Colour wood-block print on *washi* paper  
+**Medium:** Colour woodblock print on *washi* paper  
 **Description:** A delicate depiction of cherry blossoms in bloom.  
 **Notes:** Demonstrates the publisher’s refined *bokashi* (gradient shading) and subtle colour layering typical of mid-century Takamizawa prints.  
 
@@ -68,7 +68,7 @@ Their studio combined the craftsmanship of hand-carved blocks and hand-printed c
 **Original Artist:** Utagawa Hiroshige  
 **Publisher:** Takamizawa Mokuhansha  
 **Date:** ca. 1950  
-**Medium:** Multi-colour wood-block print  
+**Medium:** Multi-colour woodblock print  
 **Notes:** Another example from the same reprint series, showing Takamizawa’s exceptional attention to linework and registration precision.  
 
 ---
@@ -83,7 +83,7 @@ Their studio combined the craftsmanship of hand-carved blocks and hand-printed c
 
 ## Closing Thoughts  
 
-Exploring Takamizawa Mokuhansha’s prints deepened my appreciation for how Japan’s wood-block tradition continued well into the modern era.  
+Exploring Takamizawa Mokuhansha’s prints deepened my appreciation for how Japan’s woodblock tradition continued well into the modern era.  
 Each piece connects classical artistry with 20th-century craftsmanship — a quiet testament to how art forms evolve yet remain timeless.
 
 ---

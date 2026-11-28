@@ -46,7 +46,7 @@ category: "bowls"
 ## 🔪 Instructions
 
 1. **Cook the quinoa:**  
-   Rinse quinoa well. Combine with 2 cups water in a pot. Bring to a boil, reduce heat, cover, and simmer for 15 minutes. Fluff with a fork.  
+   Rinse the quinoa well. Combine with 2 cups of water in a pot. Bring to a boil, reduce heat, cover, and simmer for 15 minutes. Fluff with a fork.  
    💡 *Tip:* Cook quinoa in vegetable broth for added flavor.
 
 2. **Sauté chickpeas:**  
@@ -60,7 +60,7 @@ category: "bowls"
    Divide quinoa into 4 bowls. Top with chickpeas, greens, bell pepper, cucumber, and avocado.
 
 5. **Finish with dressing and toppings.**  
-   Drizzle tahini dressing and sprinkle with optional toppings.
+   Drizzle with the tahini dressing and sprinkle with the optional toppings.
 
 ---
 

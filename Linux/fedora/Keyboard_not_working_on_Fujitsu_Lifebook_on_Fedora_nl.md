@@ -1,7 +1,7 @@
 ---
 title: "Toetsenbord werkt niet op een Fujitsu Lifebook met Fedora 36"
 date: 2025-11-18
-description: "Los een dood toetsenbord op een Fujitsu Lifebook U7410 na het installeren van Fedora 36 op met GRUB-kernelopties."
+description: "Herstel met GRUB-kernelopties een toetsenbord dat na de installatie van Fedora 36 niet meer werkt op een Fujitsu Lifebook U7410."
 translated_by_ai: true
 translated_from: "en"
 original: "Keyboard_not_working_on_Fujitsu_Lifebook_on_Fedora.md"

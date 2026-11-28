@@ -46,7 +46,7 @@ This primal pain usually consists of a mix of:
 * **not being good enough**
 * **not being loved**
 
-This primal pain is the core of it all: learning to feel again instead of avoiding.
+This primal pain is the core of it all: learning to feel again instead of avoiding it.
 
 ---
 
@@ -54,7 +54,7 @@ This primal pain is the core of it all: learning to feel again instead of avoidi
 
 These are emotions that *protect* you from feeling the real pain.
 
-Three of them are seen most often as defences:
+These three are the ones most often seen as defences:
 
 ### **❌ Anger**
 Anger protects you from feeling sadness, fear or dependence.

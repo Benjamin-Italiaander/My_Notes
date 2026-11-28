@@ -16,7 +16,7 @@ Keeping track of the number of users logged into a system can be very useful. Th
 who -q | grep "users=" | sed 's/# users=//g'
 ```
 
-For a continuous, real-time update of the user count, pipe it through `watch`:
+For a continuous, real-time update of the user count, run it with `watch`:
 
 ```bash
 watch "who -q | grep 'users=' | sed 's/# users=//g'"

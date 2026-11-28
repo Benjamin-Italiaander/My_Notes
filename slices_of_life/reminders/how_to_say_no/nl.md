@@ -13,7 +13,7 @@ We denken: *“Ik wil hen niet teleurstellen. Ik wil niet dat ze me niet meer le
 En dan zeggen we iets als: *“Oh wauw, dat klinkt geweldig, ik zou heel graag willen… **maar** ik kan niet, ik heb de hele dag meetings.”*
 
 Het probleem is het woord **“maar.”**
-“**Maar**” heeft de neiging alles ervoor te laten verdwijnen.
+“**Maar**” heeft de neiging alles wat ervoor komt uit te wissen.
 Als je zegt: *“Ik hou van je, maar…”* dan voelt alles wat je daarvoor zei ineens minder oprecht.
 
 Daarom kun je het beter omdraaien:

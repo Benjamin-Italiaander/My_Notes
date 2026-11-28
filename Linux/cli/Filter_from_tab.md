@@ -8,7 +8,7 @@ description: "Extract a single column from a text file with awk."
 
 # Extracting a Specific Column in the Linux CLI  
 
-Sometimes, you may need to extract a specific column (or tab-separated field) from a file in the Linux command line.  
+Sometimes you may need to extract a specific column (or tab-separated field) from a file in the Linux command line.  
 
 ### Example File  
 
@@ -52,7 +52,7 @@ H
 
 ### No Need for `cat`  
 
-Using `cat file | awk ...` is unnecessary; `awk` can directly read the file. Always prefer:  
+Using `cat file | awk ...` is unnecessary; `awk` can read the file directly. Always prefer:  
 
 ```bash
 awk '{print $N}' file.txt
