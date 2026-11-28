@@ -23,8 +23,8 @@ These are my notes: the commands I keep forgetting, the fixes I had to dig for, 
 
 | Topic | What's inside |
 |---|---|
-| 🐧 **[Linux](Linux/README.md)** | Commands, fixes and how-tos: SSH, GnuPG, YubiKey, SSL, backups, networking and the CLI tricks I use every day. |
-| 🧮 **[Math](math/KaTeX.md)** | Reminders for writing formulas with KaTeX. |
+| 🐧 **[Linux](Linux/README.md)** | Commands, fixes and how-tos: SSH, GnuPG, YubiKey, SSL, backups, networking, systemd, local AI and the CLI tricks I use every day. |
+| 🧮 **[Math](math/KaTeX.md)** | Writing formulas with KaTeX, and the maths behind security: [key derivation](math/key_derivation_function_en.md) and [TOTP codes](math/totp_explained_en.md). |
 | 🎸 **[Misc](Misc/Songs/README.md)** | Songs I play, and other bits and pieces. |
 | 🧩 **[Quiz](Quiz/8y/001_algemeen.md)** | Weekly quizzes I made for the kids. |
 | 🌈 **[Slices of Life](slices_of_life/README.md)** | Recipes, books, art, quotes and reminders about living well. |

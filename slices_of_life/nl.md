@@ -21,8 +21,12 @@ Wat je hier vindt:
 - 🍲 Heerlijke **recepten** die ik graag maak (en natuurlijk opeet!)
 - 📚 Mijn **favoriete boeken** die me inspireren, verrassen of gewoon laten glimlachen
 - 💬 Opbeurende **citaten en gedachten** die me rust en positiviteit geven
-- 🎸 Leuke **muziektabs** die ik graag speel en leer
-- 💻 Mijn handige **Linux-notities** — want ook techniek kan een beetje vreugde brengen!
+- 💡 **Herinneringen** over mindset, relaties en emoties
+- 🎎 **Japanse kunst** en houtsnededrukken waar ik van houd
+- 🧠 **Minds in context**: gedachten over psychologie en de maatschappij
+- 🗣️ Oude en mooie **Nederlandse woorden** uitgelegd
+
+Zoek je mijn liedjes of mijn Linux-notities? Die hebben een eigen onderdeel: [Diversen](../Misc/Songs/nl.md) en [Linux](../Linux/nl.md).
 
 Dit is mijn **gelukkige plek** — een kleurrijke mix van creativiteit, nieuwsgierigheid en zonnige vibes! ☀️💫
 Pak een kop thee, kijk rustig rond, en misschien vind je hier ook een vonkje geluk! 🌻💖

@@ -155,4 +155,4 @@ journalctl --user -u restic-backup -e      # what happened last time?
 
 ## restic or borg?
 
-[BorgBackup](https://www.borgbackup.org/) works much the same way and is also excellent. I chose restic because it is one binary and can write straight to cloud storage; borg needs borg on the server too, but is a bit faster and has more compression options.
+[BorgBackup](https://www.borgbackup.org/) works much the same way and is also excellent. I chose restic because it is one binary and can write straight to cloud storage; borg needs borg on the server too, but is a bit faster and has more compression options. I use both: see [Backups with BorgBackup](borg_backup.md).

@@ -10,4 +10,5 @@ topic: ["amsterdam"]
 
 # Verwarrende kaart van de gemeente Amsterdam: waar mag ik wel of niet parkeren?
 
-- [Parkeren in vergunninggebied Amsterdam Centrum 1 t/m 4 (pdf)](./Centrum_1-4_20230630.pdf)
+- **Actueel:** [Parkeertarieven en kaart](https://www.amsterdam.nl/parkeren/parkeertarieven-kaart/) op de site van de gemeente: zoek op straat of buurt, met de vergunninggebieden en tarieven van nu.
+- [Parkeren in vergunninggebied Amsterdam Centrum 1 t/m 4 (pdf)](./Centrum_1-4_20230630.pdf), de kaart zoals hij was op **30 juni 2023**. Gebieden en regels veranderen; controleer het altijd op de site van de gemeente.

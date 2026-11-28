@@ -14,7 +14,7 @@ A collection of notes from the small Linux projects I build and experiment with.
 
 ## 📚 Contents
 
-60 notes. 🤖 = translated with AI.
+61 notes. 🤖 = translated with AI.
 
 ### General
 
@@ -29,6 +29,7 @@ A collection of notes from the small Linux projects I build and experiment with.
 
 ### Backup
 
+- [Backups with BorgBackup](backup/borg_backup.md)
 - [Desktop Backups with restic (and the 3-2-1 Rule)](backup/restic_desktop_backups.md)
 
 ### Backup / Tape

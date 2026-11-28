@@ -21,3 +21,4 @@ I created this list mainly to remember the titles, but I also hope it inspires o
 - [Well-loved poetry writers](poetry.md)
 - [Toon Tellegen – Wellustig mors ik om mij heen](toon_tellegen.md) (Dutch poem · [English translation](toon_tellegen_en.md))
 - [Eckhart Tolle – basic principles](the_power_of_now_Eckhart_Tolle_en.md)
+- [The worst books ever written](worst_books_ever_en.md) (and why)

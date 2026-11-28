@@ -19,8 +19,12 @@ Here you’ll find:
 - 🍲 Delicious **food recipes** I love to make (and of course, eat!)  
 - 📚 My **favorite books** that inspire me, surprise me, or simply make me smile  
 - 💬 Uplifting **quotes & thoughts** that fill me with calm and positivity  
-- 🎸 Fun **music tabs** I enjoy playing and learning  
-- 💻 My handy **Linux notes** — because even tech can bring a little joy!  
+- 💡 **Reminders** about mindset, relationships and emotions
+- 🎎 **Japanese art** and woodblock prints I love
+- 🧠 **Minds in context**: thoughts about psychology and society
+- 🗣️ Old and beautiful **Dutch words** explained
+
+Looking for my songs or my Linux notes? They have their own sections: [Misc](../Misc/Songs/README.md) and [Linux](../Linux/README.md).
 
 This is my **happy place** — a colorful mix of creativity, curiosity, and sunshine vibes! ☀️💫  
 Grab a cup of tea, take a peek around, and maybe you’ll find a spark of happiness too! 🌻💖  

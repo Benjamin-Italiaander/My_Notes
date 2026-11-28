@@ -158,4 +158,4 @@ journalctl --user -u restic-backup -e      # what happened last time?
 
 ## restic of borg?
 
-[BorgBackup](https://www.borgbackup.org/) werkt grotendeels hetzelfde en is ook uitstekend. Ik koos restic omdat het één programma is en direct naar cloudopslag kan schrijven; borg heeft ook borg op de server nodig, maar is iets sneller en heeft meer keuze in compressie.
+[BorgBackup](https://www.borgbackup.org/) werkt grotendeels hetzelfde en is ook uitstekend. Ik koos restic omdat het één programma is en direct naar cloudopslag kan schrijven; borg heeft ook borg op de server nodig, maar is iets sneller en heeft meer keuze in compressie. Ik gebruik ze allebei: zie [Back-ups met BorgBackup](borg_backup_nl.md).

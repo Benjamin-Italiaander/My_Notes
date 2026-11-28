@@ -16,7 +16,7 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 
 ## 📚 Inhoud
 
-60 notities. 🤖 = met AI vertaald.
+61 notities. 🤖 = met AI vertaald.
 
 ### Algemeen
 
@@ -31,6 +31,7 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 
 ### Backup
 
+- [Back-ups met BorgBackup](backup/borg_backup_nl.md) 🤖
 - [Back-ups van je computer met restic (en de 3-2-1-regel)](backup/restic_desktop_backups_nl.md) 🤖
 
 ### Backup / Tape

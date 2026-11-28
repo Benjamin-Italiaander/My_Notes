@@ -22,3 +22,4 @@ Ik heb deze lijst vooral gemaakt om de titels te onthouden, maar ik hoop ook dat
 - [Geliefde dichters](poetry_nl.md)
 - [Toon Tellegen – Wellustig mors ik om mij heen](toon_tellegen.md)
 - [Eckhart Tolle – basisprincipes](the_power_of_now_Eckhart_Tolle.md)
+- [De slechtste boeken ooit geschreven](worst_books_ever_nl.md) (en waarom)
