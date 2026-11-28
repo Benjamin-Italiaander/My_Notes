@@ -8,9 +8,6 @@ translated_by_ai: true
 translated_from: "en"
 ---
 
-
----
-
 # Mijn zorgvuldig samengestelde lijst van de slechtste boeken ooit geschreven
 
 ### 1. The Miracle Morning — Hal Elrod

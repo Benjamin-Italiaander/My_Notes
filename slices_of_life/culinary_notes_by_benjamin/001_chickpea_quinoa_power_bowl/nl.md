@@ -16,7 +16,7 @@ category: "bowls"
 **Porties:** 4  
 **Eiwit per portie:** ~20g  
 **Calorieën per portie:** ~480 kcal  
-**Allergenen:** Geen (noten-, soja- en glutenvrij)
+**Allergenen:** Sesam (tahin, sesamzaadjes); noten-, soja- en glutenvrij
 
 ---
 
@@ -75,6 +75,6 @@ category: "bowls"
 ---
 
 ## ✅ Allergeneninfo
-Dit recept is vrij van veelvoorkomende allergenen. Zorg altijd voor schone werkoppervlakken en vermijd kruisbesmetting indien allergieën een rol spelen.
+Dit recept bevat **sesam** (in de tahin en de optionele sesamzaadjes), een van de belangrijkste voedselallergenen. Het is vrij van noten, soja en gluten. Zorg altijd voor schone werkoppervlakken en vermijd kruisbesmetting indien allergieën een rol spelen.
 
 ---

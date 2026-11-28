@@ -375,6 +375,10 @@ a certificate should be sent back.
 have `default_md = md5` as default. Browsers reject certificates that use md5
 as a signature algorithm because it has been [found to be insecure][md5harmful].
 
+**SHA-1 is not safe any more either.** This guide is from 2014: the configuration
+files below use `default_md = sha256`, but the example output still shows
+`sha1WithRSAEncryption` because it was made with the old setting.
+
 Notice that there are no extensions. To add extensions, an additional config
 file is needed. This makes the process a bit more complicated so when you
 buy a wildcard certificate you don't usually need to specify the extension
@@ -404,7 +408,7 @@ encrypt_key = no
 # This option specifies the digest algorithm to use. Possible values include
 # md5 sha1 mdc2. If not present then MD5 is used. This option can be overridden
 # on the command line.
-default_md = sha1
+default_md = sha256
 
 # if set to the value no this disables prompting of certificate fields and just
 # takes values from the config file directly. It also changes the expected
@@ -710,11 +714,10 @@ SubjectAltNames as you wish.
 
 You can also sign CSRs with `ca(1)`.
 
-First we need a configuration file `ca.conf`:
+First we need a configuration file `ca.cnf`:
 
 ```
-# we use 'ca' as the default section because we're usign the ca command
-# we use 'ca' as the default section because we're usign the ca command
+# we use 'ca' as the default section because we're using the ca command
 [ ca ]
 default_ca = my_ca
 
@@ -733,11 +736,11 @@ new_certs_dir = ./newcerts
 # the file containing the CA certificate. Mandatory
 certificate = ./ca.crt
 
-# the file contaning the CA private key. Mandatory
+# the file containing the CA private key. Mandatory
 private_key = ./ca.key
 
 # the message digest algorithm. Remember to not use MD5
-default_md = sha1
+default_md = sha256
 
 # for how many days will the signed certificate be valid
 default_days = 365
@@ -755,50 +758,6 @@ stateOrProvinceName = supplied
 organizationName = supplied
 commonName = supplied
 organizationalUnitName = optional
-commonName = supplied
-
-[ ca ]
-default_ca = my_ca
-
-[ my_ca ]
-#  a text file containing the next serial number to use in hex. Mandatory.
-#  This file must be present and contain a valid serial number.
-serial = ./serial
-
-# the text database file to use. Mandatory. This file must be present though
-# initially it will be empty.
-database = ./index.txt
-
-# specifies the directory where new certificates will be placed. Mandatory.
-new_certs_dir = ./newcerts
-
-# the file containing the CA certificate. Mandatory
-certificate = ./ca.crt
-
-# the file contaning the CA private key. Mandatory
-private_key = ./ca.key
-
-# the message digest algorithm. Remember to not use MD5
-default_md = sha1
-
-# for how many days will the signed certificate be valid
-default_days = 365
-
-# a section with a set of variables corresponding to DN fields
-policy = my_policy
-
-[ my_policy ]
-# if the value is "match" then the field value must match the same field in the
-# CA certificate. If the value is "supplied" then it must be present.
-# Optional means it may be present. Any fields not mentioned are silently
-# deleted.
-countryName = match
-stateOrProvinceName = supplied
-organizationName = supplied
-commonName = supplied
-organizationalUnitName = optional
-commonName = supplied
-
 ```
 
 Remember, you can use `man ca` not only to see details about flags and command

@@ -16,7 +16,7 @@ category: "bowls"
 **Servings:** 4  
 **Protein per Serving:** ~20g  
 **Calories per Serving:** ~480 kcal  
-**Allergens:** None (nut-free, soy-free, gluten-free)
+**Allergens:** Sesame (tahini, sesame seeds); nut-free, soy-free and gluten-free
 
 ---
 
@@ -75,6 +75,6 @@ category: "bowls"
 ---
 
 ## ✅ Allergen Notes
-This recipe is free from common allergens. Always ensure cross-contamination is avoided during preparation if allergies are a concern.
+This recipe contains **sesame** (in the tahini and the optional sesame seeds), one of the major food allergens. It is free from nuts, soy and gluten. Always ensure cross-contamination is avoided during preparation if allergies are a concern.
 
 ---

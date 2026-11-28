@@ -308,6 +308,8 @@ De CSR wordt dan naar de uitgever gestuurd, en als die het verzoek goedkeurt, kr
 
 **Zorg ervoor** dat je ondertekeningsalgoritme niet MD5 is. Oude OpenSSL-configuraties hebben `default_md = md5` als standaard. Browsers weigeren certificaten met MD5 als ondertekeningsalgoritme, omdat dat [onveilig is gebleken][md5harmful].
 
+**Ook SHA-1 is niet meer veilig.** Deze handleiding is uit 2014: de configuratiebestanden hieronder gebruiken `default_md = sha256`, maar de voorbeelduitvoer toont nog `sha1WithRSAEncryption`, omdat die met de oude instelling is gemaakt.
+
 Merk op dat er geen extensies zijn; daarvoor is een extra configuratiebestand nodig. Dat maakt het iets ingewikkelder, dus als je een wildcardcertificaat koopt, hoef je meestal de extensie SubjectAltName voor het kale domein niet zelf op te geven: dat doet de uitgever voor je.
 
 Dit is een voorbeeldconfiguratie voor een CSR:
@@ -334,7 +336,7 @@ encrypt_key = no
 # This option specifies the digest algorithm to use. Possible values include
 # md5 sha1 mdc2. If not present then MD5 is used. This option can be overridden
 # on the command line.
-default_md = sha1
+default_md = sha256
 
 # if set to the value no this disables prompting of certificate fields and just
 # takes values from the config file directly. It also changes the expected
@@ -607,11 +609,10 @@ Verkopers van certificaten weigeren wildcardcertificaten met EV uit te geven, om
 
 Je kunt CSR's ook ondertekenen met `ca(1)`.
 
-Eerst hebben we een configuratiebestand `ca.conf` nodig:
+Eerst hebben we een configuratiebestand `ca.cnf` nodig:
 
 ```
-# we use 'ca' as the default section because we're usign the ca command
-# we use 'ca' as the default section because we're usign the ca command
+# we use 'ca' as the default section because we're using the ca command
 [ ca ]
 default_ca = my_ca
 
@@ -630,11 +631,11 @@ new_certs_dir = ./newcerts
 # the file containing the CA certificate. Mandatory
 certificate = ./ca.crt
 
-# the file contaning the CA private key. Mandatory
+# the file containing the CA private key. Mandatory
 private_key = ./ca.key
 
 # the message digest algorithm. Remember to not use MD5
-default_md = sha1
+default_md = sha256
 
 # for how many days will the signed certificate be valid
 default_days = 365
@@ -652,50 +653,6 @@ stateOrProvinceName = supplied
 organizationName = supplied
 commonName = supplied
 organizationalUnitName = optional
-commonName = supplied
-
-[ ca ]
-default_ca = my_ca
-
-[ my_ca ]
-#  a text file containing the next serial number to use in hex. Mandatory.
-#  This file must be present and contain a valid serial number.
-serial = ./serial
-
-# the text database file to use. Mandatory. This file must be present though
-# initially it will be empty.
-database = ./index.txt
-
-# specifies the directory where new certificates will be placed. Mandatory.
-new_certs_dir = ./newcerts
-
-# the file containing the CA certificate. Mandatory
-certificate = ./ca.crt
-
-# the file contaning the CA private key. Mandatory
-private_key = ./ca.key
-
-# the message digest algorithm. Remember to not use MD5
-default_md = sha1
-
-# for how many days will the signed certificate be valid
-default_days = 365
-
-# a section with a set of variables corresponding to DN fields
-policy = my_policy
-
-[ my_policy ]
-# if the value is "match" then the field value must match the same field in the
-# CA certificate. If the value is "supplied" then it must be present.
-# Optional means it may be present. Any fields not mentioned are silently
-# deleted.
-countryName = match
-stateOrProvinceName = supplied
-organizationName = supplied
-commonName = supplied
-organizationalUnitName = optional
-commonName = supplied
-
 ```
 
 Vergeet niet: met `man ca` zie je niet alleen details over opties en gebruik van het commando, maar ook over de bijbehorende configuratiesecties en -instellingen.

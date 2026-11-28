@@ -29,7 +29,7 @@ Deze snelle vegetarische enchiladas zijn een twist op het traditionele Mexicaans
 
 ### 🥗 Ingrediënten
 
-#### Biologisch:
+#### Hoofdingrediënten:
 - 1 rode ui  
 - 1 teen knoflook  
 - 1 gele paprika  

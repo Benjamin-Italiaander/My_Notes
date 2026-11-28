@@ -37,7 +37,7 @@ Wat ons onderscheidt van bijna alle dieren, is het voorste deel van onze hersene
 Kinderen functioneren in delta- en thetagolven — daarom slapen ze veel en leven ze in een wereld vol fantasie, maar zonder veel kritisch denken.
 Dit maakt hen ook extreem **beïnvloedbaar**.
 
-Zoals een oud jezuïetengezegde (vaak toegeschreven aan Aristoteles) luidt:
+Zoals een oud jezuïetengezegde (meestal toegeschreven aan Ignatius van Loyola, de stichter van de jezuïeten) luidt:
 
 > “Geef me het kind tot zijn zevende, en ik laat je de man zien.”
 

@@ -61,7 +61,7 @@ Onderhoud je starter door deze één keer per week te voeden met 2 delen water e
 
 # Bereidingswijze
 
-Voor dit recept heb je **115 gram zelf gemaakte actieve zuurdesemstarter** en **300 gram water van ongeveer 45°C** nodig.
+Voor dit recept heb je **115 gram zelf gemaakte actieve zuurdesemstarter** en **300 gram water van ongeveer 45°C** nodig, plus **350 gram tarwebloem**, **100 gram volkoren tarwemeel** en **9 gram zout** (2% van het meel).
 
 **Extra nodig:** gietijzeren pan en een rijsmandje.
 
@@ -73,7 +73,7 @@ Meng 300 gram water van ca. 45 graden met 350 gram tarwebloem en 100 gram volkor
 
 ### 2.
 
-Meng de actieve starter door het deeg tot deze helemaal is opgenomen, kneed zo’n 3 minuten en voeg dan het zout toe. Kneed minimaal 3 minuten door.
+Meng de actieve starter door het deeg tot deze helemaal is opgenomen, kneed zo’n 3 minuten en voeg dan de 9 gram zout toe. Kneed minimaal 3 minuten door.
 Check of je een vlies van het deeg kunt trekken: als je een stukje zo ver kunt uitrekken dat er licht doorheen valt zonder dat het scheurt, dan is het goed; zo niet, kneed dan nog een paar minuten door.
 Maak af en toe je handen nat tegen het plakken.
 
@@ -115,7 +115,7 @@ Verwarm de oven mét gietijzeren pan of Dutch oven voor op 240°C.
 
 ### 9.
 
-Stort het brood voorzichtig op een vel bakpapier uit het mandje en snijd de bovenkant een paar cm in met een scherp mes.
+Stort het brood voorzichtig op een vel bakpapier uit het mandje en snijd de bovenkant ongeveer 1 cm diep in met een scherp mes.
 
 ### 10.
 

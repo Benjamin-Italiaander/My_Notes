@@ -61,7 +61,7 @@ Maintain your starter by feeding it once a week with 2 parts water and 3 parts f
 
 # Method
 
-For this recipe you need **115 grams of active homemade sourdough starter** and **300 grams of water at about 45°C**.
+For this recipe you need **115 grams of active homemade sourdough starter** and **300 grams of water at about 45°C**, plus **350 grams of white wheat flour**, **100 grams of wholemeal wheat flour** and **9 grams of salt** (2% of the flour).
 
 **You also need:** a cast-iron pot and a proofing basket (banneton).
 
@@ -73,7 +73,7 @@ In a large bowl, mix 300 grams of water at about 45°C with 350 grams of white w
 
 ### 2.
 
-Mix the active starter into the dough until it is completely absorbed, knead for about 3 minutes, then add the salt. Knead for at least another 3 minutes.
+Mix the active starter into the dough until it is completely absorbed, knead for about 3 minutes, then add the 9 grams of salt. Knead for at least another 3 minutes.
 Check whether you can stretch a membrane from the dough (the windowpane test): if you can stretch a small piece so thin that light shines through without it tearing, it's good; if not, knead for a few more minutes.
 Wet your hands now and then to stop the dough from sticking.
 
@@ -115,7 +115,7 @@ Preheat the oven together with the cast-iron pot or Dutch oven to 240°C (464°F
 
 ### 9.
 
-Carefully turn the bread out of the basket onto a sheet of baking paper and score the top a few cm deep with a sharp knife.
+Carefully turn the bread out of the basket onto a sheet of baking paper and score the top about 1 cm deep with a sharp knife.
 
 ### 10.
 

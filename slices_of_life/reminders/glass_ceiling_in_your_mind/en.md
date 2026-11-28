@@ -38,7 +38,7 @@ What separates us from almost all of the animal kingdom is the front part of the
 Children operate in delta and theta waves—which is why they sleep a lot and why their world is full of imagination but little critical thinking.
 This also makes them extremely **impressionable**.
 
-As an old Jesuit saying (often attributed to Aristotle) goes:
+As an old Jesuit saying (usually attributed to Ignatius of Loyola, the founder of the Jesuits) goes:
 
 > “Give me the child until he is seven, and I will show you the man.”
 

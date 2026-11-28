@@ -3,7 +3,6 @@ title: "Worst Books Ever Written"
 date: 2024-03-24
 description: "A curated list of the worst books ever written"
 draft: false
-original: "worst_books_ever_nl.md"
 ---
 
 # My Curated List of the Worst Books Ever Written
