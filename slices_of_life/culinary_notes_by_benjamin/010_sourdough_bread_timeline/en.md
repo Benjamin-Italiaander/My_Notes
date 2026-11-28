@@ -4,6 +4,7 @@ date: 2025-11-18
 description: "A sourdough loaf with the stretch & fold method and a complete Saturday-to-Sunday timeline."
 emoji: "🍞"
 category: "bread"
+dish: ["breakfast", "lunch"]
 ---
 
 # 🍞 Baking sourdough bread

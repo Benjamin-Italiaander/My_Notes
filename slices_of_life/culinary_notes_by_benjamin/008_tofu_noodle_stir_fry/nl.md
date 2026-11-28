@@ -4,6 +4,7 @@ date: 2016-08-21
 description: "Krokante tofu en noedels uit de wok met groenten en een zoet-pittige gochujangsaus."
 emoji: "🥢"
 category: "main"
+dish: ["dinner"]
 ---
 
 # **Tofu Noodle Stir-Fry**

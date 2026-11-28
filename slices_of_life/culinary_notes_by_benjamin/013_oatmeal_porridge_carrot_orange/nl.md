@@ -4,6 +4,7 @@ date: 2026-11-28
 description: "Twee plantaardige ontbijtrecepten met havermout: carrot cake overnight oats en warme havermout met appel en blauwe bessen."
 emoji: "🥕"
 category: "breakfast"
+dish: ["breakfast"]
 ---
 
 # 🥕 Havermout met wortel en sinaasappel

@@ -4,6 +4,7 @@ date: 2016-07-17
 description: "A quick vegan curry with chickpeas, spinach and coconut milk."
 emoji: "🥥"
 category: "main"
+dish: ["dinner"]
 ---
 
 # 🥥🌿 Chickpea & Spinach Coconut Curry

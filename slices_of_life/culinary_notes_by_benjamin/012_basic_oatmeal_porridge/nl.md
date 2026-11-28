@@ -4,6 +4,7 @@ date: 2026-11-28
 description: "Een eenvoudig plantaardig basisrecept voor havermoutpap, makkelijk te combineren met fruit, noten, zaden en kruiden."
 emoji: "🥣"
 category: "breakfast"
+dish: ["breakfast"]
 ---
 
 # 🥣 Basisrecept havermoutpap

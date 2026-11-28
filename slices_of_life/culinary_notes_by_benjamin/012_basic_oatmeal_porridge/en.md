@@ -4,6 +4,7 @@ date: 2026-11-28
 description: "A simple plant-based base recipe for oatmeal porridge, easy to combine with fruit, nuts, seeds and spices."
 emoji: "🥣"
 category: "breakfast"
+dish: ["breakfast"]
 ---
 
 # 🥣 Basic oatmeal porridge

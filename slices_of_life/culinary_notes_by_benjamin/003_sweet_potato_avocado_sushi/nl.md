@@ -4,6 +4,7 @@ date: 2016-04-18
 description: "Vegan sushirollen met geroosterde zoete aardappel, avocado en kimchi."
 emoji: "🍣"
 category: "main"
+dish: ["starter", "lunch"]
 ---
 
 # 🍣 Vegan Zoete Aardappel & Avocado Sushirollen

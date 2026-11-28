@@ -4,6 +4,7 @@ date: 2026-11-28
 description: "Two plant-based oat breakfasts: carrot cake overnight oats and warm oatmeal with apple and blueberries."
 emoji: "🥕"
 category: "breakfast"
+dish: ["breakfast"]
 ---
 
 # 🥕 Oatmeal with carrot and orange

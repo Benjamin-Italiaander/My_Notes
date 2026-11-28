@@ -4,6 +4,7 @@ date: 2016-06-08
 description: "Een vegan, eiwitrijke bowl met quinoa, krokante kikkererwten, groenten en een tahindressing."
 emoji: "🌱"
 category: "bowls"
+dish: ["lunch", "dinner"]
 ---
 
 # 🌱 Kikkererwten & Quinoa Power Bowl (Vegan & Eiwitrijk)

@@ -4,6 +4,7 @@ date: 2016-06-08
 description: "A vegan, protein-rich bowl with quinoa, crispy chickpeas, vegetables and a tahini dressing."
 emoji: "🌱"
 category: "bowls"
+dish: ["lunch", "dinner"]
 ---
 
 # 🌱 Chickpea & Quinoa Power Bowl (Vegan & Protein-Rich)

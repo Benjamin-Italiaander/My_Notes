@@ -4,6 +4,7 @@ date: 2025-11-18
 description: "Vegan sushi rolls with roasted sweet potato, avocado and kimchi."
 emoji: "🍣"
 category: "main"
+dish: ["starter", "lunch"]
 ---
 
 # 🍣 Vegan Sweet Potato & Avocado Sushi Rolls
