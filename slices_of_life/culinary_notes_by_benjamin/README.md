@@ -19,7 +19,14 @@ description: "My recipe collection, every recipe in English and Dutch."
 
 ## 📚 Index
 
-11 recipes, each in 🇬🇧 English and 🇳🇱 Nederlands.
+13 recipes, each in 🇬🇧 English and 🇳🇱 Nederlands.
+
+### 🌅 Breakfast · Ontbijt
+
+| # | 🇬🇧 English | 🇳🇱 Nederlands |
+|---|---|---|
+| 012 | 🥣 [Basic Oatmeal Porridge](012_basic_oatmeal_porridge/en.md) | 🥣 [Basisrecept Havermoutpap](012_basic_oatmeal_porridge/nl.md) |
+| 013 | 🥕 [Oatmeal with Carrot and Orange](013_oatmeal_porridge_carrot_orange/en.md) | 🥕 [Havermout met Wortel en Sinaasappel](013_oatmeal_porridge_carrot_orange/nl.md) |
 
 ### 🍽️ Main dishes · Hoofdgerechten
 

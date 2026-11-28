@@ -24,7 +24,7 @@ Een eenvoudig en aromatisch linzengerecht met warme Indiase kruiden. Heerlijk me
 ### Overige
 - 1 theelepel **ghee** (of olie)
 - 200–250 g **linzen**
-- 100-200 g **tomatenconcentraat**
+- 100–200 g **tomatenconcentraat**
 - Water (genoeg om de linzen net onder te zetten)
 - **Rijst** om erbij te serveren
 
@@ -49,12 +49,12 @@ Een eenvoudig en aromatisch linzengerecht met warme Indiase kruiden. Heerlijk me
 
 3. **Linzen toevoegen**
 
-   Voeg de **linzen** toe en giet er laag water bij zodat ze goed onder water staan.
+   Voeg de **linzen** toe en giet er water bij, zodat ze goed onder water staan.
 
 4. **Koken**
 
-   Laat de linzen **ongeveer 20 minuten zacht koken**. Zorg dat ze niet droog koken voeg eventueel tijdens het koken water toe, de linzen moeten het water opnemen.
-   
+   Laat de linzen **ongeveer 20 minuten zacht koken**. Zorg dat ze niet droog koken; voeg eventueel tijdens het koken water toe, want de linzen moeten het water opnemen.
+
 5. **Tomaten toevoegen**
 
    Voeg na **15 minuten** het **tomatenconcentraat** toe en roer goed door.

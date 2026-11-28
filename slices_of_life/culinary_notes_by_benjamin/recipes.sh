@@ -21,7 +21,7 @@
 #   date: 2016-09-22
 #   description: "A simple, aromatic lentil dish with warm Indian spices."
 #   emoji: "🍲"
-#   category: "main"          # main | bowls | bread | soups | desserts | snacks | drinks | ...
+#   category: "main"          # breakfast | main | bowls | bread | soups | desserts | snacks | drinks | ...
 #   ---
 set -euo pipefail
 cd "$(dirname "$(readlink -f "$0")")"
@@ -33,6 +33,7 @@ END="<!-- recipe-index:end -->"
 # Category slug -> heading. Unknown categories are shown as-is.
 category_label() {
     case "$1" in
+        breakfast) echo "🌅 Breakfast · Ontbijt" ;;
         main)     echo "🍽️ Main dishes · Hoofdgerechten" ;;
         bowls)    echo "🥗 Bowls & salads · Bowls & salades" ;;
         bread)    echo "🍞 Bread & baking · Brood & bakken" ;;
@@ -44,7 +45,7 @@ category_label() {
     esac
 }
 # Order of categories in the index (others follow alphabetically)
-CATEGORY_ORDER="main bowls soups bread snacks desserts drinks"
+CATEGORY_ORDER="breakfast main bowls soups bread snacks desserts drinks"
 
 # Read a front-matter field from a markdown file (empty if missing)
 fm() {

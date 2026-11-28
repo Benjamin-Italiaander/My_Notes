@@ -1,6 +1,6 @@
 ---
 title: "Lentils with Garam Masala"
-date: 2025-11-18
+date: 2016-09-22
 description: "A simple, aromatic lentil dish with warm Indian spices, served with rice."
 emoji: "🍲"
 category: "main"

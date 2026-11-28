@@ -1,11 +1,12 @@
 ---
-title: "Basis recept havermoutpap"
+title: "Basisrecept Havermoutpap"
 date: 2026-11-28
-description: "Een basisrecept voor havermoutpap."
-linkTitle: "Basisrecept voor havermoutpap"
+description: "Een eenvoudig plantaardig basisrecept voor havermoutpap, makkelijk te combineren met fruit, noten, zaden en kruiden."
+emoji: "🥣"
+category: "breakfast"
 ---
 
-# Basisrecept havermoutpap
+# 🥣 Basisrecept havermoutpap
 
 Een eenvoudig plantaardig basisrecept voor havermoutpap, dat
 gemakkelijk te combineren is met fruit, noten, zaden en kruiden.
@@ -34,6 +35,8 @@ gemakkelijk te combineren is met fruit, noten, zaden en kruiden.
 7. Verdeel over vier kommen en voeg eventueel toppings toe.
 
 ## Verhoudingen
+
+Voor 4 personen. Het basisrecept hierboven is de romige variant.
 
 | Consistentie | Havermout | Plantaardige melk |
 |--------------|-----------|-------------------|
