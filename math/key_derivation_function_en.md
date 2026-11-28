@@ -7,6 +7,8 @@ translated_by_ai: true
 translated_from: "nl"
 original: "key_derivation_function_nl.md"
 
+genre: "explainer"
+topic: ["encryption", "security", "math"]
 ---
 
 

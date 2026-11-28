@@ -4,6 +4,8 @@ date: 2016-05-02
 description: "Esther Perel over de paradox van veiligheid en verlangen in langdurige relaties, en hoe je die overwint."
 category: "relationships"
 aliases: ["/slices_of_life/reminders/NL/NL_Esther_Perel_Wat_wij_zoeken/"]
+genre: "reminder"
+topic: ["relationships"]
 ---
 
 # 1. De paradox binnen een veilige relatie

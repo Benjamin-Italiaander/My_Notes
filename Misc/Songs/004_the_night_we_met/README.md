@@ -2,6 +2,8 @@
 title: "The Night We Met"
 date: 2016-08-01
 description: "Lyrics and chords of The Night We Met by Lord Huron."
+genre: "song"
+topic: ["music"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](nl.md)*

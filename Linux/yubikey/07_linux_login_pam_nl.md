@@ -5,6 +5,8 @@ description: "Gebruik je YubiKey voor sudo, het bureaublad (GDM) en inloggen op 
 translated_by_ai: true
 translated_from: "en"
 original: "07_linux_login_pam.md"
+genre: "guide"
+topic: ["security", "hardware"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](07_linux_login_pam.md).* De commando's zijn niet vertaald.

@@ -4,6 +4,8 @@ date: 2016-12-20
 description: "Why people today find it hard to love: too defensive, too protective, too locked in their phones."
 category: "relationships"
 aliases: ["/slices_of_life/reminders/EN/EN_modern_love/"]
+genre: "reminder"
+topic: ["relationships"]
 ---
 
 # Modern Love and Emotional Defensiveness

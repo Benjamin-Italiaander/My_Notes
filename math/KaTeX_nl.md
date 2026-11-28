@@ -6,6 +6,8 @@ math: true
 translated_by_ai: true
 translated_from: "en"
 original: "KaTeX.md"
+genre: "tip"
+topic: ["math", "writing"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](KaTeX.md).*

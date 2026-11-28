@@ -5,6 +5,8 @@ description: "Een herinnering dat vriendelijk zijn meestal beter is dan gelijk k
 category: "relationships"
 translated_by_ai: true
 translated_from: "en"
+genre: "reminder"
+topic: ["relationships"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](en.md).*

@@ -5,6 +5,8 @@ description: "Zo maak je gekleurde meldings-, fout-, waarschuwings-, succes- en 
 translated_by_ai: true
 translated_from: "en"
 original: "create_colored_alertboxes_in_markdown.md"
+genre: "guide"
+topic: ["writing"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](create_colored_alertboxes_in_markdown.md).*

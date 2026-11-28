@@ -3,6 +3,8 @@ title: "Date command in bash"
 date: 2023-02-27T14:12:45+01:00
 description: "Small examples of the date command: weekday number and quarter of the year."
 draft: false
+genre: "tip"
+topic: ["shell"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](date_command_nl.md)*

@@ -3,6 +3,8 @@ title: "KaTeX"
 date: 2016-08-28
 description: "Reminders for writing fractions, aligned equations and brackets with KaTeX."
 math: true
+genre: "tip"
+topic: ["math", "writing"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](KaTeX_nl.md)*

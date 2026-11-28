@@ -2,6 +2,8 @@
 title: "Allow a User to Access Serial (TTY) Devices"
 date: 2016-11-14
 description: "Give a Linux user access to serial devices such as /dev/ttyUSB0 with the dialout group."
+genre: "tip"
+topic: ["hardware", "shell"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](allow_tty_nl.md)*

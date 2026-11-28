@@ -5,6 +5,8 @@ description: "Gebruik find om bestanden te tonen en verborgen bestanden en mappe
 translated_by_ai: true
 translated_from: "en"
 original: "find_exclude_hidden_files.md"
+genre: "tip"
+topic: ["shell"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](find_exclude_hidden_files.md).*

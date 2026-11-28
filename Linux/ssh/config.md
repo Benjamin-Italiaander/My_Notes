@@ -2,6 +2,8 @@
 title: "SSH config file"
 date: 2016-10-30
 description: "Examples of the SSH client config file: users, keys, agent forwarding and jump hosts."
+genre: "reference"
+topic: ["ssh"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](config_nl.md)*

@@ -2,6 +2,8 @@
 title: "First Tape Commands in Linux"
 date: 2016-05-11
 description: "First steps with tape drives and autoloaders on Linux: lsscsi, mt, mtx and the LTO-9 calibration warning."
+genre: "guide"
+topic: ["backup", "hardware"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](first-tape-commands-in-linux_nl.md)*

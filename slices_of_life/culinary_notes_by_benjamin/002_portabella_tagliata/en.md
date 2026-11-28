@@ -5,6 +5,8 @@ description: "Marinated portabella mushrooms on a potato and parsnip mash with r
 emoji: "🌿"
 category: "main"
 dish: ["dinner"]
+genre: "recipe"
+topic: ["cooking", "vegan"]
 ---
 
 # 🌿 Portabella Tagliata (Vegetarian Italian Style)

@@ -4,6 +4,8 @@ date: 2016-02-12
 description: "Álvaro Obregón: do not fear the enemies who attack you, fear the friends who flatter you."
 source: "Álvaro Obregón"
 aliases: ["/slices_of_life/quotes_for_life/0007_trust_and_deception/"]
+genre: "quote"
+topic: ["relationships"]
 ---
 
 ## Álvaro Obregón on Trust and Deception

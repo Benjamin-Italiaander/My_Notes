@@ -3,6 +3,8 @@ title: "Key Derivation Function"
 date: 2016-10-28
 description: "Key Derivation Function uitgelegd in het Nederlands"
 math: true
+genre: "explainer"
+topic: ["encryption", "security", "math"]
 ---
 
 # Key Derivation Function (KDF)

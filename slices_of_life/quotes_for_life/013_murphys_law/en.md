@@ -4,6 +4,8 @@ date: 2025-11-18
 description: "Murphy's law and its digital corollaries, with a wink at computer science."
 translated_by_ai: true
 translated_from: "nl"
+genre: "quote"
+topic: ["humour"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](nl.md).*

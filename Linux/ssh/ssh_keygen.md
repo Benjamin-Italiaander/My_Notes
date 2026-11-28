@@ -10,6 +10,8 @@ keywords:
     - sshkeypair
     - ssh-keygen
     - ED25519
+genre: "guide"
+topic: ["ssh", "security"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](ssh_keygen_nl.md)*

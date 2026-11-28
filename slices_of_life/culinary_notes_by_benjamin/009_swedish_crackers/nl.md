@@ -5,6 +5,8 @@ description: "Krokante crackers van havermout en zaden, makkelijk te maken en la
 emoji: "🍘"
 category: "bread"
 dish: ["lunch", "snack"]
+genre: "recipe"
+topic: ["baking"]
 ---
 
 # Zweedse crackers

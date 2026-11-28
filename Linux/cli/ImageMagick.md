@@ -2,6 +2,8 @@
 title: "ImageMagick"
 date: 2016-10-10
 description: "Convert, resize and batch-process images and PDFs with ImageMagick's convert and mogrify."
+genre: "reference"
+topic: ["images", "shell"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](ImageMagick_nl.md)*

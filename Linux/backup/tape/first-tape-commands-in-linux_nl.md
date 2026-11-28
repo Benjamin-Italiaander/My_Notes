@@ -5,6 +5,8 @@ description: "De eerste stappen met tapedrives en autoloaders op Linux: lsscsi, 
 translated_by_ai: true
 translated_from: "en"
 original: "first-tape-commands-in-linux.md"
+genre: "guide"
+topic: ["backup", "hardware"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](first-tape-commands-in-linux.md).*

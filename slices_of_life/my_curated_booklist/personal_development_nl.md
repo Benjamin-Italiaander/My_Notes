@@ -5,6 +5,8 @@ description: "Boeken over persoonlijke ontwikkeling."
 translated_by_ai: true
 translated_from: "en"
 original: "personal_development.md"
+genre: "list"
+topic: ["books", "mindset"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](personal_development.md).*

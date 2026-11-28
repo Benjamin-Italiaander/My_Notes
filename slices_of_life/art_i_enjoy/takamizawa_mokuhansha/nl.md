@@ -5,6 +5,8 @@ description: "Kennismaking met Takamizawa Mokuhansha en de kunst van de Japanse 
 translated_by_ai: true
 translated_from: "en"
 original: "README.md"
+genre: "article"
+topic: ["japanese-art", "woodblock-prints"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](README.md).*

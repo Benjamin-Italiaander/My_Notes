@@ -4,6 +4,8 @@ date: 2016-12-12
 description: "JOMO: choosing to step away from the noise and focus on what truly matters."
 category: "mindset"
 aliases: ["/slices_of_life/reminders/EN/joy_of_missig_out/", "/slices_of_life/reminders/EN/joy_of_missing_out/"]
+genre: "reminder"
+topic: ["mindset", "mindfulness"]
 ---
 
 ## The Joy of Missing Out (JOMO)

@@ -5,6 +5,8 @@ description: "A quick four-step emotion check (recognise, accept, take time, act
 category: "emotions"
 translated_by_ai: true
 translated_from: "nl"
+genre: "reminder"
+topic: ["emotions"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](nl.md).* HATA comes from the Dutch words *Herken, Accepteer, Tijd geven, Actie*.

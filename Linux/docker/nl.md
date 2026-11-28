@@ -5,6 +5,8 @@ description: "De Docker-commando's die ik steeds vergeet: images en containers b
 translated_by_ai: true
 translated_from: "en"
 original: "README.md"
+genre: "reference"
+topic: ["virtualization"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](README.md).*

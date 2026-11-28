@@ -2,6 +2,8 @@
 title: "List outgoing connections"
 date: 2016-04-02
 description: "List the remote addresses of outgoing TCP and UDP connections with netstat or ss."
+genre: "tip"
+topic: ["networking", "shell"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](outgoing_connections_nl.md)*

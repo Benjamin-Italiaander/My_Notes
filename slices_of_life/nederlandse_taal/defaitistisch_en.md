@@ -5,6 +5,8 @@ description: "What the Dutch word defaitistisch (defeatist) means, where it come
 translated_by_ai: true
 translated_from: "nl"
 original: "defaitistisch.md"
+genre: "explainer"
+topic: ["dutch-language"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](defaitistisch.md).*

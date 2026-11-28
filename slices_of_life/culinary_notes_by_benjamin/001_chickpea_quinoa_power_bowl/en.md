@@ -5,6 +5,8 @@ description: "A vegan, protein-rich bowl with quinoa, crispy chickpeas, vegetabl
 emoji: "🌱"
 category: "bowls"
 dish: ["lunch", "dinner"]
+genre: "recipe"
+topic: ["cooking", "vegan"]
 ---
 
 # 🌱 Chickpea & Quinoa Power Bowl (Vegan & Protein-Rich)

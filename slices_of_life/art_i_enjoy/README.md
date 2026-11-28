@@ -3,6 +3,8 @@ title: "How I started with my art projects"
 date: 2025-09-01
 description: "A short introduction to my art hobby: how I fell in love with traditional Japanese art."
 draft: false
+genre: "article"
+topic: ["japanese-art"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](nl.md)*

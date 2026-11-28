@@ -4,6 +4,8 @@ date: 2016-08-08
 description: "A reminder that being kind is usually better than being right."
 category: "relationships"
 aliases: ["/slices_of_life/reminders/EN/being_right/"]
+genre: "reminder"
+topic: ["relationships"]
 ---
 
 # Being right or being kind

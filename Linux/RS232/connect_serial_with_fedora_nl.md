@@ -5,6 +5,8 @@ description: "Maak vanuit Linux met Kermit verbinding met de seriële console va
 translated_by_ai: true
 translated_from: "en"
 original: "connect_serial_with_fedora.md"
+genre: "guide"
+topic: ["networking", "hardware"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](connect_serial_with_fedora.md).*

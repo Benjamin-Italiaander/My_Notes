@@ -5,6 +5,8 @@ description: "What a Pyrrhic victory is and where the expression comes from."
 translated_by_ai: true
 translated_from: "nl"
 original: "pyrrusoverwinning.md"
+genre: "explainer"
+topic: ["dutch-language"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](pyrrusoverwinning.md).*

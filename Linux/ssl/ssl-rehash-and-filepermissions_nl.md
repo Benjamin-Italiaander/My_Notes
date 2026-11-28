@@ -5,6 +5,8 @@ description: "Een script dat certificaatbundels maakt, OpenSSL-hashlinks aanmaak
 translated_by_ai: true
 translated_from: "en"
 original: "ssl-rehash-and-filepermissions.md"
+genre: "tip"
+topic: ["tls"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](ssl-rehash-and-filepermissions.md).*

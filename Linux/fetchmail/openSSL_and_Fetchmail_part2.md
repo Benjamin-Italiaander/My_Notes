@@ -4,6 +4,8 @@ date: 2022-08-24
 description: "Make fetchmail verify certificates on Fedora 36: save the certificate chain and create c_rehash links."
 author: Benjamin Italiaander
 keywords: OPENSSL
+genre: "fix"
+topic: ["email", "tls"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](openSSL_and_Fetchmail_part2_nl.md)*

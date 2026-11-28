@@ -2,6 +2,8 @@
 title: "Extract a Column"
 date: 2016-06-03
 description: "Extract a single column from a text file with awk."
+genre: "tip"
+topic: ["shell"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](Filter_from_tab_nl.md)*

@@ -6,6 +6,8 @@ math: true
 translated_by_ai: true
 translated_from: "nl"
 original: "001_algemeen.md"
+genre: "quiz"
+topic: ["kids"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](001_algemeen.md).* Questions that are Dutch wordplay (hidden words, anagrams, spelling) were replaced with English puzzles of the same kind.

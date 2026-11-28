@@ -6,6 +6,8 @@ math: true
 translated_by_ai: true
 translated_from: "en"
 original: "KaTeX_function_list.md"
+genre: "reference"
+topic: ["math", "writing"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](KaTeX_function_list.md).* De commando's en voorbeelden zijn niet vertaald. Bron: de officiële [KaTeX-documentatie](https://katex.org/docs/supported.html).

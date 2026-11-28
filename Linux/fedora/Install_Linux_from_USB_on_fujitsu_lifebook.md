@@ -4,6 +4,8 @@ date: 2021-01-01
 description: 'Install Linux from USB on a Fujitsu Lifebook'
 section: Linux
 author: 'benjamin-italiaander'
+genre: "guide"
+topic: ["desktop", "hardware"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](Install_Linux_from_USB_on_fujitsu_lifebook_nl.md)*

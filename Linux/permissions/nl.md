@@ -5,6 +5,8 @@ description: "Kopieer rechten en eigenaar van het ene bestand naar het andere me
 translated_by_ai: true
 translated_from: "en"
 original: "README.md"
+genre: "tip"
+topic: ["shell"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](README.md).*

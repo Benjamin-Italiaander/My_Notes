@@ -5,6 +5,8 @@ description: "Een eenvoudig, aromatisch linzengerecht met warme Indiase kruiden,
 emoji: "🍲"
 category: "main"
 dish: ["dinner"]
+genre: "recipe"
+topic: ["cooking"]
 ---
 
 # 🍲 Linzen met Garam Masala

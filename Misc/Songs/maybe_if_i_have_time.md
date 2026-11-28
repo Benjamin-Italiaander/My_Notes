@@ -2,6 +2,8 @@
 title: "Maybe If I Have Time"
 date: 2016-08-22
 description: "Songs I would like to learn to play when I have time."
+genre: "list"
+topic: ["music"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](maybe_if_i_have_time_nl.md)*

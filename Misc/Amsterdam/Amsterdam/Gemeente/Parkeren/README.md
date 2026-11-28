@@ -2,6 +2,8 @@
 title: "Parkeren"
 date: 2016-05-20
 description: "De kaart van de gemeente Amsterdam met de parkeervergunninggebieden in Centrum."
+genre: "reference"
+topic: ["amsterdam"]
 ---
 
 *🇬🇧 [Read this page in English](en.md)*

@@ -5,6 +5,8 @@ description: "Maak TOTP-codes in de terminal met oathtool, met het geheim versle
 translated_by_ai: true
 translated_from: "en"
 original: "bash_otp_generator.md"
+genre: "tip"
+topic: ["security", "encryption", "shell"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](bash_otp_generator.md).*

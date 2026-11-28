@@ -5,6 +5,8 @@ description: "Sneltoetsen om vensters tussen werkbladen te verplaatsen op het Fe
 translated_by_ai: true
 translated_from: "en"
 original: "fedora_desktop_shortcut.MD"
+genre: "tip"
+topic: ["desktop"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](fedora_desktop_shortcut.MD).*

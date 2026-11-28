@@ -5,6 +5,8 @@ description: "Liedjes die ik graag wil leren spelen als ik tijd heb."
 translated_by_ai: true
 translated_from: "en"
 original: "maybe_if_i_have_time.md"
+genre: "list"
+topic: ["music"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](maybe_if_i_have_time.md).* Titels en artiesten blijven zoals ze zijn.

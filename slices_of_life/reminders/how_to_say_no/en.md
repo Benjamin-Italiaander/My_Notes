@@ -4,6 +4,8 @@ date: 2016-11-22
 description: "How to say no kindly and clearly: start with the no, end with gratitude."
 category: "relationships"
 aliases: ["/slices_of_life/reminders/EN/EN_how_to_say_no/"]
+genre: "reminder"
+topic: ["relationships"]
 ---
 
 # How to say no the right way

@@ -5,6 +5,8 @@ description: "Alfred Lunt: er is niets dat ik zo nodig heb als voedsel voor mijn
 source: "Alfred Lunt"
 translated_by_ai: true
 translated_from: "en"
+genre: "quote"
+topic: ["psychology"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](en.md).*

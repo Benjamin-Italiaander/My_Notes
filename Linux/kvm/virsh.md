@@ -2,6 +2,8 @@
 title: "Virsh: find the display port of a VM"
 date: 2016-09-13
 description: "Find the local SPICE/VNC display port of a running KVM virtual machine with virsh."
+genre: "tip"
+topic: ["virtualization"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](virsh_nl.md)*

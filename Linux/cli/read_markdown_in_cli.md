@@ -2,6 +2,8 @@
 title: "Read Markdown in the CLI"
 date: 2016-11-22
 description: "Tools for reading Markdown in the terminal: Glow, Frogmouth, mdless and markdownlint."
+genre: "tip"
+topic: ["writing", "shell"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](read_markdown_in_cli_nl.md)*

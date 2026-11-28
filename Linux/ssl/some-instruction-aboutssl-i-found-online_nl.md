@@ -5,6 +5,8 @@ description: "Een handleiding (van Igor Soarez) om je eigen certificaatautoritei
 translated_by_ai: true
 translated_from: "en"
 original: "some-instruction-aboutssl-i-found-online.md"
+genre: "guide"
+topic: ["tls", "encryption"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](some-instruction-aboutssl-i-found-online.md).* Commando's, uitvoer en configuratiebestanden zijn niet vertaald. Het origineel is uit 2014; gebruik tegenwoordig SHA-256 in plaats van SHA-1.

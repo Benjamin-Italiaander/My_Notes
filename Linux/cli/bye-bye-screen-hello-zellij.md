@@ -2,6 +2,8 @@
 title: "Bye Bye Screen, Hello Zellij"
 date: 2016-03-28
 description: "Zellij, a modern terminal multiplexer that replaces screen and tmux, plus a fix for copy-paste."
+genre: "guide"
+topic: ["shell"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](bye-bye-screen-hello-zellij_nl.md)*

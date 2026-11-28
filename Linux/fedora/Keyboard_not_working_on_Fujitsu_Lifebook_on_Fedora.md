@@ -11,6 +11,8 @@ keywords:
     - fujitsu lifebook u7410
     - lifebook
     - U7410
+genre: "fix"
+topic: ["desktop", "hardware"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](Keyboard_not_working_on_Fujitsu_Lifebook_on_Fedora_nl.md)*

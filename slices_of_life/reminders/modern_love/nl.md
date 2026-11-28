@@ -4,6 +4,8 @@ date: 2016-12-20
 description: "Waarom mensen het tegenwoordig moeilijk vinden om lief te hebben."
 category: "relationships"
 aliases: ["/slices_of_life/reminders/NL/NL_modern_love/"]
+genre: "reminder"
+topic: ["relationships"]
 ---
 
 # Moderne liefde en emotionele afweer

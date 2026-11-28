@@ -2,6 +2,8 @@
 title: "De neoliberale samenleving"
 date: 2016-07-13
 description: "Wat een neoliberale samenleving is, waar het vandaan komt en wat voor- en tegenstanders zeggen."
+genre: "explainer"
+topic: ["society"]
 ---
 
 *🇬🇧 [Read this page in English](neoliberale_samenleving_en.md)*

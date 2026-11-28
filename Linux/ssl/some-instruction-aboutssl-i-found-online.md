@@ -2,6 +2,8 @@
 title: "How to Set Up Your Own CA with OpenSSL"
 date: 2016-07-03
 description: "A guide (by Igor Soarez) to setting up your own certificate authority with OpenSSL."
+genre: "guide"
+topic: ["tls", "encryption"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](some-instruction-aboutssl-i-found-online_nl.md)*

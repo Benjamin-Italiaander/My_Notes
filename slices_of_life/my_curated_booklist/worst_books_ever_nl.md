@@ -6,6 +6,8 @@ draft: false
 original: "worst_books_ever_en.md"
 translated_by_ai: true
 translated_from: "en"
+genre: "list"
+topic: ["books"]
 ---
 
 # Mijn zorgvuldig samengestelde lijst van de slechtste boeken ooit geschreven

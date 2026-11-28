@@ -5,6 +5,8 @@ description: "Geef een Linux-gebruiker met de groep dialout toegang tot seriële
 translated_by_ai: true
 translated_from: "en"
 original: "allow_tty.md"
+genre: "tip"
+topic: ["hardware", "shell"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](allow_tty.md).*

@@ -5,6 +5,8 @@ description: "Toon de externe adressen van uitgaande TCP- en UDP-verbindingen me
 translated_by_ai: true
 translated_from: "en"
 original: "outgoing_connections.md"
+genre: "tip"
+topic: ["networking", "shell"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](outgoing_connections.md).*

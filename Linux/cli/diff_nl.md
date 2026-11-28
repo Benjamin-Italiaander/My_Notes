@@ -5,6 +5,8 @@ description: "Vergelijk twee bestanden naast elkaar met diff, eventueel met alle
 translated_by_ai: true
 translated_from: "en"
 original: "diff.md"
+genre: "tip"
+topic: ["shell"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](diff.md).*

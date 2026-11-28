@@ -5,6 +5,8 @@ description: "A proposition: is ADHD partly a by-product of our performance-driv
 translated_by_ai: true
 translated_from: "nl"
 original: "adhd_huidige_samenleving.md"
+genre: "essay"
+topic: ["psychology", "society"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](adhd_huidige_samenleving.md).*

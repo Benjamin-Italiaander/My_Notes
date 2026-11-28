@@ -2,6 +2,8 @@
 title: "Find Files, Excluding Hidden Files"
 date: 2016-09-20
 description: "Use find to list files while skipping hidden files and folders."
+genre: "tip"
+topic: ["shell"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](find_exclude_hidden_files_nl.md)*

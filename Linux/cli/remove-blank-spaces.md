@@ -2,6 +2,8 @@
 title: "Put every word on its own line"
 date: 2016-10-04
 description: "Split text into one word per line with xargs."
+genre: "tip"
+topic: ["shell"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](remove-blank-spaces_nl.md)*

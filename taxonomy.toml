@@ -1,0 +1,387 @@
+# taxonomy.toml — the topics and genres used in the front matter of the notes.
+#
+# Every note can have:
+#   topic: ["security", "ssh"]     what the note is about (one or more)
+#   genre: "guide"                 what kind of page it is (one)
+#
+# Use the short names (the [topic.xxx] / [genre.xxx] keys below) in the front
+# matter, the same in the English and the Dutch file. The website shows the
+# English or Dutch name from this file, and makes an overview page for every
+# topic and genre (tlnd.org/topic/..., tlnd.org/nl/topic/...).
+#
+# A new topic or genre: add a block here, then use it in a note.
+# Fields: emoji, en, nl (the names), en_desc, nl_desc (one line about it);
+# topics also have a group ("tech" or "life") for the overview page.
+
+# ============================================================== genres
+[genre.guide]
+emoji = "🧭"
+en = "Guide"
+nl = "Handleiding"
+en_desc = "Step-by-step explanations to set something up or learn it properly."
+nl_desc = "Stap-voor-stapuitleg om iets in te stellen of goed te leren."
+
+[genre.tip]
+emoji = "💡"
+en = "Tip"
+nl = "Tip"
+en_desc = "Short notes with a handy command or trick."
+nl_desc = "Korte notities met een handig commando of trucje."
+
+[genre.fix]
+emoji = "🔧"
+en = "Fix"
+nl = "Oplossing"
+en_desc = "Solutions for a specific error or problem."
+nl_desc = "Oplossingen voor een specifieke fout of een specifiek probleem."
+
+[genre.reference]
+emoji = "📋"
+en = "Reference"
+nl = "Naslag"
+en_desc = "Cheat sheets and lists to look things up."
+nl_desc = "Spiekbriefjes en lijsten om dingen op te zoeken."
+
+[genre.explainer]
+emoji = "🎓"
+en = "Explainer"
+nl = "Uitleg"
+en_desc = "What a concept, word or idea means and where it comes from."
+nl_desc = "Wat een begrip, woord of idee betekent en waar het vandaan komt."
+
+[genre.essay]
+emoji = "🖋️"
+en = "Essay"
+nl = "Essay"
+en_desc = "Longer pieces with an opinion or a line of thought."
+nl_desc = "Langere stukken met een mening of een gedachtegang."
+
+[genre.article]
+emoji = "📰"
+en = "Article"
+nl = "Artikel"
+en_desc = "Stories and background about something I enjoy."
+nl_desc = "Verhalen en achtergrond over iets waar ik van geniet."
+
+[genre.list]
+emoji = "📑"
+en = "List"
+nl = "Lijst"
+en_desc = "Lists of books, songs and other favourites."
+nl_desc = "Lijsten met boeken, liedjes en andere favorieten."
+
+[genre.recipe]
+emoji = "🍽️"
+en = "Recipe"
+nl = "Recept"
+en_desc = "Recipes I cook and bake myself."
+nl_desc = "Recepten die ik zelf kook en bak."
+
+[genre.quote]
+emoji = "💬"
+en = "Quote"
+nl = "Citaat"
+en_desc = "Quotes I want to remember."
+nl_desc = "Citaten die ik wil onthouden."
+
+[genre.reminder]
+emoji = "📌"
+en = "Reminder"
+nl = "Herinnering"
+en_desc = "Small lessons about living well."
+nl_desc = "Kleine lessen over goed leven."
+
+[genre.poem]
+emoji = "✒️"
+en = "Poem"
+nl = "Gedicht"
+en_desc = "Poems, with what they mean to me."
+nl_desc = "Gedichten, met wat ze voor mij betekenen."
+
+[genre.song]
+emoji = "🎸"
+en = "Song"
+nl = "Lied"
+en_desc = "Songs I play, with lyrics and chords."
+nl_desc = "Liedjes die ik speel, met tekst en akkoorden."
+
+[genre.quiz]
+emoji = "❓"
+en = "Quiz"
+nl = "Quiz"
+en_desc = "Quizzes and puzzles."
+nl_desc = "Quizzen en puzzels."
+
+# ============================================================== topics: Linux & tech
+[topic.shell]
+group = "tech"
+emoji = "💻"
+en = "Shell & command line"
+nl = "Shell & commandoregel"
+en_desc = "Bash, the terminal and handy command-line tools."
+nl_desc = "Bash, de terminal en handige commandoregeltools."
+
+[topic.security]
+group = "tech"
+emoji = "🔐"
+en = "Security"
+nl = "Beveiliging"
+en_desc = "Protecting accounts, logins and systems."
+nl_desc = "Accounts, logins en systemen beveiligen."
+
+[topic.encryption]
+group = "tech"
+emoji = "🔑"
+en = "Encryption"
+nl = "Versleuteling"
+en_desc = "GnuPG, age, OpenSSL and how keys work."
+nl_desc = "GnuPG, age, OpenSSL en hoe sleutels werken."
+
+[topic.ssh]
+group = "tech"
+emoji = "🛰️"
+en = "SSH"
+nl = "SSH"
+en_desc = "SSH keys, configuration and connecting to servers and switches."
+nl_desc = "SSH-sleutels, configuratie en verbinden met servers en switches."
+
+[topic.tls]
+group = "tech"
+emoji = "📜"
+en = "Certificates & TLS"
+nl = "Certificaten & TLS"
+en_desc = "SSL/TLS certificates, CSRs and running your own CA."
+nl_desc = "SSL/TLS-certificaten, CSR's en je eigen CA."
+
+[topic.networking]
+group = "tech"
+emoji = "🌐"
+en = "Networking"
+nl = "Netwerken"
+en_desc = "Switches, serial consoles and network connections."
+nl_desc = "Switches, seriële consoles en netwerkverbindingen."
+
+[topic.backup]
+group = "tech"
+emoji = "💾"
+en = "Backup"
+nl = "Back-up"
+en_desc = "Tape drives, Bareos and keeping data safe."
+nl_desc = "Tapedrives, Bareos en data veilig bewaren."
+
+[topic.email]
+group = "tech"
+emoji = "✉️"
+en = "Email"
+nl = "E-mail"
+en_desc = "Fetching and sending mail from Linux."
+nl_desc = "Mail ophalen en versturen vanuit Linux."
+
+[topic.virtualization]
+group = "tech"
+emoji = "📦"
+en = "Virtualisation & containers"
+nl = "Virtualisatie & containers"
+en_desc = "KVM virtual machines and Docker containers."
+nl_desc = "KVM-virtuele machines en Docker-containers."
+
+[topic.desktop]
+group = "tech"
+emoji = "🖥️"
+en = "Desktop & laptop"
+nl = "Desktop & laptop"
+en_desc = "Fedora on the desktop, laptops and everyday apps."
+nl_desc = "Fedora op de desktop, laptops en dagelijkse apps."
+
+[topic.hardware]
+group = "tech"
+emoji = "🔌"
+en = "Hardware"
+nl = "Hardware"
+en_desc = "YubiKeys, tape drives, serial cables and disks."
+nl_desc = "YubiKeys, tapedrives, seriële kabels en schijven."
+
+[topic.git]
+group = "tech"
+emoji = "🌿"
+en = "Git"
+nl = "Git"
+en_desc = "Version control with Git."
+nl_desc = "Versiebeheer met Git."
+
+[topic.writing]
+group = "tech"
+emoji = "📝"
+en = "Markdown & documentation"
+nl = "Markdown & documentatie"
+en_desc = "Writing notes and documents in Markdown."
+nl_desc = "Notities en documenten schrijven in Markdown."
+
+[topic.images]
+group = "tech"
+emoji = "🖼️"
+en = "Images"
+nl = "Afbeeldingen"
+en_desc = "Converting images and making QR codes."
+nl_desc = "Afbeeldingen omzetten en QR-codes maken."
+
+[topic.math]
+group = "tech"
+emoji = "➗"
+en = "Math"
+nl = "Wiskunde"
+en_desc = "Formulas, KaTeX and the maths behind security."
+nl_desc = "Formules, KaTeX en de wiskunde achter beveiliging."
+
+# ============================================================== topics: life
+[topic.japanese-art]
+group = "life"
+emoji = "🎎"
+en = "Japanese art"
+nl = "Japanse kunst"
+en_desc = "Traditional Japanese art that inspires me."
+nl_desc = "Traditionele Japanse kunst die me inspireert."
+
+[topic.woodblock-prints]
+group = "life"
+emoji = "🪵"
+en = "Woodblock printing"
+nl = "Houtsnededruk"
+en_desc = "How Japanese woodblock prints are made, and the people who make them."
+nl_desc = "Hoe Japanse houtsnededrukken worden gemaakt, en door wie."
+
+[topic.cooking]
+group = "life"
+emoji = "🍳"
+en = "Cooking"
+nl = "Koken"
+en_desc = "Vegetarian dishes for every day."
+nl_desc = "Vegetarische gerechten voor elke dag."
+
+[topic.vegan]
+group = "life"
+emoji = "🌱"
+en = "Vegan"
+nl = "Vegan"
+en_desc = "Fully plant-based recipes."
+nl_desc = "Volledig plantaardige recepten."
+
+[topic.baking]
+group = "life"
+emoji = "🍞"
+en = "Baking"
+nl = "Bakken"
+en_desc = "Sourdough bread, crackers and other baking."
+nl_desc = "Zuurdesembrood, crackers en ander bakwerk."
+
+[topic.psychology]
+group = "life"
+emoji = "🧠"
+en = "Psychology"
+nl = "Psychologie"
+en_desc = "How the mind works: feelings, self-esteem and mental health."
+nl_desc = "Hoe de geest werkt: gevoelens, zelfbeeld en geestelijke gezondheid."
+
+[topic.relationships]
+group = "life"
+emoji = "💞"
+en = "Relationships"
+nl = "Relaties"
+en_desc = "Love, friendship and dealing with other people."
+nl_desc = "Liefde, vriendschap en omgaan met anderen."
+
+[topic.mindset]
+group = "life"
+emoji = "🧭"
+en = "Mindset"
+nl = "Mindset"
+en_desc = "How you look at yourself and the world."
+nl_desc = "Hoe je naar jezelf en de wereld kijkt."
+
+[topic.emotions]
+group = "life"
+emoji = "🌊"
+en = "Emotions & self-care"
+nl = "Emoties & zelfzorg"
+en_desc = "Understanding your feelings and taking care of yourself."
+nl_desc = "Je gevoelens begrijpen en goed voor jezelf zorgen."
+
+[topic.mindfulness]
+group = "life"
+emoji = "🧘"
+en = "Mindfulness"
+nl = "Mindfulness"
+en_desc = "Living in the present moment."
+nl_desc = "Leven in het hier en nu."
+
+[topic.health]
+group = "life"
+emoji = "🍏"
+en = "Health"
+nl = "Gezondheid"
+en_desc = "Habits for a healthy, happy life."
+nl_desc = "Gewoontes voor een gezond en gelukkig leven."
+
+[topic.society]
+group = "life"
+emoji = "🏛️"
+en = "Society"
+nl = "Maatschappij"
+en_desc = "Society, politics and the media."
+nl_desc = "Maatschappij, politiek en de media."
+
+[topic.books]
+group = "life"
+emoji = "📚"
+en = "Books"
+nl = "Boeken"
+en_desc = "Books I recommend (and a few I don't)."
+nl_desc = "Boeken die ik aanraad (en een paar die ik afraad)."
+
+[topic.poetry]
+group = "life"
+emoji = "✒️"
+en = "Poetry"
+nl = "Poëzie"
+en_desc = "Poets and poems I love."
+nl_desc = "Dichters en gedichten waar ik van houd."
+
+[topic.music]
+group = "life"
+emoji = "🎵"
+en = "Music"
+nl = "Muziek"
+en_desc = "Songs I play and want to learn."
+nl_desc = "Liedjes die ik speel en wil leren."
+
+[topic.dutch-language]
+group = "life"
+emoji = "🗣️"
+en = "Dutch language"
+nl = "Nederlandse taal"
+en_desc = "Dutch words and expressions explained."
+nl_desc = "Nederlandse woorden en uitdrukkingen uitgelegd."
+
+[topic.amsterdam]
+group = "life"
+emoji = "🏙️"
+en = "Amsterdam"
+nl = "Amsterdam"
+en_desc = "Practical things about living in Amsterdam."
+nl_desc = "Praktische zaken over wonen in Amsterdam."
+
+[topic.kids]
+group = "life"
+emoji = "🧒"
+en = "For kids"
+nl = "Voor kinderen"
+en_desc = "Quizzes and puzzles for children."
+nl_desc = "Quizzen en puzzels voor kinderen."
+
+[topic.humour]
+group = "life"
+emoji = "😄"
+en = "Humour"
+nl = "Humor"
+en_desc = "Things that make me smile."
+nl_desc = "Dingen waar ik om moet glimlachen."

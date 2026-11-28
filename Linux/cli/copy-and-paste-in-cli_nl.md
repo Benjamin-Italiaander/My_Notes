@@ -5,6 +5,8 @@ description: "Kopieer de uitvoer van een commando naar het klembord met xclip, e
 translated_by_ai: true
 translated_from: "en"
 original: "copy-and-paste-in-cli.md"
+genre: "tip"
+topic: ["shell"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](copy-and-paste-in-cli.md).*

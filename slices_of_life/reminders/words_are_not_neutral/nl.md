@@ -4,6 +4,8 @@ date: 2016-05-10
 description: "Een pleidooi voor journalistieke precisie en één maatstaf in de berichtgeving over Israël."
 category: "society"
 aliases: ["/slices_of_life/reminders/NL/woorden_zijn_niet_neutraal/", "/slices_of_life/reminders/NL/woorden_zijn_niet_neutraal/woorden_zijn_niet_neutraal/"]
+genre: "reminder"
+topic: ["society"]
 ---
 
 # Woorden zijn niet neutraal

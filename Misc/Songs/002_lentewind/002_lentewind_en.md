@@ -5,6 +5,8 @@ description: "What the Dutch song Lentewind is about."
 translated_by_ai: true
 translated_from: "nl"
 original: "002_lentewind.md"
+genre: "song"
+topic: ["music"]
 ---
 
 > 🤖 *This page was written in English with AI, based on the Dutch original. [Read the original lyrics and chords in Dutch](002_lentewind.md).* The song is under copyright, so this page describes the song instead of translating the full lyrics.

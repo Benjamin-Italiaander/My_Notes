@@ -4,6 +4,8 @@ date: 2024-01-01
 description: "Turn command output into a QR code with qrencode, and read QR codes from images with zbarimg."
 section: Linux CLI
 author: 'benjamin-italiaander'
+genre: "tip"
+topic: ["images", "shell"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](qrcode_nl.md)*

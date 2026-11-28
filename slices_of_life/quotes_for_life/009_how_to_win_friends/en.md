@@ -4,6 +4,8 @@ date: 2016-07-29
 description: "My favourite quotes from Dale Carnegie's How to Win Friends and Influence People."
 source: "Dale Carnegie"
 aliases: ["/slices_of_life/quotes_for_life/009_how_to_win_riends/"]
+genre: "quote"
+topic: ["relationships"]
 ---
 
 ### How to Win Friends & Influence People — Quotes

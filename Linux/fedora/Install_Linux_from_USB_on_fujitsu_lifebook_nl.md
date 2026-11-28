@@ -5,6 +5,8 @@ description: "Linux vanaf USB installeren op een Fujitsu Lifebook."
 translated_by_ai: true
 translated_from: "en"
 original: "Install_Linux_from_USB_on_fujitsu_lifebook.md"
+genre: "guide"
+topic: ["desktop", "hardware"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](Install_Linux_from_USB_on_fujitsu_lifebook.md).*

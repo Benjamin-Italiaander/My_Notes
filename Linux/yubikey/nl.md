@@ -5,6 +5,8 @@ description: "Een handleiding per hoofdstuk voor het instellen en gebruiken van 
 translated_by_ai: true
 translated_from: "en"
 original: "README.md"
+genre: "guide"
+topic: ["security", "hardware"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](README.md).* De commando's zijn niet vertaald.

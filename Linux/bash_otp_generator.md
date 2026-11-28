@@ -2,6 +2,8 @@
 title: "Bash OTP Generator"
 date: 2016-06-05
 description: "Generate TOTP codes in the terminal with oathtool, with the secret encrypted by GPG."
+genre: "tip"
+topic: ["security", "encryption", "shell"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](bash_otp_generator_nl.md)*

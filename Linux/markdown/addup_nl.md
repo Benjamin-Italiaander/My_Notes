@@ -5,6 +5,8 @@ description: "De CSS die ik aan easy-pandoc-templates heb toegevoegd voor gekleu
 translated_by_ai: true
 translated_from: "en"
 original: "addup.md"
+genre: "reference"
+topic: ["writing"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](addup.md).* De CSS hieronder is niet vertaald.

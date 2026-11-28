@@ -3,6 +3,8 @@ title: "Eckhart Tolle: basisprincipes van bewustzijn"
 date: 2018-07-23
 description: "De kern van de boeken van Eckhart Tolle"
 draft: false
+genre: "explainer"
+topic: ["books", "mindfulness"]
 ---
 
 *🇬🇧 [Read this page in English](the_power_of_now_Eckhart_Tolle_en.md)*

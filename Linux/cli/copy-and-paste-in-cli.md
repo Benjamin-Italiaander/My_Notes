@@ -2,6 +2,8 @@
 title: "Copy and Paste in the CLI"
 date: 2016-11-03
 description: "Copy command output to the clipboard with xclip, and a handy shell function for it."
+genre: "tip"
+topic: ["shell"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](copy-and-paste-in-cli_nl.md)*

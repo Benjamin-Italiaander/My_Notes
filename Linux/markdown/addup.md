@@ -10,6 +10,8 @@ keywords:
     - html5
     - github-style
     - markdown
+genre: "reference"
+topic: ["writing"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](addup_nl.md)*

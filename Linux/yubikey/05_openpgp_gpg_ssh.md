@@ -3,6 +3,8 @@ title: "YubiKey 5 — OpenPGP: GPG and SSH"
 date: 2025-10-01T12:30:21+01:00
 description: "Create GPG keys, move the subkeys to your YubiKey and use them for signing, encryption and SSH"
 draft: false
+genre: "guide"
+topic: ["security", "encryption", "ssh"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](05_openpgp_gpg_ssh_nl.md)*

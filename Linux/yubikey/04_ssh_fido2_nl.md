@@ -5,6 +5,8 @@ description: "Maak met FIDO2 een SSH-sleutel die op je YubiKey staat (ed25519-sk
 translated_by_ai: true
 translated_from: "en"
 original: "04_ssh_fido2.md"
+genre: "guide"
+topic: ["security", "hardware", "ssh"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](04_ssh_fido2.md).* De commando's zijn niet vertaald.

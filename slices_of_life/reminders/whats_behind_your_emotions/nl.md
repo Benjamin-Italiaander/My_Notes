@@ -4,6 +4,8 @@ date: 2016-11-30
 description: "Het verschil tussen echte gevoelens, oerpijn en afweer, uitgelegd vanuit PRI-therapie."
 category: "emotions"
 aliases: ["/slices_of_life/reminders/NL/NL_whats_behind_the_emotions/"]
+genre: "reminder"
+topic: ["emotions", "psychology"]
 ---
 
 # Echte gevoelens versus afweerreacties

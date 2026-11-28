@@ -5,6 +5,8 @@ description: "Haal de publieke RSA-sleutel die bij een privésleutel hoort eruit
 translated_by_ai: true
 translated_from: "en"
 original: "extract-publickey-from-privatekey-openssl.md"
+genre: "tip"
+topic: ["tls", "encryption"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](extract-publickey-from-privatekey-openssl.md).*

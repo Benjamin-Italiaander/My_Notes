@@ -5,6 +5,8 @@ description: "Herstel met GRUB-kernelopties een toetsenbord dat na de installati
 translated_by_ai: true
 translated_from: "en"
 original: "Keyboard_not_working_on_Fujitsu_Lifebook_on_Fedora.md"
+genre: "fix"
+topic: ["desktop", "hardware"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](Keyboard_not_working_on_Fujitsu_Lifebook_on_Fedora.md).*

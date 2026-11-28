@@ -4,6 +4,8 @@ date: 2016-07-07
 description: "Eckhart Tolle's three choices in any difficult situation: accept it, change it or leave it."
 category: "mindset"
 aliases: ["/slices_of_life/reminders/EN/EN_deal_with_situations/"]
+genre: "reminder"
+topic: ["mindset", "mindfulness"]
 ---
 
 # 🌿 The Eckhart Tolle Formula for Dealing with Difficult Situations

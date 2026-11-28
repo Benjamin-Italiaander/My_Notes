@@ -5,6 +5,8 @@ description: "Het briefje dat Two Gun Crowley achterliet vóór zijn arrestatie:
 source: "Dale Carnegie, Hoe je vrienden wint en invloed uitoefent"
 translated_by_ai: true
 translated_from: "en"
+genre: "quote"
+topic: ["psychology", "relationships"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](en.md).*

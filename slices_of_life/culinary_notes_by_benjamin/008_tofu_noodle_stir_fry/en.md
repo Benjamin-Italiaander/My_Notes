@@ -5,6 +5,8 @@ description: "Crispy tofu and noodles stir-fried with vegetables in a sweet and 
 emoji: "🥢"
 category: "main"
 dish: ["dinner"]
+genre: "recipe"
+topic: ["cooking"]
 ---
 
 # **Tofu Noodle Stir-Fry**

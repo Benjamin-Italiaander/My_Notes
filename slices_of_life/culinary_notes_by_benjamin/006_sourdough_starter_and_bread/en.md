@@ -5,6 +5,8 @@ description: "Make your own sourdough starter in a week and bake a sourdough loa
 emoji: "🫙"
 category: "bread"
 dish: ["breakfast", "lunch"]
+genre: "recipe"
+topic: ["baking"]
 ---
 
 # Sourdough Bread

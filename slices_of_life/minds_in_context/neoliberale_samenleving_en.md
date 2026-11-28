@@ -5,6 +5,8 @@ description: "What a neoliberal society is, where it comes from, and what suppor
 translated_by_ai: true
 translated_from: "nl"
 original: "neoliberale_samenleving.md"
+genre: "explainer"
+topic: ["society"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](neoliberale_samenleving.md).*

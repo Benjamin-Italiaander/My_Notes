@@ -3,6 +3,8 @@ title: "Murphyologische principes"
 date: 2016-05-01
 description: "De wet van Murphy en haar digitale afleidingen, met een knipoog naar de informatica."
 aliases: ["/slices_of_life/quotes_for_life/murpy/", "/slices_of_life/quotes_for_life/murphy/", "/slices_of_life/quotes_for_life/murphy/001_principes/"]
+genre: "quote"
+topic: ["humour"]
 ---
 
 # Murphyologische principes

@@ -5,6 +5,8 @@ description: "A colourful rice bowl with vegetables and a nori omelette, ready i
 emoji: "🍚"
 category: "bowls"
 dish: ["lunch", "dinner"]
+genre: "recipe"
+topic: ["cooking"]
 ---
 
 # Rice bowl with nori omelette

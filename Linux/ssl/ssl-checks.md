@@ -2,6 +2,8 @@
 title: "SSL Checks"
 date: 2016-02-08
 description: "OpenSSL commands to check CSRs, keys, certificates and PKCS#12 files, and whether a key and certificate match."
+genre: "reference"
+topic: ["tls"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](ssl-checks_nl.md)*

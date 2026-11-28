@@ -5,6 +5,8 @@ description: "Tel het aantal ingelogde gebruikers."
 translated_by_ai: true
 translated_from: "en"
 original: "display_number_of_loggedin_users.md"
+genre: "tip"
+topic: ["shell"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](display_number_of_loggedin_users.md).*

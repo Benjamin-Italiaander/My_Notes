@@ -2,6 +2,8 @@
 title: "Later als ik dood ben"
 date: 2016-08-06
 description: "Songtekst met akkoorden van Later als ik dood ben."
+genre: "song"
+topic: ["music"]
 ---
 
 *🇬🇧 [Read this page in English](001_Later_als_ik_dood_ben_en.md)*

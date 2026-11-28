@@ -3,6 +3,8 @@ title: "Benchmark write speed"
 date: 2023-02-27T14:12:45+01:00
 description: "Benchmark how fast a (network) disk handles large files and many small files with dd, split and rsync."
 draft: false
+genre: "tip"
+topic: ["hardware", "shell"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](benchmark_writespeed_nl.md)*

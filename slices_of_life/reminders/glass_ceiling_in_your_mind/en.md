@@ -4,6 +4,8 @@ date: 2016-11-08
 description: "Why intelligent people procrastinate and self-sabotage, and three steps to change your programming."
 category: "mindset"
 aliases: ["/slices_of_life/reminders/EN/EN_the_inner_ceiling/"]
+genre: "reminder"
+topic: ["mindset", "psychology"]
 ---
 
 # The Glass Ceiling in Your Mind

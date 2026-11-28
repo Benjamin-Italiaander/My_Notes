@@ -3,6 +3,8 @@ title: "YubiKey 2 — First-time setup (the bare minimum)"
 date: 2025-10-01T12:30:21+01:00
 description: "Replace every default PIN, PUK and management key before using your YubiKey"
 draft: false
+genre: "guide"
+topic: ["security", "hardware"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](02_first_time_setup_nl.md)*

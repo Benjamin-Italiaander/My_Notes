@@ -5,6 +5,8 @@ description: "Vervang elke standaard-PIN, -PUK en managementsleutel voordat je j
 translated_by_ai: true
 translated_from: "en"
 original: "02_first_time_setup.md"
+genre: "guide"
+topic: ["security", "hardware"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](02_first_time_setup.md).* De commando's zijn niet vertaald.

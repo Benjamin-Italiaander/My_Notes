@@ -5,6 +5,8 @@ description: "Waar The Night We Met van Lord Huron over gaat."
 translated_by_ai: true
 translated_from: "en"
 original: "README.md"
+genre: "song"
+topic: ["music"]
 ---
 
 > 🤖 *Deze pagina is met AI in het Nederlands geschreven op basis van het origineel. [Bekijk de originele tekst en akkoorden](README.md).* Het lied valt onder het auteursrecht; daarom beschrijft deze pagina het lied in plaats van de hele tekst te vertalen.

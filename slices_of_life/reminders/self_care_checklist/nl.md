@@ -4,6 +4,8 @@ date: 2016-03-31
 description: "Een dagelijkse zelfzorg-checklist, gebaseerd op Running on Empty van Jonice Webb."
 category: "emotions"
 aliases: ["/slices_of_life/reminders/NL/NL_Selfcare_Janice_w/", "/slices_of_life/reminders/NL/NL_zelfzorg_checklist/"]
+genre: "reminder"
+topic: ["emotions", "health"]
 ---
 
 # 🧩 Zelfzorg-checklist (dagelijks)

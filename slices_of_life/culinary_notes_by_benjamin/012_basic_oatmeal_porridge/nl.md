@@ -5,6 +5,8 @@ description: "Een eenvoudig plantaardig basisrecept voor havermoutpap, makkelijk
 emoji: "🥣"
 category: "breakfast"
 dish: ["breakfast"]
+genre: "recipe"
+topic: ["cooking", "vegan"]
 ---
 
 # 🥣 Basisrecept havermoutpap

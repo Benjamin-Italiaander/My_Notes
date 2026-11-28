@@ -5,6 +5,8 @@ description: "A daily self-care checklist, based on Running on Empty by Jonice W
 category: "emotions"
 translated_by_ai: true
 translated_from: "nl"
+genre: "reminder"
+topic: ["emotions", "health"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](nl.md).*

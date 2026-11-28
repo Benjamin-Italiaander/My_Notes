@@ -5,6 +5,8 @@ description: "Een weekquiz voor kinderen van ongeveer 8 jaar: taal, raadsels, re
 author: Benjamin Italiaander
 keywords: quiz
 math: true
+genre: "quiz"
+topic: ["kids"]
 ---
 
 *🇬🇧 [Read this page in English](001_algemeen_en.md)*

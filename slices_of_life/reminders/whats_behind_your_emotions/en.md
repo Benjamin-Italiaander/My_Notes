@@ -5,6 +5,8 @@ description: "The difference between real feelings, old childhood pain and defen
 category: "emotions"
 translated_by_ai: true
 translated_from: "nl"
+genre: "reminder"
+topic: ["emotions", "psychology"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](nl.md).*

@@ -5,6 +5,8 @@ description: "OpenSSL-commando's om CSR's, sleutels, certificaten en PKCS#12-bes
 translated_by_ai: true
 translated_from: "en"
 original: "ssl-checks.md"
+genre: "reference"
+topic: ["tls"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](ssl-checks.md).*

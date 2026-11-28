@@ -3,6 +3,8 @@ title: "Wellustig mors ik om mij heen"
 date: 2018-06-12
 description: "Gedicht van Toon Tellegen"
 draft: false
+genre: "poem"
+topic: ["poetry"]
 ---
 
 *🇬🇧 [Read this page in English](toon_tellegen_en.md)*

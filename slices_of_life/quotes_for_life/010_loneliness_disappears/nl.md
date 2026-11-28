@@ -4,6 +4,8 @@ date: 2016-01-20
 description: "Deepak Chopra over eenzaamheid: herstel de verbinding met jezelf."
 source: "Deepak Chopra"
 aliases: ["/slices_of_life/quotes_for_life/010_eenzaamheid_verdwijnt/"]
+genre: "quote"
+topic: ["emotions"]
 ---
 
 # Eenzaamheid verdwijnt zodra je de verbinding met jezelf herstelt

@@ -5,6 +5,8 @@ description: "De juiste rechten voor ~/.ssh, je sleutels, authorized_keys en con
 translated_by_ai: true
 translated_from: "en"
 original: "chmod_ssh_files.md"
+genre: "tip"
+topic: ["ssh", "security"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](chmod_ssh_files.md).*

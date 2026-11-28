@@ -3,6 +3,8 @@ title: "Feliz Navidad"
 date: 2016-02-09
 description: "Lyrics and chords of Feliz Navidad, with a video for a jazzier version."
 aliases: ["/Misc/Songs/003_felice_navidad/"]
+genre: "song"
+topic: ["music"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](003_Feliz_Navidad_nl.md)*

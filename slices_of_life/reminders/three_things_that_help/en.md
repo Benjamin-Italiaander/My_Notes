@@ -4,6 +4,8 @@ date: 2016-12-14
 description: "Three things that always help: compassion, responsibility for yourself, and being the best you can be."
 category: "mindset"
 aliases: ["/slices_of_life/reminders/EN/EN_compassion_determination/"]
+genre: "reminder"
+topic: ["mindset"]
 ---
 
 # Three Things That Always Help Me

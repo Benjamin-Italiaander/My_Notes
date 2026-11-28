@@ -5,6 +5,8 @@ description: "Los de fout 'There is no assurance this key belongs to the named u
 translated_by_ai: true
 translated_from: "en"
 original: "GPG_unusable_public_key.md"
+genre: "fix"
+topic: ["encryption"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](GPG_unusable_public_key.md).*

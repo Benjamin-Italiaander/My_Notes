@@ -5,6 +5,8 @@ description: "Krokante tofu en noedels uit de wok met groenten en een zoet-pitti
 emoji: "🥢"
 category: "main"
 dish: ["dinner"]
+genre: "recipe"
+topic: ["cooking"]
 ---
 
 # **Tofu Noodle Stir-Fry**

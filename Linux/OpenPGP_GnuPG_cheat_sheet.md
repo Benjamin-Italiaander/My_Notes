@@ -2,6 +2,8 @@
 title: "OpenPGP / GnuPG Cheat Sheet"
 date: 2016-03-14
 description: "The GnuPG commands I use most with a YubiKey: the card menu, key status and editing the card."
+genre: "reference"
+topic: ["encryption", "security", "hardware"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](OpenPGP_GnuPG_cheat_sheet_nl.md)*

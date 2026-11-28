@@ -2,6 +2,8 @@
 title: "Pyrrusoverwinning"
 date: 2016-10-16
 description: "Wat een pyrrusoverwinning is en waar de uitdrukking vandaan komt."
+genre: "explainer"
+topic: ["dutch-language"]
 ---
 
 *🇬🇧 [Read this page in English](pyrrusoverwinning_en.md)*

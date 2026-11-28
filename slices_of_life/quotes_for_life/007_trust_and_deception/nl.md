@@ -5,6 +5,8 @@ description: "Álvaro Obregón: vrees niet de vijanden die je aanvallen, vrees d
 source: "Álvaro Obregón"
 translated_by_ai: true
 translated_from: "en"
+genre: "quote"
+topic: ["relationships"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](en.md).*

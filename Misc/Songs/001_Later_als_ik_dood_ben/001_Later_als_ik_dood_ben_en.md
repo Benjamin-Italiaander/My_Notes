@@ -5,6 +5,8 @@ description: "What the Dutch song Later als ik dood ben is about."
 translated_by_ai: true
 translated_from: "nl"
 original: "001_Later_als_ik_dood_ben.md"
+genre: "song"
+topic: ["music"]
 ---
 
 > 🤖 *This page was written in English with AI, based on the Dutch original. [Read the original lyrics and chords in Dutch](001_Later_als_ik_dood_ben.md).* The song is under copyright, so this page describes the song instead of translating the full lyrics.

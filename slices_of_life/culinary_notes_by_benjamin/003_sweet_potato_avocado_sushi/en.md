@@ -5,6 +5,8 @@ description: "Vegan sushi rolls with roasted sweet potato, avocado and kimchi."
 emoji: "🍣"
 category: "main"
 dish: ["starter", "lunch"]
+genre: "recipe"
+topic: ["cooking", "vegan"]
 ---
 
 # 🍣 Vegan Sweet Potato & Avocado Sushi Rolls

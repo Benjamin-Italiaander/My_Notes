@@ -4,6 +4,8 @@ date: 2021-01-01
 description: 'Count logged-in users'
 section: Linux
 author: 'benjamin-italiaander'
+genre: "tip"
+topic: ["shell"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](display_number_of_loggedin_users_nl.md)*

@@ -3,6 +3,8 @@ title: "We zien de wereld zoals wij zijn"
 date: 2016-04-16
 description: "We zien de wereld niet zoals die is, maar zoals wij zijn."
 aliases: ["/slices_of_life/quotes_for_life/012_waarneming_van-de-wereld/", "/slices_of_life/quotes_for_life/012_waarneming_van_de_wereld/"]
+genre: "quote"
+topic: ["mindset"]
 ---
 
 # We zien de wereld zoals wij zijn

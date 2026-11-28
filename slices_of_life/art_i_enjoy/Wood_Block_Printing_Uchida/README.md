@@ -4,6 +4,8 @@ date: 2025-09-01
 description: "The Outline of Japanese Wood Block Print, a booklet from Uchida Wood Block Printing Co."
 draft: false
 aliases: ["/slices_of_life/art_i_enjoy/Wood_Block_Printing_Uchinda/"]
+genre: "article"
+topic: ["japanese-art", "woodblock-prints"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](nl.md)*

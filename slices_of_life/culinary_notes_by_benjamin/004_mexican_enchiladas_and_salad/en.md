@@ -5,6 +5,8 @@ description: "Vegetarian enchiladas with vegetables and cheddar, served with a f
 emoji: "🌯"
 category: "main"
 dish: ["dinner"]
+genre: "recipe"
+topic: ["cooking"]
 ---
 
 # 🇲🇽 Mexican Vegetarian Meal Bundle  

@@ -2,6 +2,8 @@
 title: "Diff: compare two files"
 date: 2016-05-11
 description: "Compare two files side by side with diff, optionally showing only the lines that differ."
+genre: "tip"
+topic: ["shell"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](diff_nl.md)*

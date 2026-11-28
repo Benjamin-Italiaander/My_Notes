@@ -3,6 +3,8 @@ title: "Poetry writers"
 date: 2018-07-23
 description: "Well-loved poets"
 draft: false
+genre: "list"
+topic: ["books", "poetry"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](poetry_nl.md)*

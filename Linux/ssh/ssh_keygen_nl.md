@@ -5,6 +5,8 @@ description: "Best practice voor het maken van een Ed25519-sleutelpaar met ssh-k
 translated_by_ai: true
 translated_from: "en"
 original: "ssh_keygen.md"
+genre: "guide"
+topic: ["ssh", "security"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](ssh_keygen.md).*

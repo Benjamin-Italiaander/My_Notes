@@ -5,6 +5,8 @@ description: "Kleine voorbeelden van het date-commando: het nummer van de weekda
 translated_by_ai: true
 translated_from: "en"
 original: "date_command.md"
+genre: "tip"
+topic: ["shell"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](date_command.md).*

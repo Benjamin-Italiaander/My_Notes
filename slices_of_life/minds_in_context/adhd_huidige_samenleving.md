@@ -2,6 +2,8 @@
 title: "ADHD in de huidige samenleving"
 date: 2016-11-07
 description: "Een stelling: is ADHD deels een bijproduct van de prestatiegerichte, neoliberale samenleving?"
+genre: "essay"
+topic: ["psychology", "society"]
 ---
 
 *🇬🇧 [Read this page in English](adhd_huidige_samenleving_en.md)*

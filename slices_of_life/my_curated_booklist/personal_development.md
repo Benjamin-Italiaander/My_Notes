@@ -3,6 +3,8 @@ title: "Personal development books I recommend"
 date: 2019-08-11
 description: "Books about personal development"
 draft: false
+genre: "list"
+topic: ["books", "mindset"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](personal_development_nl.md)*

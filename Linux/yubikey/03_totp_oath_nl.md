@@ -5,6 +5,8 @@ description: "Bewaar authenticatorcodes (TOTP) op je YubiKey en haal ze op via d
 translated_by_ai: true
 translated_from: "en"
 original: "03_totp_oath.md"
+genre: "guide"
+topic: ["security", "hardware"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](03_totp_oath.md).* De commando's zijn niet vertaald.

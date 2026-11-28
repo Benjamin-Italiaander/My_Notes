@@ -2,6 +2,8 @@
 title: "Lentewind"
 date: 2016-04-28
 description: "Songtekst met akkoorden van Lentewind."
+genre: "song"
+topic: ["music"]
 ---
 
 *🇬🇧 [Read this page in English](002_lentewind_en.md)*

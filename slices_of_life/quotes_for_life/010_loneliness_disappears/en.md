@@ -5,6 +5,8 @@ description: "Deepak Chopra on loneliness: restore the connection with yourself.
 source: "Deepak Chopra"
 translated_by_ai: true
 translated_from: "nl"
+genre: "quote"
+topic: ["emotions"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](nl.md).*

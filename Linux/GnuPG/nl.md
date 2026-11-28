@@ -5,6 +5,8 @@ description: "GnuPG is een complete en vrije implementatie van de OpenPGP-standa
 translated_by_ai: true
 translated_from: "en"
 original: "README.md"
+genre: "fix"
+topic: ["encryption"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](README.md).*

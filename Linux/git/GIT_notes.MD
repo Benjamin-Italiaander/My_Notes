@@ -2,6 +2,8 @@
 title: "Git notes"
 date: 2016-11-30
 description: "Basic Git configuration and how to switch a remote to SSH."
+genre: "tip"
+topic: ["git"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](GIT_notes_nl.md)*

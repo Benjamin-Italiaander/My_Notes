@@ -4,6 +4,8 @@ date: 2016-12-10
 description: "Peter Sage on how your self-image sets the ceiling for your life."
 source: "Peter Sage"
 aliases: ["/slices_of_life/quotes_for_life/008_we_never_rise_above_the_opinion_of_ourselves/"]
+genre: "quote"
+topic: ["mindset"]
 ---
 
 **People will never rise above their opinion of themselves**

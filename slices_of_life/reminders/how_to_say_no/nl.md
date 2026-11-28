@@ -4,6 +4,8 @@ date: 2016-11-22
 description: "Hoe je vriendelijk en duidelijk nee zegt: begin met het nee, eindig met dankbaarheid."
 category: "relationships"
 aliases: ["/slices_of_life/reminders/NL/NL_how_to_say_no/"]
+genre: "reminder"
+topic: ["relationships"]
 ---
 
 # Hoe zeg je op de juiste manier nee?

@@ -4,6 +4,8 @@ date: 2016-07-07
 description: "De drie keuzes van Eckhart Tolle in elke moeilijke situatie: accepteren, veranderen of weggaan."
 category: "mindset"
 aliases: ["/slices_of_life/reminders/NL/NL_deal_with_situations/"]
+genre: "reminder"
+topic: ["mindset", "mindfulness"]
 ---
 
 # 🌿 De formule van Eckhart Tolle voor het omgaan met ongemakkelijke situaties

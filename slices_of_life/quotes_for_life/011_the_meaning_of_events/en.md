@@ -5,6 +5,8 @@ description: "Rabih Alameddine: it is not the events that touch us, but the stor
 source: "Rabih Alameddine"
 translated_by_ai: true
 translated_from: "nl"
+genre: "quote"
+topic: ["mindset"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](nl.md).* *Alameddine writes in English, so this is a translation of the Dutch rendering, not his original wording.*

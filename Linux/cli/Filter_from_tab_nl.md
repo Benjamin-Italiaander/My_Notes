@@ -5,6 +5,8 @@ description: "Haal met awk één kolom uit een tekstbestand."
 translated_by_ai: true
 translated_from: "en"
 original: "Filter_from_tab.md"
+genre: "tip"
+topic: ["shell"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](Filter_from_tab.md).*

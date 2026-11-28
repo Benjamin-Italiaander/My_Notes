@@ -5,6 +5,8 @@ description: "The full list of TeX functions supported by KaTeX, sorted into log
 id: supported
 math: true
 aliases: ["/math/KaTex_funtion_list/"]
+genre: "reference"
+topic: ["math", "writing"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](KaTeX_function_list_nl.md)*

@@ -5,6 +5,8 @@ description: "Zellij, een moderne terminal-multiplexer die screen en tmux vervan
 translated_by_ai: true
 translated_from: "en"
 original: "bye-bye-screen-hello-zellij.md"
+genre: "guide"
+topic: ["shell"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](bye-bye-screen-hello-zellij.md).*

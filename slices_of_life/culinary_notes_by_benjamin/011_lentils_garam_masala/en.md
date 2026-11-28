@@ -5,6 +5,8 @@ description: "A simple, aromatic lentil dish with warm Indian spices, served wit
 emoji: "🍲"
 category: "main"
 dish: ["dinner"]
+genre: "recipe"
+topic: ["cooking"]
 ---
 
 # 🍲 Lentils with Garam Masala

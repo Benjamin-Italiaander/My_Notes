@@ -5,6 +5,8 @@ description: "Een snelle vegan curry met kikkererwten, spinazie en kokosmelk."
 emoji: "🥥"
 category: "main"
 dish: ["dinner"]
+genre: "recipe"
+topic: ["cooking", "vegan"]
 ---
 
 # 🥥🌿 Kikkererwten & Spinazie Kokoscurry

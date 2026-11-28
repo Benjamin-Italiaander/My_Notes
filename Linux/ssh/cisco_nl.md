@@ -5,6 +5,8 @@ description: "Los 'no matching key exchange method found' op bij het verbinden m
 translated_by_ai: true
 translated_from: "en"
 original: "cisco.md"
+genre: "fix"
+topic: ["ssh", "networking"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](cisco.md).*

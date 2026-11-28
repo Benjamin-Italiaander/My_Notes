@@ -4,6 +4,8 @@ date: 2022-08-24
 description: "Fix fetchmail OpenSSL errors by adding the server's certificate fingerprint to .fetchmailrc."
 author: Benjamin Italiaander
 keywords: OPENSSL
+genre: "fix"
+topic: ["email", "tls"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](openSSL_and_Fetchmail_part1_nl.md)*

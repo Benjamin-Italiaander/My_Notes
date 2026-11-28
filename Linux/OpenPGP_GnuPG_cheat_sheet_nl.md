@@ -5,6 +5,8 @@ description: "De GnuPG-commando's die ik het meest gebruik met een YubiKey: het 
 translated_by_ai: true
 translated_from: "en"
 original: "OpenPGP_GnuPG_cheat_sheet.md"
+genre: "reference"
+topic: ["encryption", "security", "hardware"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](OpenPGP_GnuPG_cheat_sheet.md).*

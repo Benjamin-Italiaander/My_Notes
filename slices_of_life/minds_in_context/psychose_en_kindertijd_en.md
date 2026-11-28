@@ -5,6 +5,8 @@ description: "Prompted by The Desert of the Real: how childhood and environment 
 translated_by_ai: true
 translated_from: "nl"
 original: "psychose_en_kindertijd.md"
+genre: "essay"
+topic: ["psychology"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](psychose_en_kindertijd.md).*

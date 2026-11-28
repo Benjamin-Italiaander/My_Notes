@@ -5,6 +5,8 @@ description: "Sneltoetsen voor dagelijks gebruik op de Linux-commandoregel: zoek
 translated_by_ai: true
 translated_from: "en"
 original: "cheatsheet_bash.md"
+genre: "reference"
+topic: ["shell"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](cheatsheet_bash.md).*

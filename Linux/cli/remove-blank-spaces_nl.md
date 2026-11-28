@@ -5,6 +5,8 @@ description: "Splits tekst in één woord per regel met xargs."
 translated_by_ai: true
 translated_from: "en"
 original: "remove-blank-spaces.md"
+genre: "tip"
+topic: ["shell"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](remove-blank-spaces.md).*

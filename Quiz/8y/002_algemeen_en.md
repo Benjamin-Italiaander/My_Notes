@@ -5,6 +5,8 @@ description: "A short weekly quiz for children of about 8."
 translated_by_ai: true
 translated_from: "nl"
 original: "002_algemeen.md"
+genre: "quiz"
+topic: ["kids"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](002_algemeen.md).* Questions that are Dutch wordplay were replaced with English puzzles of the same kind.

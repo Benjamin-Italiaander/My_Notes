@@ -5,6 +5,8 @@ description: "Versleutel bestanden met age met sleutels op de PIV-toepassing van
 translated_by_ai: true
 translated_from: "en"
 original: "06_age_piv.md"
+genre: "guide"
+topic: ["encryption", "hardware"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](06_age_piv.md).* De commando's zijn niet vertaald.

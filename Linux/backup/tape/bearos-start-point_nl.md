@@ -5,6 +5,8 @@ description: "De belangrijkste onderdelen van Bareos en de bconsole-commando's d
 translated_by_ai: true
 translated_from: "en"
 original: "bearos-start-point.md"
+genre: "guide"
+topic: ["backup"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](bearos-start-point.md).*

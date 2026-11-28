@@ -5,6 +5,8 @@ description: "Een kleurrijke rijstbowl met groenten en een nori-omelet, in een h
 emoji: "🍚"
 category: "bowls"
 dish: ["lunch", "dinner"]
+genre: "recipe"
+topic: ["cooking"]
 ---
 
 # Rijstbowl met nori-omelet

@@ -3,6 +3,8 @@ title: "Books to improve your relationships"
 date: 2025-02-21
 description: "Books about love and relationships"
 draft: false
+genre: "list"
+topic: ["books", "relationships"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](relations_nl.md)*

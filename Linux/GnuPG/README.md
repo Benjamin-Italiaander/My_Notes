@@ -4,6 +4,8 @@ date: 2021-01-01
 description: 'GnuPG is a complete and free implementation of the OpenPGP standard'
 section: Linux
 author: 'benjamin-italiaander'
+genre: "fix"
+topic: ["encryption"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](nl.md)*

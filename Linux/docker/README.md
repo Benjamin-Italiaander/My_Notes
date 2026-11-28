@@ -2,6 +2,8 @@
 title: "Docker"
 date: 2016-12-18
 description: "The Docker commands I keep forgetting: build, run, list and clean up images and containers."
+genre: "reference"
+topic: ["virtualization"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](nl.md)*

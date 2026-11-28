@@ -5,6 +5,8 @@ description: "Peter Sage over hoe je zelfbeeld het plafond van je leven bepaalt.
 source: "Peter Sage"
 translated_by_ai: true
 translated_from: "en"
+genre: "quote"
+topic: ["mindset"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](en.md).*

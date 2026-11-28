@@ -5,6 +5,8 @@ description: "A poem by Toon Tellegen, with an English translation of its meanin
 translated_by_ai: true
 translated_from: "nl"
 original: "toon_tellegen.md"
+genre: "poem"
+topic: ["poetry"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](toon_tellegen.md).* This is a literal translation of the meaning, not a published or poetic translation of Tellegen's poem.

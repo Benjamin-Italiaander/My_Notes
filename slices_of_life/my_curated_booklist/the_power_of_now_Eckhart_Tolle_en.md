@@ -5,6 +5,8 @@ description: "The core of Eckhart Tolle's books."
 translated_by_ai: true
 translated_from: "nl"
 original: "the_power_of_now_Eckhart_Tolle.md"
+genre: "explainer"
+topic: ["books", "mindfulness"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](the_power_of_now_Eckhart_Tolle.md).*

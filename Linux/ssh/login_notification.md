@@ -2,6 +2,8 @@
 title: "Login Email Notifications with PAM"
 date: 2016-05-06
 description: "Get an email every time someone logs in over SSH or on the console, using PAM and a small script."
+genre: "guide"
+topic: ["ssh", "security", "email"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](login_notification_nl.md)*

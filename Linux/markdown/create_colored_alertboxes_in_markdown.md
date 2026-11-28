@@ -10,6 +10,8 @@ keywords:
     - html5
     - github-style
     - markdown
+genre: "guide"
+topic: ["writing"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](create_colored_alertboxes_in_markdown_nl.md)*

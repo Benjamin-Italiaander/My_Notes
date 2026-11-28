@@ -22,6 +22,8 @@
 #   date: 2016-02-12
 #   description: "Do not fear the enemies who attack you, fear the friends who flatter you."
 #   source: "Álvaro Obregón"     # optional: who said or wrote it
+#   genre: "quote"              # genre and topic: names from taxonomy.toml (in My_Notes)
+#   topic: ["relationships"]
 #   translated_by_ai: true       # optional: this language version was translated by AI
 #   translated_from: "en"        # optional: the language of the original
 #   ---
@@ -132,7 +134,6 @@ label_in() {  # label_in LABEL LANG
     esac
 }
 
-ai_mark() { [ "$(fm "$1" translated_by_ai)" = "true" ] && printf ' 🤖'; return 0; }
 
 write_quote_readme() {  # DIR EN NL SOURCE
     local d="$1" en="$2" nl="$3" src="$4" main date desc
@@ -182,6 +183,8 @@ new_quote() {
             echo "date: $(date +%F)"
             echo "description: \"$desc\""
             [ -n "$src" ] && echo "source: $(yaml_str "$src")"
+            echo 'genre: "quote"'
+            echo 'topic: ["mindset"]'
             echo "---"
             echo
             echo "$quote"

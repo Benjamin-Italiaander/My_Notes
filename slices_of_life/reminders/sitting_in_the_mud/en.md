@@ -4,6 +4,8 @@ date: 2016-02-07
 description: "Real friendship: when you don't call for help, you deny me the honour of sitting in the mud with you."
 category: "relationships"
 aliases: ["/slices_of_life/reminders/EN/EN_sitting_in_the_mud/"]
+genre: "reminder"
+topic: ["relationships"]
 ---
 
 # Friendship, Loyalty, and Showing Up

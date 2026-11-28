@@ -5,6 +5,8 @@ description: "A simple plant-based base recipe for oatmeal porridge, easy to com
 emoji: "🥣"
 category: "breakfast"
 dish: ["breakfast"]
+genre: "recipe"
+topic: ["cooking", "vegan"]
 ---
 
 # 🥣 Basic oatmeal porridge

@@ -5,6 +5,8 @@ description: "Los de melding 'Firefox is al actief' op door achtergebleven lockb
 translated_by_ai: true
 translated_from: "en"
 original: "firefox_already_running.md"
+genre: "fix"
+topic: ["desktop"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](firefox_already_running.md).*

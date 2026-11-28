@@ -4,6 +4,8 @@ date: 2025-11-18
 description: "We don't see the world as it is; we see it as we are."
 translated_by_ai: true
 translated_from: "nl"
+genre: "quote"
+topic: ["mindset"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](nl.md).*

@@ -5,6 +5,8 @@ description: "Maak in een week je eigen zuurdesemstarter en bak een zuurdesembro
 emoji: "🫙"
 category: "bread"
 dish: ["breakfast", "lunch"]
+genre: "recipe"
+topic: ["baking"]
 ---
 
 # Zuurdesembrood

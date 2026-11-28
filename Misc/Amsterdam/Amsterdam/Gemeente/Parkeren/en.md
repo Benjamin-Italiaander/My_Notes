@@ -5,6 +5,8 @@ description: "The City of Amsterdam's map of the parking permit areas in Centrum
 translated_by_ai: true
 translated_from: "nl"
 original: "README.md"
+genre: "reference"
+topic: ["amsterdam"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](README.md).*

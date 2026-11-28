@@ -4,6 +4,8 @@ date: 2016-01-20
 description: "Een snelle emotie-check in vier stappen: herken, accepteer, tijd geven en actie, naar Running on Empty."
 category: "emotions"
 aliases: ["/slices_of_life/reminders/NL/NL_HATA/"]
+genre: "reminder"
+topic: ["emotions"]
 ---
 
 # **HATA – snelle emotie-check**

@@ -5,6 +5,8 @@ description: "Laat fetchmail op Fedora 36 certificaten controleren: sla de certi
 translated_by_ai: true
 translated_from: "en"
 original: "openSSL_and_Fetchmail_part2.md"
+genre: "fix"
+topic: ["email", "tls"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](openSSL_and_Fetchmail_part2.md).*

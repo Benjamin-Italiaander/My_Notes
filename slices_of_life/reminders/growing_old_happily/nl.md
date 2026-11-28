@@ -4,6 +4,8 @@ date: 2016-04-22
 description: "Vijf eenvoudige gewoontes om gelukkig en gezond oud te worden."
 category: "health"
 aliases: ["/slices_of_life/reminders/NL/NL_how_to_get_old/"]
+genre: "reminder"
+topic: ["health"]
 ---
 
 # 🌿 De formule voor gelukkig en gezond oud worden

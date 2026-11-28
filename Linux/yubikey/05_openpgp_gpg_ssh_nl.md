@@ -5,6 +5,8 @@ description: "Maak GPG-sleutels, zet de subsleutels op je YubiKey en gebruik ze 
 translated_by_ai: true
 translated_from: "en"
 original: "05_openpgp_gpg_ssh.md"
+genre: "guide"
+topic: ["security", "encryption", "ssh"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](05_openpgp_gpg_ssh.md).* De commando's zijn niet vertaald.

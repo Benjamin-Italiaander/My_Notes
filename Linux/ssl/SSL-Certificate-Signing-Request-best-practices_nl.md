@@ -5,6 +5,8 @@ description: "Maak met OpenSSL een privésleutel en CSR met een configuratiebest
 translated_by_ai: true
 translated_from: "en"
 original: "SSL-Certificate-Signing-Request-best-practices.md"
+genre: "guide"
+topic: ["tls"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](SSL-Certificate-Signing-Request-best-practices.md).*

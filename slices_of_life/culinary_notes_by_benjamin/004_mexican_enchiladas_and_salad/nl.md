@@ -5,6 +5,8 @@ description: "Vegetarische enchiladas met groenten en cheddar, met een frisse Me
 emoji: "🌯"
 category: "main"
 dish: ["dinner"]
+genre: "recipe"
+topic: ["cooking"]
 ---
 
 # 🇲🇽 Mexicaanse Vegetarische Maaltijdbundel  

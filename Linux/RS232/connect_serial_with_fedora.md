@@ -14,6 +14,8 @@ keywords:
     - Serialcable
     - RS232
     - Linux
+genre: "guide"
+topic: ["networking", "hardware"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](connect_serial_with_fedora_nl.md)*

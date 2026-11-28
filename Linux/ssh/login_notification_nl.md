@@ -5,6 +5,8 @@ description: "Krijg een e-mail telkens als iemand via SSH of op de console inlog
 translated_by_ai: true
 translated_from: "en"
 original: "login_notification.md"
+genre: "guide"
+topic: ["ssh", "security", "email"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](login_notification.md).* Het script zelf is niet vertaald.

@@ -5,6 +5,8 @@ description: "Crispy oat and seed crackers that are easy to make and keep well."
 emoji: "🍘"
 category: "bread"
 dish: ["lunch", "snack"]
+genre: "recipe"
+topic: ["baking"]
 ---
 
 # Swedish crackers

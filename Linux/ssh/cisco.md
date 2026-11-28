@@ -9,6 +9,8 @@ keywords:
     - cisco
     - ssh-keygen
     - ED25519
+genre: "fix"
+topic: ["ssh", "networking"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](cisco_nl.md)*

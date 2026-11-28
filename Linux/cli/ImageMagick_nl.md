@@ -5,6 +5,8 @@ description: "Afbeeldingen en pdf's omzetten, verkleinen en in bulk bewerken met
 translated_by_ai: true
 translated_from: "en"
 original: "ImageMagick.md"
+genre: "reference"
+topic: ["images", "shell"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](ImageMagick.md).*

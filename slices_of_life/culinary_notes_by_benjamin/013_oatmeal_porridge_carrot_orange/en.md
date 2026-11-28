@@ -5,6 +5,8 @@ description: "Two plant-based oat breakfasts: carrot cake overnight oats and war
 emoji: "🥕"
 category: "breakfast"
 dish: ["breakfast"]
+genre: "recipe"
+topic: ["cooking", "vegan"]
 ---
 
 # 🥕 Oatmeal with carrot and orange

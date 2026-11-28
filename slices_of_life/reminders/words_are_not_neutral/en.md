@@ -5,6 +5,8 @@ description: "A plea for journalistic precision and a single standard in reporti
 category: "society"
 translated_by_ai: true
 translated_from: "nl"
+genre: "reminder"
+topic: ["society"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](nl.md).* It was written about Dutch newspapers and the Dutch public broadcaster.

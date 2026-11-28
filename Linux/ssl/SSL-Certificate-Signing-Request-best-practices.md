@@ -2,6 +2,8 @@
 title: "SSL Certificate Signing Request Best Practices"
 date: 2016-05-04
 description: "Create a private key and CSR with OpenSSL using a request configuration file with SANs."
+genre: "guide"
+topic: ["tls"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](SSL-Certificate-Signing-Request-best-practices_nl.md)*

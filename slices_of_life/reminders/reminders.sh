@@ -22,6 +22,8 @@
 #   date: 2016-11-22
 #   description: "How to say no kindly and clearly."
 #   category: "relationships"   # mindset | relationships | emotions | health | society | ...
+#   genre: "reminder"           # genre and topic: names from taxonomy.toml (in My_Notes)
+#   topic: ["relationships"]
 #   translated_by_ai: true      # optional: this language version was translated by AI
 #   translated_from: "nl"       # optional: the language of the original
 #   ---
@@ -163,7 +165,6 @@ label_in() {  # label_in LABEL LANG
     esac
 }
 
-ai_mark() { [ "$(fm "$1" translated_by_ai)" = "true" ] && printf ' 🤖'; return 0; }
 
 write_reminder_readme() {  # DIR EN NL
     local d="$1" en="$2" nl="$3" main date desc
@@ -208,6 +209,8 @@ title: $(yaml_str "$en")
 date: $(date +%F)
 description: "One sentence about this reminder."
 category: $(yaml_str "$cat")
+genre: "reminder"
+topic: [$(yaml_str "$cat")]
 ---
 
 # $en
@@ -220,6 +223,8 @@ title: $(yaml_str "$nl")
 date: $(date +%F)
 description: "Eén zin over deze reminder."
 category: $(yaml_str "$cat")
+genre: "reminder"
+topic: [$(yaml_str "$cat")]
 ---
 
 # $nl

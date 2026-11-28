@@ -4,6 +4,8 @@ date: 2016-02-07
 description: "Echte vriendschap: samen in de modder zitten als het moeilijk is."
 category: "relationships"
 aliases: ["/slices_of_life/reminders/NL/NL_sitting_in_the_mud/"]
+genre: "reminder"
+topic: ["relationships"]
 ---
 
 # Vriendschap, loyaliteit en er zijn voor elkaar

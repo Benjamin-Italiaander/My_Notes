@@ -2,6 +2,8 @@
 title: "Psychose en kindertijd"
 date: 2016-03-10
 description: "Naar aanleiding van The Desert of the Real: hoe kindertijd en omgeving bijdragen aan psychoses."
+genre: "essay"
+topic: ["psychology"]
 ---
 
 *🇬🇧 [Read this page in English](psychose_en_kindertijd_en.md)*

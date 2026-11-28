@@ -2,6 +2,8 @@
 title: "Uitdrukkingen van Jana"
 date: 2016-07-06
 description: "Ouderwetse uitdrukkingen uitgelegd"
+genre: "explainer"
+topic: ["dutch-language"]
 ---
 
 *🇬🇧 [Read this page in English](Quotations_from_Jana_en.md)*

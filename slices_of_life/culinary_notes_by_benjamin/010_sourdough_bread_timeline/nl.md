@@ -5,6 +5,8 @@ description: "Zuurdesembrood met de stretch & fold-methode en een complete tijdl
 emoji: "🍞"
 category: "bread"
 dish: ["breakfast", "lunch"]
+genre: "recipe"
+topic: ["baking"]
 ---
 
 # 🍞 Zuurdesembrood bakken

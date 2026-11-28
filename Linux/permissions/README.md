@@ -2,6 +2,8 @@
 title: "Permissions"
 date: 2016-03-12
 description: "Copy permissions and ownership from one file to another with chmod and chown --reference."
+genre: "tip"
+topic: ["shell"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](nl.md)*

@@ -4,6 +4,8 @@ date: 2022-01-01
 description: 'Fix the "There is no assurance this key belongs to the named user" error in GnuPG'
 section: Linux
 author: 'benjamin-italiaander'
+genre: "fix"
+topic: ["encryption"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](GPG_unusable_public_key_nl.md)*

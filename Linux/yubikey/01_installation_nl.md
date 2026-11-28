@@ -5,6 +5,8 @@ description: "Installeer GnuPG, pcscd en ykman, en zorg dat je YubiKey wordt her
 translated_by_ai: true
 translated_from: "en"
 original: "01_installation.md"
+genre: "guide"
+topic: ["security", "hardware"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](01_installation.md).* De commando's zijn niet vertaald.

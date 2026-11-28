@@ -4,6 +4,8 @@ date: 2016-04-22
 description: "Five simple habits for growing old happily and healthily: sleep, food, exercise, less stress, no addictions."
 category: "health"
 aliases: ["/slices_of_life/reminders/EN/EN_how_to_get_old/"]
+genre: "reminder"
+topic: ["health"]
 ---
 
 # 🌿 The Formula for Growing Old Happily and Healthily

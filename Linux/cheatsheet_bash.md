@@ -2,6 +2,8 @@
 title: "Linux CLI Cheatsheet (Daily Use)"
 date: 2016-08-07
 description: "Daily-use shortcuts for the Linux command line: history search, cursor movement, editing and job control."
+genre: "reference"
+topic: ["shell"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](cheatsheet_bash_nl.md)*

@@ -2,6 +2,8 @@
 title: "Permissions for SSH Files"
 date: 2016-12-09
 description: "The correct permissions for ~/.ssh, your keys, authorized_keys and config."
+genre: "tip"
+topic: ["ssh", "security"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](chmod_ssh_files_nl.md)*

@@ -4,6 +4,8 @@ date: 2016-03-24
 description: "Father Forgets by W. Livingston Larned: a father's apology to his sleeping son."
 source: "W. Livingston Larned"
 aliases: ["/slices_of_life/quotes_for_life/0004_father_forgets/"]
+genre: "quote"
+topic: ["relationships"]
 ---
 
 # *Father Forgets*

@@ -3,6 +3,8 @@ title: "Takamizawa Mokuhansha and the Art of Japanese Woodblock Printing"
 date: 2025-09-01T12:30:21+01:00
 description: "Discovering Takamizawa Mokuhansha and the art of Japanese woodblock printing"
 draft: false
+genre: "article"
+topic: ["japanese-art", "woodblock-prints"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](nl.md)*

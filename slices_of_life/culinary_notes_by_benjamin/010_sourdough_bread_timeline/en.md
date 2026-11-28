@@ -5,6 +5,8 @@ description: "A sourdough loaf with the stretch & fold method and a complete Sat
 emoji: "🍞"
 category: "bread"
 dish: ["breakfast", "lunch"]
+genre: "recipe"
+topic: ["baking"]
 ---
 
 # 🍞 Baking sourdough bread

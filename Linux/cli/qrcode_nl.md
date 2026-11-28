@@ -5,6 +5,8 @@ description: "Maak van de uitvoer van een commando een QR-code met qrencode, en 
 translated_by_ai: true
 translated_from: "en"
 original: "qrcode.md"
+genre: "tip"
+topic: ["images", "shell"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](qrcode.md).*

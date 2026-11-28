@@ -2,6 +2,8 @@
 title: "SSL Rehash and File Permissions"
 date: 2016-03-06
 description: "A script that builds certificate bundles, creates OpenSSL hash links and sets safe permissions."
+genre: "tip"
+topic: ["tls"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](ssl-rehash-and-filepermissions_nl.md)*

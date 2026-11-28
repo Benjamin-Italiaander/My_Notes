@@ -3,6 +3,8 @@ title: "YubiKey 8 — Troubleshooting"
 date: 2025-10-01T12:30:21+01:00
 description: "Fixes for common YubiKey problems on Linux: card not found, wrong SSH agent, locked PIN"
 draft: false
+genre: "fix"
+topic: ["security", "hardware"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](08_troubleshooting_nl.md)*

@@ -28,6 +28,8 @@
 #   emoji: "🍲"
 #   category: "main"          # breakfast | main | bowls | bread | soups | desserts | snacks | drinks | ...
 #   dish: ["dinner"]          # breakfast | lunch | starter | dinner | side | snack | dessert (one or more)
+#   genre: "recipe"           # genre and topic: names from taxonomy.toml (in My_Notes)
+#   topic: ["cooking", "vegan"]
 #   ---
 set -euo pipefail
 cd "$(dirname "$(readlink -f "$0")")"
@@ -241,6 +243,8 @@ description: "One sentence about this recipe."
 emoji: $(yaml_str "$emoji")
 category: $(yaml_str "$cat")
 dish: [$(yaml_str "$dish")]
+genre: "recipe"
+topic: ["cooking"]
 ---
 
 # $emoji $en
@@ -278,6 +282,8 @@ description: "Eén zin over dit recept."
 emoji: $(yaml_str "$emoji")
 category: $(yaml_str "$cat")
 dish: [$(yaml_str "$dish")]
+genre: "recipe"
+topic: ["cooking"]
 ---
 
 # $emoji $nl

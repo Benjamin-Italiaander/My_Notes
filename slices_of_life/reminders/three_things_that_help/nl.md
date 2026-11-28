@@ -4,6 +4,8 @@ date: 2016-12-14
 description: "Drie dingen die altijd helpen: compassie, verantwoordelijkheid voor jezelf en de beste versie van jezelf zijn."
 category: "mindset"
 aliases: ["/slices_of_life/reminders/NL/NL_compassion_determination/"]
+genre: "reminder"
+topic: ["mindset"]
 ---
 
 # Drie dingen die altijd helpen

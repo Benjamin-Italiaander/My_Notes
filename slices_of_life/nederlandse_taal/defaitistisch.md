@@ -2,6 +2,8 @@
 title: "Defaitistisch"
 date: 2016-01-08
 description: "Wat defaitistisch betekent, waar het woord vandaan komt en het verschil met pessimisme."
+genre: "explainer"
+topic: ["dutch-language"]
 ---
 
 *🇬🇧 [Read this page in English](defaitistisch_en.md)*

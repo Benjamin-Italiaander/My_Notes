@@ -5,6 +5,8 @@ description: "JOMO: bewust afstand nemen van de drukte en je richten op wat echt
 category: "mindset"
 translated_by_ai: true
 translated_from: "en"
+genre: "reminder"
+topic: ["mindset", "mindfulness"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](en.md).*

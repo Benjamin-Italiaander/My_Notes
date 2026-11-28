@@ -2,6 +2,8 @@
 title: "Firefox Already Running"
 date: 2016-09-17
 description: "Fix the \"Firefox is already running\" message by removing leftover lock files."
+genre: "fix"
+topic: ["desktop"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](firefox_already_running_nl.md)*

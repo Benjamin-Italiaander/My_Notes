@@ -2,6 +2,8 @@
 title: "Bareos: Getting Started"
 date: 2016-01-28
 description: "The main components of Bareos and the bconsole commands I use to run, list and restore backup jobs."
+genre: "guide"
+topic: ["backup"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](bearos-start-point_nl.md)*

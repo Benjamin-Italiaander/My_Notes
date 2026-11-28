@@ -5,6 +5,8 @@ description: "Basisconfiguratie van Git en hoe je een remote naar SSH omzet."
 translated_by_ai: true
 translated_from: "en"
 original: "GIT_notes.MD"
+genre: "tip"
+topic: ["git"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](GIT_notes.MD).*

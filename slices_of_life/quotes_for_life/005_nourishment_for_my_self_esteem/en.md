@@ -4,6 +4,8 @@ date: 2016-12-02
 description: "Alfred Lunt: there is nothing I need so much as nourishment for my self-esteem."
 source: "Alfred Lunt"
 aliases: ["/slices_of_life/quotes_for_life/0005_nourishment_for_my_self-esteem/"]
+genre: "quote"
+topic: ["psychology"]
 ---
 
 ## Alfred Lunt on Emotional Nourishment

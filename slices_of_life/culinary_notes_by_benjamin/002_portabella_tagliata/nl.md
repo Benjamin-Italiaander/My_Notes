@@ -5,6 +5,8 @@ description: "Gemarineerde portabella's op een puree van aardappel en pastinaak 
 emoji: "🌿"
 category: "main"
 dish: ["dinner"]
+genre: "recipe"
+topic: ["cooking", "vegan"]
 ---
 
 # 🌿 Portabella Tagliata (Vegetarisch, Italiaanse Stijl)

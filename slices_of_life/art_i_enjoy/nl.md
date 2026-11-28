@@ -5,6 +5,8 @@ description: "Een korte introductie op mijn kunsthobby: hoe ik verliefd werd op 
 translated_by_ai: true
 translated_from: "en"
 original: "README.md"
+genre: "article"
+topic: ["japanese-art"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](README.md).*

@@ -5,6 +5,8 @@ description: "Test hoe snel een (netwerk)schijf grote bestanden en veel kleine b
 translated_by_ai: true
 translated_from: "en"
 original: "benchmark_writespeed.md"
+genre: "tip"
+topic: ["hardware", "shell"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](benchmark_writespeed.md).*

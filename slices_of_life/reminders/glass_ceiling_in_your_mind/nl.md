@@ -4,6 +4,8 @@ date: 2016-11-08
 description: "Waarom intelligente mensen uitstellen en zichzelf saboteren, en drie stappen om je programmering te veranderen."
 category: "mindset"
 aliases: ["/slices_of_life/reminders/NL/NL_the_inner_ceiling/"]
+genre: "reminder"
+topic: ["mindset", "psychology"]
 ---
 
 # Waarom stellen intelligente mensen dingen uit?

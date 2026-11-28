@@ -5,6 +5,8 @@ description: "Old-fashioned Dutch expressions explained."
 translated_by_ai: true
 translated_from: "nl"
 original: "Quotations_from_Jana.md"
+genre: "explainer"
+topic: ["dutch-language"]
 ---
 
 > 🤖 *This page was translated from Dutch with AI. [Read the original in Dutch](Quotations_from_Jana.md).* The expressions themselves are Dutch and are kept in Dutch.

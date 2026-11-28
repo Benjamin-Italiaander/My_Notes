@@ -5,6 +5,8 @@ description: "Tools om Markdown te lezen in de terminal: Glow, Frogmouth, mdless
 translated_by_ai: true
 translated_from: "en"
 original: "read_markdown_in_cli.md"
+genre: "tip"
+topic: ["writing", "shell"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](read_markdown_in_cli.md).*

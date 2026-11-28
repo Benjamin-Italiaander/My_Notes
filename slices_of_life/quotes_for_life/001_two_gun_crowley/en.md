@@ -4,6 +4,8 @@ date: 2016-04-16
 description: "The note Two Gun Crowley left before his arrest: nobody sees themselves as the bad guy."
 source: "Dale Carnegie, How to Win Friends and Influence People"
 aliases: ["/slices_of_life/quotes_for_life/0001_two_gun_crowley/"]
+genre: "quote"
+topic: ["psychology", "relationships"]
 ---
 
 ## Two Gun Crowley — The “Cop Killer”

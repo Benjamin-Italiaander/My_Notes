@@ -5,6 +5,8 @@ description: "Los OpenSSL-fouten in fetchmail op door de vingerafdruk van het se
 translated_by_ai: true
 translated_from: "en"
 original: "openSSL_and_Fetchmail_part1.md"
+genre: "fix"
+topic: ["email", "tls"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](openSSL_and_Fetchmail_part1.md).*

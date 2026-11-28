@@ -5,6 +5,8 @@ description: "Twee plantaardige ontbijtrecepten met havermout: carrot cake overn
 emoji: "🥕"
 category: "breakfast"
 dish: ["breakfast"]
+genre: "recipe"
+topic: ["cooking", "vegan"]
 ---
 
 # 🥕 Havermout met wortel en sinaasappel

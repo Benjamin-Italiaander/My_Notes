@@ -4,6 +4,8 @@ date: 2016-01-11
 description: "Hoe anticiperen op hoe anderen zich voelen je in een staat van hyperalertheid brengt."
 category: "emotions"
 aliases: ["/slices_of_life/reminders/NL/NL_anticiperend_plannen/"]
+genre: "reminder"
+topic: ["emotions", "psychology"]
 ---
 
 ## Anticiperend plannen
