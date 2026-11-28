@@ -32,3 +32,18 @@ ssh -o KexAlgorithms=+diffie-hellman-group1-sha1 [hostname or ip]
 ```
 
 > ⚠️ These SHA-1 algorithms are outdated and insecure. Only use them for old network equipment, ideally on a management network.
+
+### Old host keys and ciphers
+
+Very old switches often also need the old `ssh-rsa` host key, and sometimes an old cipher. Instead of typing the options every time, put them in `~/.ssh/config` for just that switch:
+
+```bash
+Host oldswitch
+     Hostname 192.0.2.1
+     KexAlgorithms +diffie-hellman-group1-sha1,diffie-hellman-group14-sha1
+     HostKeyAlgorithms +ssh-rsa
+     PubkeyAcceptedAlgorithms +ssh-rsa
+     Ciphers +aes128-cbc
+```
+
+Now `ssh oldswitch` works, and all other hosts keep the safe defaults.

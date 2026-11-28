@@ -17,10 +17,10 @@ The best way to generate a CSR is to create a request configuration file that co
 ```bash
 [ req ]
 default_bits        = 4096
+default_md          = sha256
 attributes          = req_attributes
 distinguished_name  = req_distinguished_name
 prompt		    = no
-x509_extensions     = v3_ca
 req_extensions      = v3_req
 
 
@@ -33,17 +33,10 @@ organizationalUnitName     = IT
 commonName		   = *.domain.tld
 emailAddress		   = admin@domain.tld
 
-[v3_ca]
-subjectKeyIdentifier = hash
-authorityKeyIdentifier = keyid:always,issuer:always
-basicConstraints = critical, CA:true, pathlen:0
-keyUsage = critical, digitalSignature, cRLSign, keyCertSign
-
 [v3_req]
 subjectKeyIdentifier = hash
 basicConstraints = critical, CA:false
-nsCertType = server
-keyUsage = digitalSignature, nonRepudiation, keyEncipherment
+keyUsage = digitalSignature, keyEncipherment
 extendedKeyUsage = serverAuth
 subjectAltName = @alt_names
 
@@ -69,3 +62,19 @@ openssl req -out domain_tld.csr -newkey rsa:4096 -nodes -keyout ./domain_tld.key
 ```
 
 With the `.csr` file you can request an SSL certificate from your certificate authority. 
+
+## Without a config file (OpenSSL 1.1.1 and newer)
+
+For a quick CSR you can put everything on the command line, including the SANs:
+
+```bash
+openssl req -new -newkey rsa:4096 -nodes -keyout domain_tld.key -out domain_tld.csr \
+  -subj "/C=NL/ST=Noord-Holland/L=Amsterdam/O=My company Name/CN=*.domain.tld" \
+  -addext "subjectAltName=DNS:domain.tld,DNS:*.domain.tld"
+```
+
+An ECDSA key is smaller and faster than RSA, and every browser supports it: use `-newkey ec -pkeyopt ec_paramgen_curve:prime256v1` instead of `-newkey rsa:4096`.
+
+## Public websites: let ACME do it
+
+Public certificates are valid for ever shorter periods (from 2026 at most 200 days, going down to 47 days in 2029). For public websites, let an ACME client such as [certbot](https://certbot.eff.org/) or [acme.sh](https://github.com/acmesh-official/acme.sh) request and renew [Let's Encrypt](https://letsencrypt.org/) certificates automatically. A CSR by hand is still useful for internal servers and paid certificates.

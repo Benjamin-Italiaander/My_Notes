@@ -23,3 +23,15 @@ while IFS= read -r -d '' file; do
   rm "$file"
 done
 ```
+
+Controleer eerst of Firefox echt gesloten is (`pgrep -a firefox` toont niets).
+
+Het script kijkt alleen in `~/.mozilla`. Afhankelijk van hoe Firefox is geïnstalleerd, kan het profiel ook hier staan:
+
+| Firefox via | Profielmap |
+|---|---|
+| Snap (standaard op Ubuntu) | `~/snap/firefox/common/.mozilla` |
+| Flatpak | `~/.var/app/org.mozilla.firefox/.mozilla` |
+| Nieuwere versies (XDG) | `~/.config/mozilla/firefox` |
+
+Gebruik dan die map in plaats van `~/.mozilla` in het `find`-commando.

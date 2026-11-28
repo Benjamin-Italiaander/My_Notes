@@ -33,3 +33,25 @@ copy-to-clipboard() {
 # For example:
 cat some-file.txt | copy-to-clipboard
 ```
+
+### Onder Wayland
+
+`xclip` werkt alleen met X11. De meeste desktops (GNOME op Fedora en Ubuntu) gebruiken nu **Wayland**, en daar heb je `wl-copy` uit het pakket `wl-clipboard` nodig:
+
+```bash
+sudo apt install wl-clipboard    # Debian/Ubuntu
+sudo dnf install wl-clipboard    # Fedora
+
+echo "hello" | wl-copy           # copy
+wl-paste                         # paste
+```
+
+Een functie die op allebei werkt:
+
+```bash
+copy-to-clipboard() {
+  if [ -n "$WAYLAND_DISPLAY" ]; then wl-copy; else xclip -selection c; fi
+}
+```
+
+In de [kitty-terminal](kitty_terminal_nl.md) kun je ook `kitten clipboard` gebruiken; dat werkt zelfs via SSH.

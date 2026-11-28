@@ -33,6 +33,7 @@ Work through chapters 1 and 2 first. After that, pick the chapters for the funct
 | 6  | [age encryption (PIV)](06_age_piv.md) | File encryption with `age` and multiple YubiKeys | Optional |
 | 7  | [Linux login with PAM](07_linux_login_pam.md) | YubiKey for `sudo`, desktop and TTY login | Optional |
 | 8  | [Troubleshooting](08_troubleshooting.md) | Card not found, wrong SSH agent, PIN locked, … | Reference |
+| 9  | [Disk encryption and Git signing](09_luks_and_git_signing.md) | Unlock your LUKS disk with the YubiKey, sign Git commits | Optional |
 
 **Suggested learning path:** 1 → 2 → 3 → 4 → 5. SSH with FIDO2 (chapter 4) is a good warm-up; OpenPGP (chapter 5) is more complex but more powerful.
 

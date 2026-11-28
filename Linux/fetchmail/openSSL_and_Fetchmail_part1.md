@@ -10,6 +10,8 @@ topic: ["email", "tls"]
 
 *🇳🇱 [Lees deze pagina in het Nederlands](openSSL_and_Fetchmail_part1_nl.md)*
 
+> ⚠️ **Old method.** Current fetchmail versions check the full certificate instead of an MD5 fingerprint, see [part 2](openSSL_and_Fetchmail_part2.md).
+
 # Fetchmail OpenSSL reported error
 
 If you get an OpenSSL error with fetchmail, generate an MD5 fingerprint of the server certificate to validate the OpenSSL connection, and add it to your `~/.fetchmailrc` file. Also make sure you have an up-to-date version of OpenSSL installed.

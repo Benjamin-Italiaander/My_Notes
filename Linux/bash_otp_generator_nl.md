@@ -53,7 +53,7 @@ Wil je er een klein herbruikbaar script van maken? Hier een voorbeeld dat de cod
 
 gentoken() {
     # Generate an OTP token from a GPG-encrypted file
-    secret="$(gpg -d ./otp_secret_example.gpg 2>/dev/null)"
+    secret="$(gpg -d ~/.otp/office_portal.gpg 2>/dev/null)"
     token="$(/usr/bin/oathtool -b --totp "$secret")"
 }
 
@@ -112,9 +112,18 @@ Een lichtgewicht en privacyvriendelijk alternatief voor Google Authenticator —
 Heb je de benodigde tools nog niet, dan installeer je ze op de meeste Linux-systemen met:
 
 ```bash
-sudo apt install oathtool gpg xclip
+sudo apt install oathtool gpg xclip    # Debian/Ubuntu
+sudo dnf install oathtool gnupg2 xclip # Fedora
 ```
 
 ---
 
 *Met 💚 gemaakt voor terminalliefhebbers die van privacy en eenvoud houden.*
+
+## 💡 Tips
+
+* Gebruik een volledig pad naar het geheim (zoals `~/.otp/office_portal.gpg` hierboven), zodat het script vanuit elke map werkt. Maak het bestand met `echo -n 'JOUWGEHEIM' | gpg -e -r jij@example.com > ~/.otp/office_portal.gpg`.
+* Op een Wayland-desktop vervang je `xclip -selection c` door `wl-copy` (zie [Kopiëren en plakken in de CLI](cli/copy-and-paste-in-cli_nl.md)).
+* Maak het klembord na 30 seconden weer leeg: `(sleep 30; echo -n | xclip -selection c) &`.
+* Wil je het geheim helemaal van je computer af? Bewaar je TOTP-codes op een YubiKey: zie [YubiKey: TOTP-codes](yubikey/03_totp_oath_nl.md).
+* Benieuwd hoe de zes cijfers worden berekend? Zie [Hoe een TOTP-code wordt berekend](../math/totp_explained_nl.md).

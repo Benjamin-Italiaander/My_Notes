@@ -47,3 +47,5 @@ chmod 0444 *.crt
 chmod 0400 *.key
 chown $uid:$gid *.{crt,key}
 ```
+
+> 💡 Instead of the `ln -s ... $(openssl x509 -hash ...)` lines you can run `openssl rehash .` (OpenSSL 1.1 and newer); it creates all hash links in the folder at once.

@@ -26,3 +26,18 @@ ssh -o KexAlgorithms=+diffie-hellman-group1-sha1 [hostname or ip]
 ```
 
 > ⚠️ Deze SHA-1-algoritmes zijn verouderd en onveilig. Gebruik ze alleen voor oude netwerkapparatuur, het liefst op een apart beheernetwerk.
+
+### Oude hostsleutels en ciphers
+
+Heel oude switches hebben vaak ook de oude `ssh-rsa`-hostsleutel nodig, en soms een oude cipher. In plaats van de opties elke keer te typen, zet je ze in `~/.ssh/config`, alleen voor die switch:
+
+```bash
+Host oldswitch
+     Hostname 192.0.2.1
+     KexAlgorithms +diffie-hellman-group1-sha1,diffie-hellman-group14-sha1
+     HostKeyAlgorithms +ssh-rsa
+     PubkeyAcceptedAlgorithms +ssh-rsa
+     Ciphers +aes128-cbc
+```
+
+Nu werkt `ssh oldswitch`, en alle andere hosts houden de veilige standaardinstellingen.

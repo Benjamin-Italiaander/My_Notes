@@ -16,7 +16,7 @@ Na het installeren van Fedora Linux 36 op mijn Fujitsu Lifebook U7410 werkte het
 Zet deze regel onderaan `/etc/default/grub`:
 
 ```sh
-GRUB_CMDLINE_LINUX_DEFAULT="quiet splash i8042.reset i8042.nomux i8042.nopnp i8042.noloop"
+GRUB_CMDLINE_LINUX="$GRUB_CMDLINE_LINUX i8042.reset i8042.nomux i8042.nopnp i8042.noloop"
 ```
 
 Maak na het aanpassen de GRUB-configuratie opnieuw aan:
@@ -26,3 +26,14 @@ grub2-mkconfig -o "$(readlink -e /etc/grub2.cfg)"
 ```
 
 Start daarna opnieuw op.
+
+## Makkelijker op het huidige Fedora: grubby
+
+Met Fedora's eigen tool voeg je kernelopties toe aan elke geïnstalleerde kernel, zonder bestanden te bewerken:
+
+```sh
+sudo grubby --update-kernel=ALL --args="i8042.reset i8042.nomux i8042.nopnp i8042.noloop"
+sudo grubby --info=DEFAULT    # check the "args" line
+```
+
+Weer weghalen: `sudo grubby --update-kernel=ALL --remove-args="i8042.reset i8042.nomux i8042.nopnp i8042.noloop"`.

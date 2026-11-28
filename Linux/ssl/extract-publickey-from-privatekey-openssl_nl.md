@@ -14,9 +14,12 @@ topic: ["tls", "encryption"]
 # De publieke RSA-sleutel uit een privésleutel halen
 
 ```bash
-# write the public key to a file
-openssl rsa -in domain.tld.key -pubout -out domain.tld.pubkey
+# write the public key to a file (works for RSA, EC and Ed25519 keys)
+openssl pkey -in domain.tld.key -pubout -out domain.tld.pubkey
 
 # show the public key
-openssl rsa -in domain.tld.pubkey -pubin -noout -text
+openssl pkey -in domain.tld.pubkey -pubin -noout -text
+
+# the same with the RSA-only command
+openssl rsa -in domain.tld.key -pubout -out domain.tld.pubkey
 ```

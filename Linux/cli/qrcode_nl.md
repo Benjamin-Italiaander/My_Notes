@@ -36,3 +36,5 @@ zbarimg --raw ./file_that_contains_a_qrcode.jpg
 OUTPUT STRING WILL BE DISPLAYED HERE
 scanned 1 barcode symbols from 1 images in 0,07 seconds
 ```
+
+`pass` kan dit ook zelf: `pass show --qrcode work/someaccount` (of `pass -q work/someaccount`) toont de eerste regel als QR-code.

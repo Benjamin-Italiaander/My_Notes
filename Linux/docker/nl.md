@@ -21,4 +21,17 @@ docker rmi <image>              # een image verwijderen
 docker container ls             # draaiende containers tonen
 docker container prune -f       # alle gestopte containers verwijderen
 docker image prune              # ongebruikte (dangling) images verwijderen
+
+docker ps -a                    # alle containers, ook gestopte
+docker logs -f <container>      # de uitvoer van een container volgen
+docker exec -it <container> sh  # een shell openen in een draaiende container
+docker run --rm -it debian bash # een wegwerpcontainer (verdwijnt als je stopt)
+docker system df                # hoeveel schijfruimte Docker gebruikt
+docker system prune             # gestopte containers, netwerken en losse images opruimen
+
+docker compose up -d            # alles uit compose.yaml op de achtergrond starten
+docker compose logs -f          # de logs van alle services volgen
+docker compose down             # de containers stoppen en verwijderen
 ```
+
+> 💡 Op Fedora kun je ook **Podman** gebruiken: `sudo dnf install podman`. De commando's zijn hetzelfde (`podman run`, `podman ps`, ...), en containers draaien zonder root-daemon.

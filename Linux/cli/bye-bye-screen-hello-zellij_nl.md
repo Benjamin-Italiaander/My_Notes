@@ -1,7 +1,7 @@
 ---
 title: "Dag screen, hallo Zellij"
 date: 2025-11-18
-description: "Zellij, een moderne terminal-multiplexer die screen en tmux vervangt, plus een oplossing voor kopiëren en plakken."
+description: "(Oude notitie) Zellij, een moderne terminal-multiplexer die screen en tmux vervangt, plus een oplossing voor kopiëren en plakken. Ik gebruik nu kitty."
 translated_by_ai: true
 translated_from: "en"
 original: "bye-bye-screen-hello-zellij.md"
@@ -10,6 +10,12 @@ topic: ["shell"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](bye-bye-screen-hello-zellij.md).*
+
+> ⚠️ **Deze notitie is oud.** Op mijn desktop gebruik ik Zellij niet meer: ik gebruik nu de
+> [kitty-terminal](kitty_terminal.md), waarvan de tabbladen, splitsingen en lay-outs alles
+> doen waar ik Zellij voor gebruikte. Op een server is Zellij (of tmux) nog steeds een goede
+> keuze, als je sessies wilt die blijven draaien als je de terminal sluit of je SSH-verbinding
+> wegvalt.
 
 # [Zellij](https://zellij.dev/) is een prima alternatief voor screen!
 

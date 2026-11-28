@@ -35,6 +35,7 @@ Doe eerst hoofdstuk 1 en 2. Kies daarna de hoofdstukken voor de functies die je 
 | 6  | [Versleutelen met age (PIV)](06_age_piv_nl.md) | Bestanden versleutelen met `age` en meerdere YubiKeys | Optioneel |
 | 7  | [Inloggen op Linux met PAM](07_linux_login_pam_nl.md) | YubiKey voor `sudo`, het bureaublad en inloggen op een TTY | Optioneel |
 | 8  | [Problemen oplossen](08_troubleshooting_nl.md) | Kaart niet gevonden, verkeerde SSH-agent, PIN geblokkeerd, … | Naslag |
+| 9  | [Schijfversleuteling en Git-ondertekening](09_luks_and_git_signing_nl.md) | Je LUKS-schijf ontgrendelen met de YubiKey, Git-commits ondertekenen | Optioneel |
 
 **Voorgestelde volgorde:** 1 → 2 → 3 → 4 → 5. SSH met FIDO2 (hoofdstuk 4) is een goede opwarmer; OpenPGP (hoofdstuk 5) is ingewikkelder maar krachtiger.
 

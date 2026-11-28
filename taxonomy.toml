@@ -225,6 +225,22 @@ nl = "Afbeeldingen"
 en_desc = "Converting images and making QR codes."
 nl_desc = "Afbeeldingen omzetten en QR-codes maken."
 
+[topic.sysadmin]
+group = "tech"
+emoji = "⚙️"
+en = "System administration"
+nl = "Systeembeheer"
+en_desc = "Running Linux servers: services, logs, hardening and backups."
+nl_desc = "Linux-servers beheren: services, logs, beveiliging en back-ups."
+
+[topic.ai]
+group = "tech"
+emoji = "🤖"
+en = "Local AI"
+nl = "Lokale AI"
+en_desc = "Running language models on your own computer."
+nl_desc = "Taalmodellen op je eigen computer draaien."
+
 [topic.math]
 group = "tech"
 emoji = "➗"

@@ -29,14 +29,14 @@ Some storage systems handle large sequential writes very well, but struggle with
 Generate a large file locally:
 
 ```bash
-# Create a ~1GB file
-dd if=/dev/urandom of=random_file bs=1G count=1
+# Create a ~1GB file (conv=fdatasync: really write it to disk before dd stops)
+dd if=/dev/urandom of=random_file bs=1M count=1024 conv=fdatasync
 ```
 
 Measure how long it takes:
 
 ```bash
-time dd if=/dev/urandom of=random_file bs=1G count=1
+time dd if=/dev/urandom of=random_file bs=1M count=1024 conv=fdatasync
 ```
 
 > 💡 Use `count=10` for ~10GB, etc.
@@ -131,3 +131,26 @@ This tests how fast the filesystem can create many small files.
 | `touch` loop        | Pure metadata performance        |
 
 ---
+
+---
+
+## ⚠️ Pitfalls
+
+* Without `conv=fdatasync` (or `oflag=direct`), `dd` measures how fast Linux fills its **memory cache**, not the disk. That's why the commands above use it.
+* `/dev/urandom` itself can be slower than a fast NVMe disk. To test only the disk, create the random file once and then copy it, or write zeros: `dd if=/dev/zero of=/target/zero_file bs=1M count=1024 conv=fdatasync` (compressing storage will cheat with zeros, though).
+
+## 🧰 The proper tool: fio
+
+For real numbers (throughput **and** IOPS, sequential **and** random), use `fio`:
+
+```bash
+sudo apt install fio     # or: sudo dnf install fio
+
+# sequential write, 1 GB, 1 MB blocks
+fio --name=seqwrite --filename=/target/path/fio.test --rw=write --bs=1M --size=1G --direct=1
+
+# random 4k writes: what databases and many small files feel like
+fio --name=randwrite --filename=/target/path/fio.test --rw=randwrite --bs=4k --size=1G --direct=1 --iodepth=32 --ioengine=libaio --runtime=60 --time_based
+```
+
+Delete `fio.test` afterwards.

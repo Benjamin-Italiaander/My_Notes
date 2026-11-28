@@ -122,7 +122,7 @@ chmod 600 *-private.asc
 Er wordt automatisch een intrekkingscertificaat gemaakt in `~/.gnupg/openpgp-revocs.d/`. Of maak er zelf een:
 
 ```bash
-gpg --gen-revoke <KEYID> > revoke-cert.asc
+gpg --generate-revocation <KEYID> > revoke-cert.asc
 ```
 
 💾 Bewaar deze bestanden **offline** (versleutelde USB-stick in een kluis). Laat ze nooit op je dagelijkse computer staan.

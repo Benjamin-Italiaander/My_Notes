@@ -47,3 +47,13 @@ ssh-keygen -t ed25519 -a 100 -C my@email.tld
 * -C  A comment. It's purely informational and can be anything, but it's usually `<login>@<hostname>` of whoever generated the key.
 
 [Here are IBM's ssh-keygen instructions](https://www.ibm.com/docs/en/zos/2.4.0?topic=descriptions-ssh-keygen-authentication-key-generation-management-conversion).
+
+#### Next steps
+
+```bash
+ssh-copy-id -i ~/.ssh/id_ed25519.pub user@server   # put the public key on a server
+ssh-add ~/.ssh/id_ed25519                          # type the passphrase once per session
+ssh-keygen -p -f ~/.ssh/id_ed25519                 # add or change the passphrase later
+```
+
+Always give your key a **passphrase**: if someone copies the file, they still can't use it. Even safer is a key that lives on a hardware key, see [YubiKey: SSH with FIDO2](../yubikey/04_ssh_fido2.md).

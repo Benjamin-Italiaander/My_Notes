@@ -50,7 +50,7 @@ If you’d like to make this a small reusable script, here’s an example that c
 
 gentoken() {
     # Generate an OTP token from a GPG-encrypted file
-    secret="$(gpg -d ./otp_secret_example.gpg 2>/dev/null)"
+    secret="$(gpg -d ~/.otp/office_portal.gpg 2>/dev/null)"
     token="$(/usr/bin/oathtool -b --totp "$secret")"
 }
 
@@ -109,9 +109,18 @@ It’s a lightweight and private alternative to Google Authenticator — all fro
 If you don’t have the needed tools installed yet, you can install them on most Linux systems using:
 
 ```bash
-sudo apt install oathtool gpg xclip
+sudo apt install oathtool gpg xclip    # Debian/Ubuntu
+sudo dnf install oathtool gnupg2 xclip # Fedora
 ```
 
 ---
 
 *Made with 💚 for terminal lovers who like privacy and simplicity.*
+
+## 💡 Tips
+
+* Use a full path to the secret (like `~/.otp/office_portal.gpg` above), so the script works from any folder. Create the file with `echo -n 'YOURSECRET' | gpg -e -r you@example.com > ~/.otp/office_portal.gpg`.
+* On a Wayland desktop, replace `xclip -selection c` with `wl-copy` (see [Copy and paste in the CLI](cli/copy-and-paste-in-cli.md)).
+* Clear the clipboard after 30 seconds: `(sleep 30; echo -n | xclip -selection c) &`.
+* Want the secret off your computer altogether? Store your TOTP codes on a YubiKey: see [YubiKey: TOTP codes](yubikey/03_totp_oath.md).
+* Curious how the six digits are calculated? See [How a TOTP code is calculated](../math/totp_explained_en.md).

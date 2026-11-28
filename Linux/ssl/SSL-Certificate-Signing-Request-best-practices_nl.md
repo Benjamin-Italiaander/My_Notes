@@ -20,10 +20,10 @@ De beste manier om een CSR te maken is met een configuratiebestand waarin alle g
 ```bash
 [ req ]
 default_bits        = 4096
+default_md          = sha256
 attributes          = req_attributes
 distinguished_name  = req_distinguished_name
 prompt		    = no
-x509_extensions     = v3_ca
 req_extensions      = v3_req
 
 
@@ -36,17 +36,10 @@ organizationalUnitName     = IT
 commonName		   = *.domain.tld
 emailAddress		   = admin@domain.tld
 
-[v3_ca]
-subjectKeyIdentifier = hash
-authorityKeyIdentifier = keyid:always,issuer:always
-basicConstraints = critical, CA:true, pathlen:0
-keyUsage = critical, digitalSignature, cRLSign, keyCertSign
-
 [v3_req]
 subjectKeyIdentifier = hash
 basicConstraints = critical, CA:false
-nsCertType = server
-keyUsage = digitalSignature, nonRepudiation, keyEncipherment
+keyUsage = digitalSignature, keyEncipherment
 extendedKeyUsage = serverAuth
 subjectAltName = @alt_names
 
@@ -72,3 +65,19 @@ openssl req -out domain_tld.csr -newkey rsa:4096 -nodes -keyout ./domain_tld.key
 ```
 
 Met het `.csr`-bestand vraag je een SSL-certificaat aan bij je certificaatautoriteit. 
+
+## Zonder configuratiebestand (OpenSSL 1.1.1 en nieuwer)
+
+Voor een snelle CSR kun je alles op de commandoregel zetten, ook de SAN's:
+
+```bash
+openssl req -new -newkey rsa:4096 -nodes -keyout domain_tld.key -out domain_tld.csr \
+  -subj "/C=NL/ST=Noord-Holland/L=Amsterdam/O=My company Name/CN=*.domain.tld" \
+  -addext "subjectAltName=DNS:domain.tld,DNS:*.domain.tld"
+```
+
+Een ECDSA-sleutel is kleiner en sneller dan RSA, en elke browser ondersteunt hem: gebruik `-newkey ec -pkeyopt ec_paramgen_curve:prime256v1` in plaats van `-newkey rsa:4096`.
+
+## Publieke websites: laat ACME het doen
+
+Publieke certificaten zijn steeds korter geldig (vanaf 2026 hooguit 200 dagen, aflopend naar 47 dagen in 2029). Laat voor publieke websites een ACME-client zoals [certbot](https://certbot.eff.org/) of [acme.sh](https://github.com/acmesh-official/acme.sh) automatisch [Let's Encrypt](https://letsencrypt.org/)-certificaten aanvragen en vernieuwen. Een CSR met de hand blijft handig voor interne servers en betaalde certificaten.

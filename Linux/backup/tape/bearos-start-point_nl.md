@@ -7,6 +7,7 @@ translated_from: "en"
 original: "bearos-start-point.md"
 genre: "guide"
 topic: ["backup"]
+aliases: ["/Linux/backup/bearos-start-point_nl/", "/nl/Linux/backup/bearos-start-point/"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](bearos-start-point.md).*

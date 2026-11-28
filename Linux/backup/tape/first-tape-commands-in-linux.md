@@ -4,6 +4,7 @@ date: 2016-05-11
 description: "First steps with tape drives and autoloaders on Linux: lsscsi, mt, mtx and the LTO-9 calibration warning."
 genre: "guide"
 topic: ["backup", "hardware"]
+aliases: ["/Linux/backup/first-tape-commands-in-linux/"]
 ---
 
 *🇳🇱 [Lees deze pagina in het Nederlands](first-tape-commands-in-linux_nl.md)*
@@ -70,5 +71,69 @@ The tape drive is controlled with the `mt` command, for example:
 ```bash
 sudo mt -f /dev/st0 rewind
 ```
+
+---
+
+# Writing data to tape
+
+## Rewinding or not: st0 and nst0
+
+```bash
+# /dev/st0  rewinds after every command
+# /dev/nst0 does NOT rewind: use it to put several archives on one tape
+sudo mt -f /dev/nst0 status        # where are we, is a tape loaded?
+sudo mt -f /dev/nst0 setblk 0      # variable block size (works best with tar)
+```
+
+## tar: the simplest backup to tape
+
+tar writes a stream of files straight onto the tape. With `nst0` you can put several archives after each other.
+
+```bash
+sudo mt -f /dev/nst0 rewind
+sudo tar -cvf /dev/nst0 -b 512 /data/projects     # archive 1 (256 KiB blocks: faster)
+sudo tar -cvf /dev/nst0 -b 512 /data/photos       # archive 2, right after it
+
+sudo mt -f /dev/nst0 rewind
+sudo tar -tvf /dev/nst0 -b 512                     # list archive 1
+sudo mt -f /dev/nst0 fsf 1                         # skip forward to archive 2
+sudo tar -xvf /dev/nst0 -b 512 -C /restore         # restore archive 2 into /restore
+
+sudo mt -f /dev/nst0 eod                           # go to the end, to add a new archive
+```
+
+> 💡 Use the same block size (`-b 512`) for reading as for writing.
+
+## dd: copy a tape file to disk
+
+```bash
+# copy archive 1 from tape to a file on disk (raw, block by block)
+sudo mt -f /dev/nst0 rewind
+sudo dd if=/dev/nst0 of=archive1.tar bs=256k status=progress
+```
+
+## LTFS: use the tape like a USB disk
+
+With the **Linear Tape File System** a tape gets a file system: you mount it and copy files with `cp` or a file manager. Handy for exchanging data or archiving. The device name depends on the LTFS version; IBM's LTFS uses the SCSI generic device (`/dev/sg3` here).
+
+```bash
+# format the tape for LTFS (this ERASES the tape)
+sudo mkltfs -d /dev/sg3
+
+# mount it, use it, unmount it
+sudo mkdir -p /mnt/ltfs
+sudo ltfs -o devname=/dev/sg3 /mnt/ltfs
+cp -r ~/photos /mnt/ltfs/
+sudo umount /mnt/ltfs              # wait: this writes the index to the tape
+```
+
+## sg3_utils: ask the drive itself
+
+```bash
+sudo sg_inq /dev/sg3               # what is this device? (vendor, model, firmware)
+sudo sg_logs -a /dev/st0 | less    # drive statistics, errors, tape usage
+```
+
+---
 
 This article is partly copied from [here](https://blogs.intellique.com/cgi-bin/tech/2022/01/27).

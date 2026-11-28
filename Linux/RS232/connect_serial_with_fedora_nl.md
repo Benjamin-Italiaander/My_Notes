@@ -49,3 +49,15 @@ set key \127 \8
 ```
 
 Start Kermit opnieuw, dan zou Backspace moeten werken.
+
+## Eenvoudigere alternatieven
+
+Twee kleine tools die ook goed werken, met minder instellingen:
+
+```bash
+sudo dnf install picocom tio      # or: sudo apt install picocom tio
+picocom -b 115200 /dev/ttyUSB0    # exit with Ctrl+A Ctrl+X
+tio -b 115200 /dev/ttyUSB0        # exit with Ctrl+T Q; reconnects automatically
+```
+
+Krijg je *Permission denied* op `/dev/ttyUSB0`? Voeg jezelf toe aan de groep `dialout`, zie [Een gebruiker toegang geven tot seriële apparaten](../bash_tricks/allow_tty_nl.md).

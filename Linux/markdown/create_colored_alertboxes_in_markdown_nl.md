@@ -62,3 +62,21 @@ Om deze pagina te bouwen, heb ik pandoc gedraaid op [dit bestand](https://italia
 git clone https://github.com/tajmone/pandoc-goodies
 pandoc --template=/folders-to/pandoc-goodies/templates/html5/github/GitHub.html5 --self-contained ./index.md -o index.html
 ```
+
+## Tegenwoordig: GitHub-alerts
+
+GitHub (en veel andere tools, zoals Hugo en Obsidian) ondersteunt nu **alerts** in gewone Markdown, zonder template:
+
+```markdown
+> [!NOTE]
+> Useful information.
+
+> [!TIP]
+> A helpful hint.
+
+> [!WARNING]
+> Something that needs attention.
+
+> [!CAUTION]
+> Something that can go wrong.
+```

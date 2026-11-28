@@ -120,7 +120,7 @@ chmod 600 *-private.asc
 A revocation certificate is created automatically in `~/.gnupg/openpgp-revocs.d/`. Or make one yourself:
 
 ```bash
-gpg --gen-revoke <KEYID> > revoke-cert.asc
+gpg --generate-revocation <KEYID> > revoke-cert.asc
 ```
 
 💾 Store these files **offline** (encrypted USB in a safe). Never leave them on your daily computer.

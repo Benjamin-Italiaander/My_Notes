@@ -11,6 +11,8 @@ topic: ["email", "tls"]
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](openSSL_and_Fetchmail_part1.md).*
 
+> ⚠️ **Oude methode.** Huidige versies van fetchmail controleren het volledige certificaat in plaats van een MD5-vingerafdruk, zie [deel 2](openSSL_and_Fetchmail_part2_nl.md).
+
 # Fetchmail meldt een OpenSSL-fout
 
 Krijg je een OpenSSL-fout met fetchmail, maak dan een MD5-vingerafdruk van het servercertificaat om de OpenSSL-verbinding te valideren, en zet die in je bestand `~/.fetchmailrc`. Zorg ook dat je een actuele versie van OpenSSL hebt.

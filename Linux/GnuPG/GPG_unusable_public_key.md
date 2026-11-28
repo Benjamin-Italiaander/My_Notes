@@ -74,3 +74,13 @@ After setting the trust level, GPG should be able to encrypt without errors.
 * You can also use the key fingerprint instead of the email address for more precise identification.
 * Make sure the key has an encryption subkey (`[E]`) if you are using it with tools like `pass`.
 
+## Someone else's key
+
+Ultimate trust is meant for **your own** keys. For the key of someone else, check the fingerprint with that person, then sign it locally. GPG then trusts it, without making it "ultimate":
+
+```bash
+gpg --fingerprint John.Doe@domain.tld     # compare this with the owner
+gpg --lsign-key John.Doe@domain.tld
+```
+
+The same error also appears when a key has **expired** or has no encryption subkey. `gpg --list-keys` shows `[expired]` or no `[E]` line in that case; then the owner has to extend the key or make a new one.

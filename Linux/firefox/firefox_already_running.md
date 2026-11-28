@@ -20,3 +20,15 @@ while IFS= read -r -d '' file; do
   rm "$file"
 done
 ```
+
+Make sure Firefox is really closed first (`pgrep -a firefox` shows nothing).
+
+The script only looks in `~/.mozilla`. Depending on how Firefox is installed, the profile can also be in:
+
+| Firefox from | Profile folder |
+|---|---|
+| Snap (Ubuntu default) | `~/snap/firefox/common/.mozilla` |
+| Flatpak | `~/.var/app/org.mozilla.firefox/.mozilla` |
+| Newer versions (XDG) | `~/.config/mozilla/firefox` |
+
+Use that folder instead of `~/.mozilla` in the `find` command.

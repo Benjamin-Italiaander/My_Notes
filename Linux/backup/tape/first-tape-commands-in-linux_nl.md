@@ -7,6 +7,7 @@ translated_from: "en"
 original: "first-tape-commands-in-linux.md"
 genre: "guide"
 topic: ["backup", "hardware"]
+aliases: ["/Linux/backup/first-tape-commands-in-linux_nl/", "/nl/Linux/backup/first-tape-commands-in-linux/"]
 ---
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](first-tape-commands-in-linux.md).*
@@ -73,5 +74,69 @@ De tapedrive bestuur je met het commando `mt`, bijvoorbeeld:
 ```bash
 sudo mt -f /dev/st0 rewind
 ```
+
+---
+
+# Data naar tape schrijven
+
+## Terugspoelen of niet: st0 en nst0
+
+```bash
+# /dev/st0  rewinds after every command
+# /dev/nst0 does NOT rewind: use it to put several archives on one tape
+sudo mt -f /dev/nst0 status        # where are we, is a tape loaded?
+sudo mt -f /dev/nst0 setblk 0      # variable block size (works best with tar)
+```
+
+## tar: de eenvoudigste back-up naar tape
+
+tar schrijft een stroom bestanden direct op de tape. Met `nst0` kun je meerdere archieven achter elkaar zetten.
+
+```bash
+sudo mt -f /dev/nst0 rewind
+sudo tar -cvf /dev/nst0 -b 512 /data/projects     # archive 1 (256 KiB blocks: faster)
+sudo tar -cvf /dev/nst0 -b 512 /data/photos       # archive 2, right after it
+
+sudo mt -f /dev/nst0 rewind
+sudo tar -tvf /dev/nst0 -b 512                     # list archive 1
+sudo mt -f /dev/nst0 fsf 1                         # skip forward to archive 2
+sudo tar -xvf /dev/nst0 -b 512 -C /restore         # restore archive 2 into /restore
+
+sudo mt -f /dev/nst0 eod                           # go to the end, to add a new archive
+```
+
+> 💡 Gebruik bij het lezen dezelfde blokgrootte (`-b 512`) als bij het schrijven.
+
+## dd: een tapebestand naar schijf kopiëren
+
+```bash
+# copy archive 1 from tape to a file on disk (raw, block by block)
+sudo mt -f /dev/nst0 rewind
+sudo dd if=/dev/nst0 of=archive1.tar bs=256k status=progress
+```
+
+## LTFS: de tape gebruiken als een USB-schijf
+
+Met het **Linear Tape File System** krijgt een tape een bestandssysteem: je koppelt hem aan en kopieert bestanden met `cp` of een bestandsbeheerder. Handig om data uit te wisselen of te archiveren. De apparaatnaam hangt af van de LTFS-versie; IBM's LTFS gebruikt het SCSI-generic-apparaat (hier `/dev/sg3`).
+
+```bash
+# format the tape for LTFS (this ERASES the tape)
+sudo mkltfs -d /dev/sg3
+
+# mount it, use it, unmount it
+sudo mkdir -p /mnt/ltfs
+sudo ltfs -o devname=/dev/sg3 /mnt/ltfs
+cp -r ~/photos /mnt/ltfs/
+sudo umount /mnt/ltfs              # wait: this writes the index to the tape
+```
+
+## sg3_utils: de drive zelf bevragen
+
+```bash
+sudo sg_inq /dev/sg3               # what is this device? (vendor, model, firmware)
+sudo sg_logs -a /dev/st0 | less    # drive statistics, errors, tape usage
+```
+
+---
 
 Dit artikel is deels overgenomen van [deze pagina](https://blogs.intellique.com/cgi-bin/tech/2022/01/27) (Engels).

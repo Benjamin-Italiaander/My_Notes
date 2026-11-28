@@ -32,7 +32,8 @@ Ctrl + a        # Go to beginning of line
 Ctrl + e        # Go to end of line
 Alt + b         # Move back one word
 Alt + f         # Move forward one word
-Ctrl + x x      # Jump between start of line and cursor
+Ctrl + x Ctrl + x  # Jump between start of line and cursor
+Alt + .         # Insert the last argument of the previous command (press again for older ones)
 ```
 
 ---
@@ -47,6 +48,7 @@ Ctrl + d        # Delete character under cursor
 Ctrl + h        # Delete character before cursor (backspace)
 
 Ctrl + y        # Paste last deleted text (yank)
+Ctrl + _        # Undo the last edit
 ```
 
 ---
@@ -65,7 +67,7 @@ reset           # Full terminal reset (fix broken terminal)
 
 ```bash
 Ctrl + c        # Stop current command
-Ctrl + z        # Suspend (background)
+Ctrl + z        # Pause (stop) the command; continue it with fg or bg
 
 fg              # Bring back to foreground
 bg              # Resume in background

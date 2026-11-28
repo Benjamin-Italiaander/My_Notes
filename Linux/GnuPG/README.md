@@ -20,6 +20,13 @@ gpg -e -r someone@domain.tld file-to-encrypt.txt
 
 # decrypt a file
 gpg -d -o secrets.txt file-to-encrypt.txt.gpg
+
+# encrypt with a password only (no keys needed)
+gpg -c file-to-encrypt.txt
+
+# sign a file, and check a signature
+gpg --detach-sign file.tar.gz        # creates file.tar.gz.sig
+gpg --verify file.tar.gz.sig file.tar.gz
 ```
 
 ---

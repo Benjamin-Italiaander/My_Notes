@@ -28,3 +28,13 @@ netstat -aun | tr -s ' ' | cut -f5 -d ' ' | grep -v '127.0.0.1'
 ```
 
 Op nieuwere systemen is `netstat` misschien niet geïnstalleerd; `ss -tn` (TCP) en `ss -un` (UDP) geven vergelijkbare uitvoer.
+
+### Met `ss` (de moderne manier)
+
+`ss` is overal geïnstalleerd en kan zelf op status filteren. Alleen opgezette verbindingen, zonder kopregel, met het programma dat ze gebruikt:
+
+```bash
+ss -tnp state established          # TCP, with process names (sudo shows all processes)
+ss -tnH state established | awk '{print $4}' | sort -u   # just the remote addresses
+ss -unp                            # UDP
+```

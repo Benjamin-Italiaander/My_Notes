@@ -31,14 +31,14 @@ Sommige opslagsystemen kunnen grote opeenvolgende schrijfacties prima aan, maar 
 Maak lokaal een groot bestand:
 
 ```bash
-# Create a ~1GB file
-dd if=/dev/urandom of=random_file bs=1G count=1
+# Create a ~1GB file (conv=fdatasync: really write it to disk before dd stops)
+dd if=/dev/urandom of=random_file bs=1M count=1024 conv=fdatasync
 ```
 
 Meet hoe lang het duurt:
 
 ```bash
-time dd if=/dev/urandom of=random_file bs=1G count=1
+time dd if=/dev/urandom of=random_file bs=1M count=1024 conv=fdatasync
 ```
 
 > 💡 Gebruik `count=10` voor ~10 GB, enzovoort.
@@ -133,3 +133,26 @@ Dit test hoe snel het bestandssysteem veel kleine bestanden kan aanmaken.
 | `touch`-lus | Pure metadataprestaties |
 
 ---
+
+---
+
+## ⚠️ Valkuilen
+
+* Zonder `conv=fdatasync` (of `oflag=direct`) meet `dd` hoe snel Linux zijn **geheugencache** vult, niet de schijf. Daarom gebruiken de commando's hierboven die optie.
+* `/dev/urandom` zelf kan trager zijn dan een snelle NVMe-schijf. Wil je alleen de schijf testen, maak het willekeurige bestand dan één keer aan en kopieer het daarna, of schrijf nullen: `dd if=/dev/zero of=/target/zero_file bs=1M count=1024 conv=fdatasync` (opslag die comprimeert, speelt met nullen wel vals).
+
+## 🧰 Het echte gereedschap: fio
+
+Voor echte cijfers (doorvoer **en** IOPS, sequentieel **en** willekeurig) gebruik je `fio`:
+
+```bash
+sudo apt install fio     # or: sudo dnf install fio
+
+# sequential write, 1 GB, 1 MB blocks
+fio --name=seqwrite --filename=/target/path/fio.test --rw=write --bs=1M --size=1G --direct=1
+
+# random 4k writes: what databases and many small files feel like
+fio --name=randwrite --filename=/target/path/fio.test --rw=randwrite --bs=4k --size=1G --direct=1 --iodepth=32 --ioengine=libaio --runtime=60 --time_based
+```
+
+Verwijder `fio.test` daarna.

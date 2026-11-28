@@ -50,3 +50,5 @@ chmod 0444 *.crt
 chmod 0400 *.key
 chown $uid:$gid *.{crt,key}
 ```
+
+> 💡 In plaats van de regels met `ln -s ... $(openssl x509 -hash ...)` kun je ook `openssl rehash .` gebruiken (OpenSSL 1.1 en nieuwer); dat maakt alle hashlinks in de map in één keer.

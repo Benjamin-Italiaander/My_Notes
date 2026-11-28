@@ -136,4 +136,4 @@ This is why you keep a **backup YubiKey** and your **PUK / Admin PIN offline**.
 
 ---
 
-[← 7. Linux login](07_linux_login_pam.md) · [Overview](README.md)
+[← 7. Linux login](07_linux_login_pam.md) · [Overview](README.md) · [9. Disk encryption and Git signing →](09_luks_and_git_signing.md)

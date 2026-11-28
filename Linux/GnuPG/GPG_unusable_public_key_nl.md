@@ -75,3 +75,13 @@ Na het instellen van het vertrouwensniveau zou GPG zonder fouten moeten kunnen v
 * Je kunt ook de vingerafdruk van de sleutel gebruiken in plaats van het e-mailadres, voor een preciezere identificatie.
 * Zorg dat de sleutel een subsleutel voor versleuteling heeft (`[E]`) als je hem gebruikt met tools zoals `pass`.
 
+## De sleutel van iemand anders
+
+Ultiem vertrouwen is bedoeld voor je **eigen** sleutels. Controleer bij de sleutel van iemand anders eerst de vingerafdruk met die persoon, en onderteken de sleutel daarna lokaal. GPG vertrouwt hem dan, zonder hem "ultiem" te maken:
+
+```bash
+gpg --fingerprint John.Doe@domain.tld     # compare this with the owner
+gpg --lsign-key John.Doe@domain.tld
+```
+
+Dezelfde fout krijg je ook als een sleutel **verlopen** is of geen subsleutel voor versleutelen heeft. `gpg --list-keys` toont dan `[expired]` of geen regel met `[E]`; de eigenaar moet de sleutel dan verlengen of een nieuwe maken.

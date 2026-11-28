@@ -16,8 +16,8 @@ topic: ["ssh", "security"]
 | Wat | Pad | chmod | Resultaat |
 |---|---|---|---|
 | SSH-map | `~/.ssh` | 700 | `drwx------` |
-| Publieke sleutel | `~/.ssh/id_rsa.pub` | 644 | `-rw-r--r--` |
-| Privésleutel | `~/.ssh/id_rsa` | 600 | `-rw-------` |
+| Publieke sleutel | `~/.ssh/id_ed25519.pub` | 644 | `-rw-r--r--` |
+| Privésleutel | `~/.ssh/id_ed25519` | 600 | `-rw-------` |
 | Toegestane sleutels | `~/.ssh/authorized_keys` | 600 | `-rw-------` |
 | Configuratie | `~/.ssh/config` | 600 | `-rw-------` |
 
@@ -27,4 +27,12 @@ Je thuismap mag niet schrijfbaar zijn voor anderen, anders weigert SSH je sleute
 
 ```bash
 chmod g-w,o-w ~
+```
+
+Dat geldt voor al je andere sleutels ook, zoals `~/.ssh/id_rsa` (oudere RSA-sleutels) of `~/.ssh/yubikey`: privésleutels 600, publieke sleutels 644. Alles in één keer goedzetten:
+
+```bash
+chmod 700 ~/.ssh
+chmod 600 ~/.ssh/*
+chmod 644 ~/.ssh/*.pub
 ```

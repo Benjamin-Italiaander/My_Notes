@@ -138,4 +138,4 @@ Daarom heb je een **reserve-YubiKey** en bewaar je je **PUK / Admin-PIN offline*
 
 ---
 
-[← 7. Inloggen op Linux](07_linux_login_pam_nl.md) · [Overzicht](nl.md)
+[← 7. Inloggen op Linux](07_linux_login_pam_nl.md) · [Overzicht](nl.md) · [9. Schijfversleuteling en Git-ondertekening →](09_luks_and_git_signing_nl.md)

@@ -35,7 +35,8 @@ Ctrl + a        # Naar het begin van de regel
 Ctrl + e        # Naar het eind van de regel
 Alt + b         # Eén woord terug
 Alt + f         # Eén woord vooruit
-Ctrl + x x      # Wisselen tussen begin van de regel en de cursor
+Ctrl + x Ctrl + x  # Wisselen tussen begin van de regel en de cursor
+Alt + .         # Laatste argument van het vorige commando invoegen (nog eens drukken voor oudere)
 ```
 
 ---
@@ -49,6 +50,7 @@ Ctrl + w        # Vorige woord verwijderen
 Ctrl + d        # Teken onder de cursor verwijderen
 Ctrl + h        # Teken vóór de cursor verwijderen (backspace)
 
+Ctrl + _        # Laatste bewerking ongedaan maken
 Ctrl + y        # Laatst verwijderde tekst plakken (yank)
 ```
 
@@ -68,7 +70,7 @@ reset           # Terminal volledig resetten (voor een kapotte terminal)
 
 ```bash
 Ctrl + c        # Huidige commando stoppen
-Ctrl + z        # Pauzeren (naar de achtergrond)
+Ctrl + z        # Commando pauzeren; verder met fg of bg
 
 fg              # Terughalen naar de voorgrond
 bg              # Op de achtergrond verder laten lopen

@@ -14,7 +14,7 @@ A collection of notes from the small Linux projects I build and experiment with.
 
 ## 📚 Contents
 
-53 notes. 🤖 = translated with AI.
+60 notes. 🤖 = translated with AI.
 
 ### General
 
@@ -22,6 +22,14 @@ A collection of notes from the small Linux projects I build and experiment with.
 - [Find Files, Excluding Hidden Files](find_exclude_hidden_files.md)
 - [Linux CLI Cheatsheet (Daily Use)](cheatsheet_bash.md)
 - [OpenPGP / GnuPG Cheat Sheet](OpenPGP_GnuPG_cheat_sheet.md)
+
+### Ai
+
+- [Local AI with Ollama](ai/ollama_local_ai.md)
+
+### Backup
+
+- [Desktop Backups with restic (and the 3-2-1 Rule)](backup/restic_desktop_backups.md)
 
 ### Backup / Tape
 
@@ -46,6 +54,7 @@ A collection of notes from the small Linux projects I build and experiment with.
 - [Extract a Column](cli/Filter_from_tab.md)
 - [Generate a QR code from a pipe in the Linux CLI](cli/qrcode.md)
 - [ImageMagick](cli/ImageMagick.md)
+- [Kitty Terminal: My Working Config](cli/kitty_terminal.md)
 - [List outgoing connections](cli/outgoing_connections.md)
 - [Put every word on its own line](cli/remove-blank-spaces.md)
 - [Read Markdown in the CLI](cli/read_markdown_in_cli.md)
@@ -87,6 +96,10 @@ A collection of notes from the small Linux projects I build and experiment with.
 - [Create colored alert boxes in Markdown (MD)](markdown/create_colored_alertboxes_in_markdown.md)
 - [CSS add-on for alert boxes](markdown/addup.md)
 
+### Networking
+
+- [Linux Networking Cheatsheet: ip, nmcli, DNS and WireGuard](networking/networking_cheatsheet.md)
+
 ### Permissions
 
 - [Permissions](permissions/README.md)
@@ -99,6 +112,7 @@ A collection of notes from the small Linux projects I build and experiment with.
 
 - [Best practice: generate an SSH key pair](ssh/ssh_keygen.md)
 - [Connect to a Cisco switch with SSH](ssh/cisco.md)
+- [Harden an SSH Server: sshd, Firewall and fail2ban](ssh/ssh_server_hardening.md)
 - [Login Email Notifications with PAM](ssh/login_notification.md)
 - [Permissions for SSH Files](ssh/chmod_ssh_files.md)
 - [SSH config file](ssh/config.md)
@@ -111,6 +125,10 @@ A collection of notes from the small Linux projects I build and experiment with.
 - [SSL Checks](ssl/ssl-checks.md)
 - [SSL Rehash and File Permissions](ssl/ssl-rehash-and-filepermissions.md)
 
+### Systemd
+
+- [systemd Basics: Services, Logs and Timers](systemd/systemd_basics.md)
+
 ### YubiKey
 
 - [YubiKey on Linux — Get Started the Safe Way](yubikey/README.md)
@@ -122,5 +140,6 @@ A collection of notes from the small Linux projects I build and experiment with.
 - [YubiKey 6 — age encryption (PIV)](yubikey/06_age_piv.md)
 - [YubiKey 7 — Linux login with PAM (sudo, desktop, TTY)](yubikey/07_linux_login_pam.md)
 - [YubiKey 8 — Troubleshooting](yubikey/08_troubleshooting.md)
+- [YubiKey 9 — Disk encryption (LUKS) and Git signing](yubikey/09_luks_and_git_signing.md)
 
 <!-- note-index:end -->

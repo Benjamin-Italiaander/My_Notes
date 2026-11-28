@@ -16,7 +16,7 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 
 ## 📚 Inhoud
 
-53 notities. 🤖 = met AI vertaald.
+60 notities. 🤖 = met AI vertaald.
 
 ### Algemeen
 
@@ -24,6 +24,14 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 - [Bestanden zoeken zonder verborgen bestanden](find_exclude_hidden_files_nl.md) 🤖
 - [Linux CLI-spiekbriefje (dagelijks gebruik)](cheatsheet_bash_nl.md) 🤖
 - [OpenPGP / GnuPG-spiekbriefje](OpenPGP_GnuPG_cheat_sheet_nl.md) 🤖
+
+### Ai
+
+- [Lokale AI met Ollama](ai/ollama_local_ai_nl.md) 🤖
+
+### Backup
+
+- [Back-ups van je computer met restic (en de 3-2-1-regel)](backup/restic_desktop_backups_nl.md) 🤖
 
 ### Backup / Tape
 
@@ -48,6 +56,7 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 - [Een kolom uit een bestand halen](cli/Filter_from_tab_nl.md) 🤖
 - [Een QR-code maken vanuit een pipe in de Linux-CLI](cli/qrcode_nl.md) 🤖
 - [ImageMagick](cli/ImageMagick_nl.md) 🤖
+- [Kitty-terminal: mijn werkende configuratie](cli/kitty_terminal_nl.md) 🤖
 - [Uitgaande verbindingen tonen](cli/outgoing_connections_nl.md) 🤖
 - [Elk woord op een eigen regel](cli/remove-blank-spaces_nl.md) 🤖
 - [Markdown lezen in de CLI](cli/read_markdown_in_cli_nl.md) 🤖
@@ -89,6 +98,10 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 - [Gekleurde meldingsvakken maken in Markdown](markdown/create_colored_alertboxes_in_markdown_nl.md) 🤖
 - [CSS-aanvulling voor meldingsvakken](markdown/addup_nl.md) 🤖
 
+### Networking
+
+- [Spiekbriefje Linux-netwerken: ip, nmcli, DNS en WireGuard](networking/networking_cheatsheet_nl.md) 🤖
+
 ### Permissions
 
 - [Rechten](permissions/nl.md) 🤖
@@ -101,6 +114,7 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 
 - [Best practice: een SSH-sleutelpaar maken](ssh/ssh_keygen_nl.md) 🤖
 - [Verbinden met een Cisco-switch via SSH](ssh/cisco_nl.md) 🤖
+- [Een SSH-server beveiligen: sshd, firewall en fail2ban](ssh/ssh_server_hardening_nl.md) 🤖
 - [E-mailmeldingen bij inloggen met PAM](ssh/login_notification_nl.md) 🤖
 - [Rechten voor SSH-bestanden](ssh/chmod_ssh_files_nl.md) 🤖
 - [Het SSH-configuratiebestand](ssh/config_nl.md) 🤖
@@ -113,6 +127,10 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 - [SSL-controles](ssl/ssl-checks_nl.md) 🤖
 - [SSL-rehash en bestandsrechten](ssl/ssl-rehash-and-filepermissions_nl.md) 🤖
 
+### Systemd
+
+- [systemd: de basis (services, logs en timers)](systemd/systemd_basics_nl.md) 🤖
+
 ### YubiKey
 
 - [YubiKey op Linux — veilig beginnen](yubikey/nl.md) 🤖
@@ -124,5 +142,6 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 - [YubiKey 6 — Versleutelen met age (PIV)](yubikey/06_age_piv_nl.md) 🤖
 - [YubiKey 7 — Inloggen op Linux met PAM (sudo, bureaublad, TTY)](yubikey/07_linux_login_pam_nl.md) 🤖
 - [YubiKey 8 — Problemen oplossen](yubikey/08_troubleshooting_nl.md) 🤖
+- [YubiKey 9 — Schijfversleuteling (LUKS) en Git-ondertekening](yubikey/09_luks_and_git_signing_nl.md) 🤖
 
 <!-- note-index:end -->

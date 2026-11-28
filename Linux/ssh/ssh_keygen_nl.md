@@ -35,3 +35,13 @@ ssh-keygen -t ed25519 -a 100 -C my@email.tld
 * -C  Een opmerking. Puur ter informatie en mag van alles zijn, maar meestal is het `<login>@<hostname>` van degene die de sleutel maakte.
 
 [Hier vind je de ssh-keygen-instructies van IBM](https://www.ibm.com/docs/en/zos/2.4.0?topic=descriptions-ssh-keygen-authentication-key-generation-management-conversion) (Engels).
+
+#### Volgende stappen
+
+```bash
+ssh-copy-id -i ~/.ssh/id_ed25519.pub user@server   # put the public key on a server
+ssh-add ~/.ssh/id_ed25519                          # type the passphrase once per session
+ssh-keygen -p -f ~/.ssh/id_ed25519                 # add or change the passphrase later
+```
+
+Geef je sleutel altijd een **wachtwoordzin**: als iemand het bestand kopieert, kan hij het nog steeds niet gebruiken. Nog veiliger is een sleutel die op een hardwaresleutel staat, zie [YubiKey: SSH met FIDO2](../yubikey/04_ssh_fido2_nl.md).

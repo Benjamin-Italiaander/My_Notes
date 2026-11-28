@@ -59,7 +59,15 @@ Voer `c_rehash` uit:
 c_rehash ~/.fetchmail/ssl
 ```
 
-### Optie 2: met OpenSSL
+### Optie 2: `openssl rehash` (ingebouwd, geen extra pakket)
+
+OpenSSL 1.1 en nieuwer kan zelf hetzelfde als `c_rehash`:
+
+```bash
+openssl rehash ~/.fetchmail/ssl
+```
+
+### Optie 3: met OpenSSL
 
 Je kunt de links ook zelf maken door elk bestand aan OpenSSL te geven:
 
@@ -104,3 +112,16 @@ wget https://letsencrypt.org/certs/isrgrootx1.pem
 ```
 
 Maak nu een rehash-link voor dit bestand (optie 1 of 2 hierboven) en test opnieuw.
+
+## Makkelijker: gebruik de certificaatopslag van het systeem
+
+Gebruikt je mailserver een gewoon publiek certificaat (zoals Let's Encrypt), dan heb je helemaal geen eigen certificaatmap nodig. Wijs fetchmail naar de CA-bundel die je distributie up-to-date houdt:
+
+```bash
+ssl
+sslcertck
+sslcertfile /etc/pki/tls/certs/ca-bundle.crt        # Fedora
+# sslcertfile /etc/ssl/certs/ca-certificates.crt    # Debian/Ubuntu
+```
+
+Dan hoef je nooit meer zelf rootcertificaten te downloaden.
