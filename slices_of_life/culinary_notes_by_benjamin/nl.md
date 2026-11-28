@@ -34,7 +34,7 @@ Dit zijn niet zomaar gekopieerde AI-recepten: het zijn maaltijden die ik echt le
 
 ## 📚 Recepten per gerecht
 
-13 recepten. Een recept dat bij meer gerechten past, staat er vaker in.
+14 recepten. Een recept dat bij meer gerechten past, staat er vaker in.
 
 ### 🌅 Ontbijt
 
@@ -65,6 +65,7 @@ Dit zijn niet zomaar gekopieerde AI-recepten: het zijn maaltijden die ik echt le
 - 🍚 [Rijstbowl met Nori-omelet](007_rice_bowl_with_nori_omelette/nl.md) — Een kleurrijke rijstbowl met groenten en een nori-omelet, in een halfuur op tafel.
 - 🥢 [Tofu Noodle Stir-Fry (roerbakgerecht)](008_tofu_noodle_stir_fry/nl.md) — Krokante tofu en noedels uit de wok met groenten en een zoet-pittige gochujangsaus.
 - 🍲 [Linzen met Garam Masala](011_lentils_garam_masala/nl.md) — Een eenvoudig, aromatisch linzengerecht met warme Indiase kruiden, met rijst.
+- 🎃 [Marokkaanse Pompoentajine met Kikkererwten](014_moroccan_pumpkin_tagine_with_chickpeas/nl.md) — Een verwarmend, plantaardig Marokkaans stoofgerecht met pompoen, kikkererwten en specerijen. Ideaal voor veel pompoen, en goed in te vriezen.
 
 ### 🥨 Tussendoortjes
 

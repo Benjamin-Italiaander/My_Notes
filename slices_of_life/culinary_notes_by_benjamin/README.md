@@ -36,7 +36,7 @@ These aren't just AI recipes copied and pasted — they’re meals I actually lo
 
 ## 📚 Recipes by dish
 
-13 recipes. A recipe that fits more than one dish is listed under each of them.
+14 recipes. A recipe that fits more than one dish is listed under each of them.
 
 ### 🌅 Breakfast
 
@@ -67,6 +67,7 @@ These aren't just AI recipes copied and pasted — they’re meals I actually lo
 - 🍚 [Rice Bowl with Nori Omelette](007_rice_bowl_with_nori_omelette/en.md) — A colourful rice bowl with vegetables and a nori omelette, ready in half an hour.
 - 🥢 [Tofu Noodle Stir-Fry](008_tofu_noodle_stir_fry/en.md) — Crispy tofu and noodles stir-fried with vegetables in a sweet and spicy gochujang sauce.
 - 🍲 [Lentils with Garam Masala](011_lentils_garam_masala/en.md) — A simple, aromatic lentil dish with warm Indian spices, served with rice.
+- 🎃 [Moroccan Pumpkin Tagine with Chickpeas](014_moroccan_pumpkin_tagine_with_chickpeas/en.md) — A warming, plant-based Moroccan stew with pumpkin, chickpeas and spices. Ideal for using up a lot of pumpkin, and it freezes well.
 
 ### 🥨 Snacks
 
