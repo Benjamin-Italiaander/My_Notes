@@ -6,4 +6,4 @@ description: "Songs I play, with lyrics and chords."
 
 *🇳🇱 [Lees deze pagina in het Nederlands](nl.md)*
 
-The song files can be turned into readable song sheets with [music-markdown](https://github.com/music-markdown/music-markdown).
+Every song has its lyrics with the chords right above the words, per part (intro, verse, chorus), so you can play along straight from the page.

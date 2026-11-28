@@ -4,9 +4,8 @@ date: 2016-08-01
 description: "Lyrics and chords of The Night We Met by Lord Huron."
 genre: "song"
 topic: ["music"]
+aliases: ["/Misc/Songs/004_the_night_we_met/nl/"]
 ---
-
-*🇳🇱 [Lees deze pagina in het Nederlands](nl.md)*
 
 ## 🎵 **Verse**
 
@@ -67,11 +66,6 @@ Oh, oh, oh
 ```
 
 ---
-
-
-
-
-
 
 ## 🎸 *The Night We Met* — Chords (Em)
 
@@ -167,8 +161,4 @@ Take me back to the night we met
 Em  G  C
 Em  G  C
 ```
-
-
-
-
 

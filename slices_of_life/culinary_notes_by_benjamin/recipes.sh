@@ -10,7 +10,9 @@
 # Layout:
 #   NNN_some_slug/en.md      English recipe   (you write this)
 #   NNN_some_slug/nl.md      Dutch recipe     (you write this)
-#   NNN_some_slug/photo.png  optional photo (photo.jpg / .jpeg / .webp also work)
+#   NNN_some_slug/photo.png  optional photo (photo.jpg / .jpeg / .webp also work);
+#                            it is added below the title of en.md and nl.md
+#                            automatically when they don't show it yet
 #   NNN_some_slug/README.md  GENERATED landing page with links to both languages
 #   README.md                intro text + GENERATED English index between the
 #                            "recipe-index" markers (text outside them is kept)
@@ -121,6 +123,7 @@ build_index() {
         cat="$(fm "$d/en.md" category)"; [ -n "$cat" ] || cat="$(fm "$d/nl.md" category)"
         [ -n "$cat" ] || cat="other"
         photo="$(photo_of "$d")"
+        [ -n "$photo" ] && embed_photo "$d" "$photo"
         [ -f "$d/en.md" ] || echo "⚠️  $d: no English version (en.md)" >&2
         [ -f "$d/nl.md" ] || echo "⚠️  $d: no Dutch version (nl.md)" >&2
 
@@ -189,6 +192,19 @@ put_block() {  # put_block PAGE BLOCK_FILE — replace the text between the mark
     else
         { cat "$page"; echo; cat "$f"; } > "$page.new" && mv "$page.new" "$page"
     fi
+}
+
+embed_photo() {  # embed_photo DIR PHOTO — show the photo below the title, if not done yet
+    local d="$1" photo="$2" f title
+    for f in "$d/en.md" "$d/nl.md"; do
+        [ -f "$f" ] || continue
+        grep -q "](photo\." "$f" && continue
+        title="$(fm "$f" title)"
+        awk -v img="![${title//&/\\&}]($photo)" '
+            !done && /^# / { print; print ""; print img; done = 1; next }
+            { print }' "$f" > "$f.new" && mv "$f.new" "$f"
+        echo "Added $photo to $f"
+    done
 }
 
 link() {  # link FILE EMOJI TITLE MISSING_TEXT

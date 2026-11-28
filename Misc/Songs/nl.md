@@ -9,4 +9,4 @@ original: "README.md"
 
 > 🤖 *Deze pagina is met AI vertaald uit het Engels. [Lees het origineel in het Engels](README.md).*
 
-Van de liedbestanden kun je met [music-markdown](https://github.com/music-markdown/music-markdown) leesbare songsheets maken.
+Bij elk lied staan de tekst en de akkoorden direct boven de woorden, per deel (intro, couplet, refrein), zodat je meteen vanaf de pagina kunt meespelen.
