@@ -1,3 +1,10 @@
+---
+title: "Basis recept havermoutpap"
+date: 2026-11-28
+description: "Een basisrecept voor havermoutpap."
+linkTitle: "Basisrecept voor havermoutpap"
+---
+
 # Basisrecept havermoutpap
 
 Een eenvoudig plantaardig basisrecept voor havermoutpap, dat
