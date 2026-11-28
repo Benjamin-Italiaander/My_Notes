@@ -10,7 +10,7 @@ topic: ["music"]
 
 🎥 **Luisteren:** [Fluiten op YouTube](https://www.youtube.com/watch?v=WKArUXnYaHo) · [Spotify](https://open.spotify.com/track/0TKGOfq4wrifn1453Rhg9B) · [Bob Fosko met de mandoline](https://www.youtube.com/watch?v=Iwzlhfowhys)
 
-Het doet denken aan *English Country Garden* van Jimmie Rodgers. Bron van de akkoorden: [Ultimate Guitar](https://tabs.ultimate-guitar.com/tab/bob-fosko/fluiten-chords-3193256).
+Het doet denken aan *English Country Garden* van Jimmie Rodgers.
 
 ---
 
