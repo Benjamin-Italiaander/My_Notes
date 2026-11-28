@@ -13,6 +13,8 @@
 #   some_slug/README.md    GENERATED landing page with links to both languages
 #   README.md              intro text + GENERATED index between the
 #                          "reminder-index" markers (text outside them is kept)
+#   nl.md                  Dutch version of README.md; gets the same index
+#                          when it has the markers too
 #
 # Each en.md / nl.md starts with front matter:
 #   ---
@@ -128,6 +130,13 @@ build_index() {
             !skip' "$INDEX" > "$INDEX.new" && mv "$INDEX.new" "$INDEX"
     else
         { cat "$INDEX"; echo; cat "$tmp"; } > "$INDEX.new" && mv "$INDEX.new" "$INDEX"
+    fi
+    # the Dutch page (nl.md) gets the same index, if it has the markers
+    if [ -f nl.md ] && grep -qF "$START" nl.md; then
+        awk -v s="$START" -v e="$END" -v f="$tmp" '
+            $0 == s { while ((getline l < f) > 0) print l; skip = 1; next }
+            $0 == e { skip = 0; next }
+            !skip' nl.md > nl.md.new && mv nl.md.new nl.md
     fi
     rm -f "$tmp" "$rows"
     echo "Index updated: $n reminders → $PWD/$INDEX"

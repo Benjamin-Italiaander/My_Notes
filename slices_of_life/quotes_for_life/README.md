@@ -8,7 +8,7 @@ description: "Quotes I find interesting and want to remember, in English and Dut
 
 *Here I keep a list of quotes I find interesting and want to remember. They come from many different sources.*
 
-*🇳🇱 Hier bewaar ik citaten die ik interessant vind en wil onthouden. Ze komen uit allerlei verschillende bronnen.*
+*🇳🇱 [Lees deze pagina in het Nederlands](nl.md)*
 
 Every quote is available in English and Dutch. Pages marked 🤖 were translated with AI, and link back to the original.
 

@@ -9,7 +9,7 @@ aliases: ["/slices_of_life/reminders/EN/", "/slices_of_life/reminders/NL/"]
 
 *Small lessons I want to keep remembering: about mindset, relationships, emotions and living well. Some I wrote myself, others I picked up from books, talks and videos.*
 
-*🇳🇱 Kleine lessen die ik wil blijven onthouden: over mindset, relaties, emoties en goed leven. Sommige heb ik zelf geschreven, andere opgepikt uit boeken, lezingen en video's.*
+*🇳🇱 [Lees deze pagina in het Nederlands](nl.md)*
 
 Every reminder is available in English and Dutch. Pages marked 🤖 were translated with AI.
 

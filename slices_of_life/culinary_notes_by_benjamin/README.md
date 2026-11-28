@@ -10,7 +10,7 @@ description: "My recipe collection, every recipe in English and Dutch."
 
 ---
 
-*🇳🇱 Welkom bij mijn persoonlijke receptenverzameling. Elk recept staat er in het Engels én het Nederlands.*
+*🇳🇱 [Lees deze pagina in het Nederlands](nl.md)*
 
 ---
 
