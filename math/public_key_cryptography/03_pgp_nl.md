@@ -3,7 +3,7 @@ title: "Publieke-sleutelcryptografie 3 — Hoe OpenPGP (GnuPG) versleutelt en on
 date: 2026-11-29
 description: "Versleutelen zonder live verbinding: hoofdsleutels en subsleutels, de willekeurige sessiesleutel, ECDH met een wegwerpsleutel, handtekeningen, vingerafdrukken en het web of trust, met echte gpg-uitvoer."
 genre: "explainer"
-topic: ["math", "security", "encryption", "gpg"]
+topic: ["math", "security", "encryption"]
 math: true
 translated_by_ai: true
 translated_from: "en"

@@ -24,7 +24,7 @@ These are my notes: the commands I keep forgetting, the fixes I had to dig for, 
 | Topic | What's inside |
 |---|---|
 | 🐧 **[Linux](Linux/README.md)** | Commands, fixes and how-tos: SSH, GnuPG, YubiKey, SSL, backups, networking, systemd, local AI and the CLI tricks I use every day. |
-| 🧮 **[Math](math/KaTeX.md)** | Writing formulas with KaTeX, and the maths behind security: [key derivation](math/key_derivation_function_en.md) and [TOTP codes](math/totp_explained_en.md). |
+| 🧮 **[Math](math/public_key_cryptography/README.md)** | The maths behind security: [public-key cryptography](math/public_key_cryptography/README.md) with exercises, [prime numbers](math/public_key_cryptography/01c_prime_numbers.md), [key derivation](math/key_derivation_function_en.md) and [TOTP codes](math/totp_explained_en.md). |
 | 🎸 **[Misc](Misc/Songs/README.md)** | Songs I play, and other bits and pieces. |
 | 🧩 **[Quiz](Quiz/8y/001_algemeen.md)** | Weekly quizzes I made for the kids. |
 | 🌈 **[Slices of Life](slices_of_life/README.md)** | Recipes, books, art, quotes and reminders about living well. |

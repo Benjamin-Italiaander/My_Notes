@@ -26,6 +26,18 @@ Most explanations online give you either the formulas without the protocols, or 
 | 3 | [How OpenPGP encrypts and signs](03_pgp.md) | Encryption without a live connection: subkeys, the session key, ECDH with a throwaway key, signatures, fingerprints, trust |
 | 4 | [TLS, WireGuard, FIDO2 and Signal](04_tls_wireguard_fido2_signal.md) | Certificates, Diffie–Hellman without signatures, phishing-proof logins, and keys that change with every message |
 
+### ✏️ Practice and deep dives for part 1
+
+| Page | What you practise |
+|---|---|
+| [Clock arithmetic](01a_clock_arithmetic.md) | Remainders, inverses, the extended Euclidean algorithm, Fermat's little theorem, IBAN and ISBN |
+| [Easy forward, hard backward](01b_easy_forward_hard_backward.md) | Square-and-multiply, discrete logarithms, generators, baby-step giant-step, factoring |
+| [Prime numbers](01c_prime_numbers.md) | Euclid's proof, the prime number theorem, Euler's φ, Fermat with proof, Miller–Rabin, special primes |
+| [RSA](01d_rsa.md) | Your own keys, the proof, the CRT speed-up, five attacks on textbook RSA, a real OpenSSL key |
+| [Diffie–Hellman](01e_diffie_hellman.md) | Subgroups, Pohlig–Hellman, small-subgroup and man-in-the-middle attacks, forward secrecy |
+| [Elliptic curves and ECDH](01f_elliptic_curves.md) | Deriving the formulas, all points by hand, double-and-add, Curve25519, the Montgomery ladder, Edwards curves |
+| [Digital signatures](01g_signatures.md) | Schnorr and Fiat–Shamir, ECDSA by hand, recovering a key from a reused nonce, Ed25519 |
+
 Read part 1 first; parts 2 to 4 can be read in any order.
 
 ---

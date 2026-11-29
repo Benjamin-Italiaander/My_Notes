@@ -17,6 +17,8 @@ Two computers that have never met, talking over a line that everybody can listen
 
 This part explains the mathematics behind it. Every example uses **small numbers that you can check by hand** (or in Python: `pow(base, exponent, modulus)`). Real systems use the same formulas with numbers of 77 to 925 digits.
 
+Every section has a **practice page** with many more worked examples and exercises (answers hidden), and there is a separate chapter on [prime numbers](01c_prime_numbers.md). Look for the ✏️ boxes.
+
 ---
 
 ## 0. The three jobs
@@ -51,6 +53,9 @@ $$3 \cdot 5 = 15 \equiv 1 \pmod 7$$
 
 An inverse exists only when the number and the modulus share no factor (their greatest common divisor is 1). The *extended Euclidean algorithm* finds it quickly, even for numbers with hundreds of digits (in Python: `pow(3, -1, 7)`).
 
+
+> ✏️ **Practise:** [Clock arithmetic: exercises](01a_clock_arithmetic.md): remainders, inverses step by step with the extended Euclidean algorithm, solving equations, Fermat's little theorem, and the clock arithmetic inside your IBAN.
+
 ---
 
 ## 2. Easy forward, hard backward
@@ -75,6 +80,11 @@ Two problems like this carry almost all public-key cryptography today:
 
 - **Factoring:** multiplying two primes is easy ($47 \cdot 59 = 2773$), finding them back from $2773$ is hard when the primes are big. → **RSA**
 - **Discrete logarithm:** $g^k \bmod p$ is easy, finding $k$ is hard. → **Diffie–Hellman**, and its elliptic-curve version → **X25519, Ed25519**
+
+
+> ✏️ **Practise:** [Easy forward, hard backward: exercises](01b_easy_forward_hard_backward.md): square-and-multiply by hand, discrete logarithms, generators, baby-step giant-step, and factoring tricks.
+>
+> 🔢 **Background:** [Prime numbers](01c_prime_numbers.md): why there are infinitely many, how many there are, Euler's φ, Fermat's little theorem with proof, and how computers test whether a 300-digit number is prime.
 
 ---
 
@@ -117,6 +127,9 @@ Anyone can check it with the public key: $2089^{17} \bmod 2773 = 999$, which mat
 
 > ⚠️ **"Textbook RSA" as above is not safe in practice.** The same message always gives the same ciphertext, and an attacker can manipulate ciphertexts in useful ways. Real RSA always adds random **padding**: OAEP for encryption, PSS (or PKCS #1 v1.5) for signatures.
 
+
+> ✏️ **Practise and go deeper:** [RSA: exercises and in depth](01d_rsa.md): make your own keys, the full proof, the Chinese-remainder speed-up, five ways to break textbook RSA, and reading a real OpenSSL key.
+
 ---
 
 ## 4. Diffie–Hellman key exchange (1976)
@@ -138,6 +151,9 @@ Both get **2**, because $(g^b)^a = g^{ab} = (g^a)^b$. The listener sees $23, 5, 
 The shared secret itself **never travels over the line**. And when Alice and Bob throw away $a$ and $b$ after the conversation, nobody can ever reconstruct it, not even Alice and Bob. This is called **forward secrecy**: someone who records everything today and steals a server's keys next year still cannot read today's conversation.
 
 > ⚠️ **Diffie–Hellman alone does not tell you *who* you are talking to.** An attacker in the middle can do one exchange with Alice and another with Bob, and pass everything along. That is why every protocol combines it with a **signature**: in [SSH](02_ssh.md) the server signs the exchange with its host key, in [TLS](04_tls_wireguard_fido2_signal.md) with its certificate.
+
+
+> ✏️ **Practise and go deeper:** [Diffie–Hellman: exercises and in depth](01e_diffie_hellman.md): subgroups, Pohlig–Hellman, the small-subgroup and man-in-the-middle attacks with real numbers, forward secrecy, and the groups real protocols use.
 
 ---
 
@@ -222,6 +238,9 @@ Both get $(13, 10) = 30G = 11G$, because $a(bG) = b(aG) = abG$. The listener has
 
 Both have roughly $2^{252}$ to $2^{256}$ points. Curve25519 is designed so that the obvious, simple implementation is also the safe one (constant-time, no special cases to forget), and its constants are explained instead of just given. That is a big part of why it became the default almost everywhere.
 
+
+> 🌀 **Go deeper:** [Elliptic curves and ECDH in depth](01f_elliptic_curves.md): derive the addition formulas yourself, find every point by hand, double-and-add, ECDH on two curves, and how Curve25519, the Montgomery ladder and Edwards curves work.
+
 ---
 
 ## 6. Digital signatures on a curve (Schnorr / EdDSA)
@@ -252,6 +271,9 @@ Check: $sG = 7G = (0, 6)$. And $R + eP = 10G + 5 \cdot 7G = 10G + 35G = 45G = 7G
 > ⚠️ **The nonce $k$ must never be reused or predictable.** Two signatures with the same $k$ give two equations with one unknown, and anybody can solve them for $x$. This is exactly how the PlayStation 3 signing key was extracted in 2010 (Sony used ECDSA with a fixed nonce). **Ed25519** avoids it by not using a random $k$ at all: it calculates $k$ as a hash of the private key and the message, so it is unique per message and never depends on a good random generator.
 
 **ECDSA** (used with P-256) is the older, more complicated cousin: $s = k^{-1}(h + r x) \bmod n$, where $r$ is the x-coordinate of $kG$. It does the same job, with the same nonce danger.
+
+
+> ✏️ **Practise and go deeper:** [Digital signatures: exercises and in depth](01g_signatures.md): Schnorr as a proof of knowledge, Fiat–Shamir, ECDSA by hand, recovering a private key from a reused nonce, and why Ed25519 needs no random numbers.
 
 ---
 

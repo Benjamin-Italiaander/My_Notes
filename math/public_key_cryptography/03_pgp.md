@@ -3,7 +3,7 @@ title: "Public-key cryptography 3 — How OpenPGP (GnuPG) encrypts and signs"
 date: 2026-11-29
 description: "Encryption without a live connection: primary keys and subkeys, the random session key, ECDH with a throwaway key, signatures, fingerprints and the web of trust, with real gpg packet output."
 genre: "explainer"
-topic: ["math", "security", "encryption", "gpg"]
+topic: ["math", "security", "encryption"]
 math: true
 ---
 

@@ -112,6 +112,13 @@ nl = "Quiz"
 en_desc = "Quizzes and puzzles."
 nl_desc = "Quizzen en puzzels."
 
+[genre.exercises]
+emoji = "✏️"
+en = "Exercises"
+nl = "Oefeningen"
+en_desc = "Practice pages with worked examples and hidden answers, to check that you really understand it."
+nl_desc = "Oefenpagina's met uitgewerkte voorbeelden en verborgen antwoorden, om te checken of je het echt snapt."
+
 # ============================================================== topics: Linux & tech
 [topic.shell]
 group = "tech"
@@ -246,8 +253,16 @@ group = "tech"
 emoji = "➗"
 en = "Math"
 nl = "Wiskunde"
-en_desc = "Formulas, KaTeX and the maths behind security."
-nl_desc = "Formules, KaTeX en de wiskunde achter beveiliging."
+en_desc = "The maths behind security, with worked examples and exercises."
+nl_desc = "De wiskunde achter beveiliging, met uitgewerkte voorbeelden en oefeningen."
+
+[topic.prime-numbers]
+group = "tech"
+emoji = "🔢"
+en = "Prime numbers"
+nl = "Priemgetallen"
+en_desc = "Primes, clock arithmetic and the number theory that RSA, Diffie–Hellman and elliptic curves are built on."
+nl_desc = "Priemgetallen, klokrekenen en de getaltheorie waarop RSA, Diffie–Hellman en elliptische krommen rusten."
 
 # ============================================================== topics: life
 [topic.japanese-art]

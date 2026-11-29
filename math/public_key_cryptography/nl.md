@@ -29,6 +29,18 @@ De meeste uitleg op internet geeft je óf de formules zonder de protocollen, óf
 | 3 | [Hoe OpenPGP versleutelt en ondertekent](03_pgp_nl.md) | Versleutelen zonder live verbinding: subsleutels, de sessiesleutel, ECDH met een wegwerpsleutel, handtekeningen, vingerafdrukken, vertrouwen |
 | 4 | [TLS, WireGuard, FIDO2 en Signal](04_tls_wireguard_fido2_signal_nl.md) | Certificaten, Diffie–Hellman zonder handtekeningen, inloggen dat niet te phishen is, en sleutels die bij elk bericht veranderen |
 
+### ✏️ Oefenen en verdiepen bij deel 1
+
+| Pagina | Wat je oefent |
+|---|---|
+| [Klokrekenen](01a_clock_arithmetic_nl.md) | Resten, inversen, het uitgebreide algoritme van Euclides, de kleine stelling van Fermat, IBAN en ISBN |
+| [Vooruit makkelijk, achteruit moeilijk](01b_easy_forward_hard_backward_nl.md) | Kwadrateren-en-vermenigvuldigen, discrete logaritmen, voortbrengers, baby-step giant-step, factoriseren |
+| [Priemgetallen](01c_prime_numbers_nl.md) | Het bewijs van Euclides, de priemgetalstelling, Eulers φ, Fermat met bewijs, Miller–Rabin, bijzondere priemgetallen |
+| [RSA](01d_rsa_nl.md) | Je eigen sleutels, het bewijs, de CRT-versnelling, vijf aanvallen op tekstboek-RSA, een echte OpenSSL-sleutel |
+| [Diffie–Hellman](01e_diffie_hellman_nl.md) | Ondergroepen, Pohlig–Hellman, aanvallen via een kleine ondergroep en de man in het midden, voorwaartse geheimhouding |
+| [Elliptische krommen en ECDH](01f_elliptic_curves_nl.md) | De formules afleiden, alle punten met de hand, verdubbelen-en-optellen, Curve25519, de Montgomery-ladder, Edwardskrommen |
+| [Digitale handtekeningen](01g_signatures_nl.md) | Schnorr en Fiat–Shamir, ECDSA met de hand, een sleutel terughalen uit een hergebruikte nonce, Ed25519 |
+
 Lees eerst deel 1; deel 2 tot en met 4 kun je in elke volgorde lezen.
 
 ---

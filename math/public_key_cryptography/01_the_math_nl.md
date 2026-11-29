@@ -20,6 +20,8 @@ Twee computers die elkaar nooit eerder hebben gezien, praten over een lijn waar 
 
 Dit deel legt de wiskunde erachter uit. Elk voorbeeld gebruikt **kleine getallen die je met de hand kunt narekenen** (of in Python: `pow(grondtal, exponent, modulus)`). Echte systemen gebruiken dezelfde formules met getallen van 77 tot 925 cijfers.
 
+Bij elke sectie hoort een **oefenpagina** met veel meer uitgewerkte voorbeelden en oefeningen (antwoorden verborgen), en er is een apart hoofdstuk over [priemgetallen](01c_prime_numbers_nl.md). Let op de ✏️-blokken.
+
 ---
 
 ## 0. De drie taken
@@ -54,6 +56,9 @@ $$3 \cdot 5 = 15 \equiv 1 \pmod 7$$
 
 Een inverse bestaat alleen als het getal en de modulus geen factor gemeen hebben (hun grootste gemene deler is 1). Het *uitgebreide algoritme van Euclides* vindt hem snel, ook voor getallen van honderden cijfers (in Python: `pow(3, -1, 7)`).
 
+
+> ✏️ **Oefenen:** [Klokrekenen: oefeningen](01a_clock_arithmetic_nl.md): resten, inversen stap voor stap met het uitgebreide algoritme van Euclides, vergelijkingen oplossen, de kleine stelling van Fermat, en het klokrekenen in je IBAN.
+
 ---
 
 ## 2. Vooruit makkelijk, achteruit moeilijk
@@ -78,6 +83,11 @@ Twee van zulke problemen dragen tegenwoordig bijna alle publieke-sleutelcryptogr
 
 - **Factoriseren:** twee priemgetallen vermenigvuldigen is makkelijk ($47 \cdot 59 = 2773$), ze uit $2773$ terugvinden is moeilijk als de priemgetallen groot zijn. → **RSA**
 - **Discrete logaritme:** $g^k \bmod p$ is makkelijk, $k$ vinden is moeilijk. → **Diffie–Hellman**, en de versie op elliptische krommen → **X25519, Ed25519**
+
+
+> ✏️ **Oefenen:** [Vooruit makkelijk, achteruit moeilijk: oefeningen](01b_easy_forward_hard_backward_nl.md): kwadrateren-en-vermenigvuldigen met de hand, discrete logaritmen, voortbrengers, baby-step giant-step, en trucs om te factoriseren.
+>
+> 🔢 **Achtergrond:** [Priemgetallen](01c_prime_numbers_nl.md): waarom er oneindig veel zijn, hoeveel er zijn, Eulers φ, de kleine stelling van Fermat met bewijs, en hoe computers testen of een getal van 300 cijfers priem is.
 
 ---
 
@@ -120,6 +130,9 @@ Iedereen kan het controleren met de publieke sleutel: $2089^{17} \bmod 2773 = 99
 
 > ⚠️ **"Schoolboek-RSA" zoals hierboven is in de praktijk niet veilig.** Hetzelfde bericht geeft altijd dezelfde versleutelde tekst, en een aanvaller kan versleutelde teksten op bruikbare manieren aanpassen. Echte RSA voegt altijd willekeurige **opvulling** (*padding*) toe: OAEP voor versleutelen, PSS (of PKCS #1 v1.5) voor handtekeningen.
 
+
+> ✏️ **Oefenen en verdiepen:** [RSA: oefeningen en in de diepte](01d_rsa_nl.md): maak je eigen sleutels, het volledige bewijs, de versnelling met de Chinese reststelling, vijf manieren om tekstboek-RSA te breken, en een echte OpenSSL-sleutel lezen.
+
 ---
 
 ## 4. Diffie–Hellman-sleuteluitwisseling (1976)
@@ -141,6 +154,9 @@ Allebei krijgen ze **2**, want $(g^b)^a = g^{ab} = (g^a)^b$. De meeluisteraar zi
 Het gedeelde geheim zelf **gaat nooit over de lijn**. En als Alice en Bob $a$ en $b$ na het gesprek weggooien, kan niemand het ooit nog reconstrueren, zelfs Alice en Bob niet. Dat heet **forward secrecy**: wie vandaag alles opneemt en volgend jaar de sleutels van een server steelt, kan het gesprek van vandaag nog steeds niet lezen.
 
 > ⚠️ **Diffie–Hellman alleen vertelt je niet *met wie* je praat.** Een aanvaller in het midden kan één uitwisseling met Alice doen en een andere met Bob, en alles doorgeven. Daarom combineert elk protocol het met een **handtekening**: in [SSH](02_ssh_nl.md) ondertekent de server de uitwisseling met zijn hostsleutel, in [TLS](04_tls_wireguard_fido2_signal_nl.md) met zijn certificaat.
+
+
+> ✏️ **Oefenen en verdiepen:** [Diffie–Hellman: oefeningen en in de diepte](01e_diffie_hellman_nl.md): ondergroepen, Pohlig–Hellman, aanvallen via een kleine ondergroep en de man in het midden met echte getallen, voorwaartse geheimhouding, en de groepen die echte protocollen gebruiken.
 
 ---
 
@@ -225,6 +241,9 @@ Allebei krijgen ze $(13, 10) = 30G = 11G$, want $a(bG) = b(aG) = abG$. De meelui
 
 Beide hebben ruwweg $2^{252}$ tot $2^{256}$ punten. Curve25519 is zo ontworpen dat de voor de hand liggende, eenvoudige implementatie ook de veilige is (constante rekentijd, geen speciale gevallen om te vergeten), en de constanten zijn uitgelegd in plaats van zomaar gegeven. Dat is een groot deel van de reden dat hij bijna overal de standaard werd.
 
+
+> 🌀 **Verdiepen:** [Elliptische krommen en ECDH in de diepte](01f_elliptic_curves_nl.md): leid de optelformules zelf af, vind elk punt met de hand, verdubbelen-en-optellen, ECDH op twee krommen, en hoe Curve25519, de Montgomery-ladder en Edwardskrommen werken.
+
 ---
 
 ## 6. Digitale handtekeningen op een kromme (Schnorr / EdDSA)
@@ -255,6 +274,9 @@ Controle: $sG = 7G = (0, 6)$. En $R + eP = 10G + 5 \cdot 7G = 10G + 35G = 45G = 
 > ⚠️ **De nonce $k$ mag nooit hergebruikt worden of voorspelbaar zijn.** Twee handtekeningen met dezelfde $k$ geven twee vergelijkingen met één onbekende, en iedereen kan ze oplossen naar $x$. Precies zo werd in 2010 de ondertekeningssleutel van de PlayStation 3 achterhaald (Sony gebruikte ECDSA met een vaste nonce). **Ed25519** voorkomt dit door helemaal geen willekeurige $k$ te gebruiken: het berekent $k$ als hash van de privésleutel en het bericht, zodat hij per bericht uniek is en nooit afhangt van een goede toevalsgenerator.
 
 **ECDSA** (gebruikt met P-256) is de oudere, ingewikkeldere neef: $s = k^{-1}(h + r x) \bmod n$, waarbij $r$ de x-coördinaat van $kG$ is. Het doet hetzelfde werk, met hetzelfde nonce-gevaar.
+
+
+> ✏️ **Oefenen en verdiepen:** [Digitale handtekeningen: oefeningen en in de diepte](01g_signatures_nl.md): Schnorr als kennisbewijs, Fiat–Shamir, ECDSA met de hand, een geheime sleutel terughalen uit een hergebruikte nonce, en waarom Ed25519 geen willekeurige getallen nodig heeft.
 
 ---
 

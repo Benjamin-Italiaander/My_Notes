@@ -27,7 +27,7 @@ Dit zijn mijn notities: de commando's die ik steeds vergeet, de oplossingen waar
 | Onderwerp | Wat erin staat |
 |---|---|
 | 🐧 **[Linux](Linux/nl.md)** | Commando's, oplossingen en handleidingen: SSH, GnuPG, YubiKey, SSL, back-ups, netwerken, systemd, lokale AI en de CLI-trucs die ik elke dag gebruik. |
-| 🧮 **[Wiskunde](math/KaTeX_nl.md)** | Formules schrijven met KaTeX, en de wiskunde achter beveiliging: [sleutelafleiding](math/key_derivation_function_nl.md) en [TOTP-codes](math/totp_explained_nl.md). |
+| 🧮 **[Wiskunde](math/public_key_cryptography/nl.md)** | De wiskunde achter beveiliging: [publieke-sleutelcryptografie](math/public_key_cryptography/nl.md) met oefeningen, [priemgetallen](math/public_key_cryptography/01c_prime_numbers_nl.md), [sleutelafleiding](math/key_derivation_function_nl.md) en [TOTP-codes](math/totp_explained_nl.md). |
 | 🎸 **[Diversen](Misc/Songs/nl.md)** | Liedjes die ik speel, en andere kleine dingen. |
 | 🧩 **[Quiz](Quiz/8y/001_algemeen.md)** | Weekquizzen die ik voor de kinderen heb gemaakt. |
 | 🌈 **[Slices of Life](slices_of_life/nl.md)** | Recepten, boeken, kunst, citaten en reminders over goed leven. |
