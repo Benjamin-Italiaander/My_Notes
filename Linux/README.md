@@ -14,7 +14,7 @@ A collection of notes from the small Linux projects I build and experiment with.
 
 ## 📚 Contents
 
-61 notes. 🤖 = translated with AI.
+69 notes. 🤖 = translated with AI.
 
 ### General
 
@@ -29,6 +29,7 @@ A collection of notes from the small Linux projects I build and experiment with.
 
 ### Backup
 
+- [Backup](backup/README.md)
 - [Backups with BorgBackup](backup/borg_backup.md)
 - [Desktop Backups with restic (and the 3-2-1 Rule)](backup/restic_desktop_backups.md)
 
@@ -39,6 +40,7 @@ A collection of notes from the small Linux projects I build and experiment with.
 
 ### Bash Tricks
 
+- [Bash Tricks](bash_tricks/README.md)
 - [Allow a User to Access Serial (TTY) Devices](bash_tricks/allow_tty.md)
 - [Count logged-in users](bash_tricks/display_number_of_loggedin_users.md)
 - [Date command in bash](bash_tricks/date_command.md)
@@ -49,6 +51,7 @@ A collection of notes from the small Linux projects I build and experiment with.
 
 ### CLI
 
+- [CLI](cli/README.md)
 - [Bye Bye Screen, Hello Zellij](cli/bye-bye-screen-hello-zellij.md)
 - [Copy and Paste in the CLI](cli/copy-and-paste-in-cli.md)
 - [Diff: compare two files](cli/diff.md)
@@ -66,12 +69,14 @@ A collection of notes from the small Linux projects I build and experiment with.
 
 ### Fedora
 
+- [Fedora](fedora/README.md)
 - [Install Linux on a Fujitsu Lifebook](fedora/Install_Linux_from_USB_on_fujitsu_lifebook.md)
 - [Keyboard not working on Fujitsu Lifebook on Fedora 36](fedora/Keyboard_not_working_on_Fujitsu_Lifebook_on_Fedora.md)
 - [Shortcuts on the Fedora desktop](fedora/fedora_desktop_shortcut.MD)
 
 ### Fetchmail
 
+- [Fetchmail](fetchmail/README.md)
 - [Fetchmail OpenSSL error](fetchmail/openSSL_and_Fetchmail_part1.md)
 - [Fetchmail OpenSSL error, part 2](fetchmail/openSSL_and_Fetchmail_part2.md)
 
@@ -94,6 +99,7 @@ A collection of notes from the small Linux projects I build and experiment with.
 
 ### Markdown
 
+- [Markdown](markdown/README.md)
 - [Create colored alert boxes in Markdown (MD)](markdown/create_colored_alertboxes_in_markdown.md)
 - [CSS add-on for alert boxes](markdown/addup.md)
 
@@ -111,6 +117,7 @@ A collection of notes from the small Linux projects I build and experiment with.
 
 ### SSH
 
+- [SSH](ssh/README.md)
 - [Best practice: generate an SSH key pair](ssh/ssh_keygen.md)
 - [Connect to a Cisco switch with SSH](ssh/cisco.md)
 - [Harden an SSH Server: sshd, Firewall and fail2ban](ssh/ssh_server_hardening.md)
@@ -120,6 +127,7 @@ A collection of notes from the small Linux projects I build and experiment with.
 
 ### SSL
 
+- [SSL](ssl/README.md)
 - [Extract the Public Key from a Private Key with OpenSSL](ssl/extract-publickey-from-privatekey-openssl.md)
 - [How to Set Up Your Own CA with OpenSSL](ssl/some-instruction-aboutssl-i-found-online.md)
 - [SSL Certificate Signing Request Best Practices](ssl/SSL-Certificate-Signing-Request-best-practices.md)
@@ -144,3 +152,28 @@ A collection of notes from the small Linux projects I build and experiment with.
 - [YubiKey 9 — Disk encryption (LUKS) and Git signing](yubikey/09_luks_and_git_signing.md)
 
 <!-- note-index:end -->
+
+## 🛠️ My projects on GitHub
+
+Scripts and templates from my day-to-day work, each in its own repository:
+
+| Area | Repository | What it does |
+|---|---|---|
+| Monitoring | [zabbix_ups_universal_template](https://github.com/Benjamin-Italiaander/zabbix_ups_universal_template) | A simple universal UPS template for Zabbix (the APC defaults gave errors), with a small dashboard |
+| | [zabbix_dell_optical_interfaces](https://github.com/Benjamin-Italiaander/zabbix_dell_optical_interfaces) | Discovers the optical interfaces of a Dell switch and graphs their receive and transmit power |
+| | [zabbix_database_upgrade](https://github.com/Benjamin-Italiaander/zabbix_database_upgrade) | Fixes "Unsupported charset or collation for tables" after a Zabbix upgrade |
+| | [grafana_openldap](https://github.com/Benjamin-Italiaander/grafana_openldap) | Grafana roles from OpenLDAP, using `departmentNumber` as the group |
+| | [curl_json_dump_to_influx_python](https://github.com/Benjamin-Italiaander/curl_json_dump_to_influx_python) | A lean template to fetch JSON from the web and write it to InfluxDB |
+| | [Slimme_Meter_naar_influxDB_grafnan](https://github.com/Benjamin-Italiaander/Slimme_Meter_naar_influxDB_grafnan) | Reads the Dutch smart energy meter (P1 port) into InfluxDB for Grafana |
+| Mail and web | [postfix-docker-from-source](https://github.com/Benjamin-Italiaander/postfix-docker-from-source) | Builds Postfix from source in a Docker container, for a fast and secure outgoing mail service |
+| | [caddy_config_examples](https://github.com/Benjamin-Italiaander/caddy_config_examples) | Caddy v2 configuration examples, per domain |
+| | [Cloudflare-ufw-rule-creator](https://github.com/Benjamin-Italiaander/Cloudflare-ufw-rule-creator) | Allows Cloudflare's IP ranges through the UFW firewall |
+| | [wordpress_chown_chmod](https://github.com/Benjamin-Italiaander/wordpress_chown_chmod) and [wordpress_nginx_proxy_layout](https://github.com/Benjamin-Italiaander/wordpress_nginx_proxy_layout) | WordPress file permissions, and a wp-config fix for a broken layout behind an nginx proxy |
+| | [check-SSL-expiry-in-daysbash-script](https://github.com/Benjamin-Italiaander/check-SSL-expiry-in-daysbash-script) | How many days a certificate is still valid, for one domain or a whole list |
+| Microsoft | [powershell_lockout_source_tracker](https://github.com/Benjamin-Italiaander/powershell_lockout_source_tracker) | Finds which computer keeps locking an Active Directory account |
+| | [Bulk-Import-users-Azure](https://github.com/Benjamin-Italiaander/Bulk-Import-users-Azure) | Adds users in bulk to Entra ID (Azure AD) security groups and Exchange Online groups |
+| Desktop | [kitty_terminal_working_config_example](https://github.com/Benjamin-Italiaander/kitty_terminal_working_config_example) | My kitty terminal configuration, see [CLI](cli/README.md) |
+| | [bookmarks](https://github.com/Benjamin-Italiaander/bookmarks) | `bm`, bookmarks as Markdown files, managed like `pass` |
+| | [calcurse_export_to_html](https://github.com/Benjamin-Italiaander/calcurse_export_to_html) | Exports the calcurse calendar to HTML |
+
+All repositories: [github.com/Benjamin-Italiaander](https://github.com/Benjamin-Italiaander?tab=repositories).

@@ -16,7 +16,7 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 
 ## 📚 Inhoud
 
-61 notities. 🤖 = met AI vertaald.
+69 notities. 🤖 = met AI vertaald.
 
 ### Algemeen
 
@@ -31,6 +31,7 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 
 ### Backup
 
+- [Back-up](backup/nl.md) 🤖
 - [Back-ups met BorgBackup](backup/borg_backup_nl.md) 🤖
 - [Back-ups van je computer met restic (en de 3-2-1-regel)](backup/restic_desktop_backups_nl.md) 🤖
 
@@ -41,6 +42,7 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 
 ### Bash Tricks
 
+- [Bash-trucs](bash_tricks/nl.md) 🤖
 - [Een gebruiker toegang geven tot seriële (TTY-)apparaten](bash_tricks/allow_tty_nl.md) 🤖
 - [Ingelogde gebruikers tellen](bash_tricks/display_number_of_loggedin_users_nl.md) 🤖
 - [Het date-commando in bash](bash_tricks/date_command_nl.md) 🤖
@@ -51,6 +53,7 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 
 ### CLI
 
+- [CLI](cli/nl.md) 🤖
 - [Dag screen, hallo Zellij](cli/bye-bye-screen-hello-zellij_nl.md) 🤖
 - [Kopiëren en plakken in de CLI](cli/copy-and-paste-in-cli_nl.md) 🤖
 - [Diff: twee bestanden vergelijken](cli/diff_nl.md) 🤖
@@ -68,12 +71,14 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 
 ### Fedora
 
+- [Fedora](fedora/nl.md) 🤖
 - [Linux installeren op een Fujitsu Lifebook](fedora/Install_Linux_from_USB_on_fujitsu_lifebook_nl.md) 🤖
 - [Toetsenbord werkt niet op een Fujitsu Lifebook met Fedora 36](fedora/Keyboard_not_working_on_Fujitsu_Lifebook_on_Fedora_nl.md) 🤖
 - [Sneltoetsen op het Fedora-bureaublad](fedora/fedora_desktop_shortcut_nl.md) 🤖
 
 ### Fetchmail
 
+- [Fetchmail](fetchmail/nl.md) 🤖
 - [Fetchmail OpenSSL-fout](fetchmail/openSSL_and_Fetchmail_part1_nl.md) 🤖
 - [Fetchmail OpenSSL-fout, deel 2](fetchmail/openSSL_and_Fetchmail_part2_nl.md) 🤖
 
@@ -96,6 +101,7 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 
 ### Markdown
 
+- [Markdown](markdown/nl.md) 🤖
 - [Gekleurde meldingsvakken maken in Markdown](markdown/create_colored_alertboxes_in_markdown_nl.md) 🤖
 - [CSS-aanvulling voor meldingsvakken](markdown/addup_nl.md) 🤖
 
@@ -113,6 +119,7 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 
 ### SSH
 
+- [SSH](ssh/nl.md) 🤖
 - [Best practice: een SSH-sleutelpaar maken](ssh/ssh_keygen_nl.md) 🤖
 - [Verbinden met een Cisco-switch via SSH](ssh/cisco_nl.md) 🤖
 - [Een SSH-server beveiligen: sshd, firewall en fail2ban](ssh/ssh_server_hardening_nl.md) 🤖
@@ -122,6 +129,7 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 
 ### SSL
 
+- [SSL](ssl/nl.md) 🤖
 - [De publieke sleutel uit een privésleutel halen met OpenSSL](ssl/extract-publickey-from-privatekey-openssl_nl.md) 🤖
 - [Je eigen CA opzetten met OpenSSL](ssl/some-instruction-aboutssl-i-found-online_nl.md) 🤖
 - [Best practices voor een Certificate Signing Request](ssl/SSL-Certificate-Signing-Request-best-practices_nl.md) 🤖
@@ -146,3 +154,28 @@ Een verzameling notities van de kleine Linux-projecten die ik bouw en waarmee ik
 - [YubiKey 9 — Schijfversleuteling (LUKS) en Git-ondertekening](yubikey/09_luks_and_git_signing_nl.md) 🤖
 
 <!-- note-index:end -->
+
+## 🛠️ Mijn projecten op GitHub
+
+Scripts en sjablonen uit mijn dagelijkse werk, elk in een eigen repository:
+
+| Gebied | Repository | Wat het doet |
+|---|---|---|
+| Monitoring | [zabbix_ups_universal_template](https://github.com/Benjamin-Italiaander/zabbix_ups_universal_template) | Een eenvoudig universeel UPS-sjabloon voor Zabbix (de standaard van APC gaf fouten), met een klein dashboard |
+| | [zabbix_dell_optical_interfaces](https://github.com/Benjamin-Italiaander/zabbix_dell_optical_interfaces) | Vindt de optische poorten van een Dell-switch en maakt grafieken van hun ontvangst- en zendvermogen |
+| | [zabbix_database_upgrade](https://github.com/Benjamin-Italiaander/zabbix_database_upgrade) | Lost "Unsupported charset or collation for tables" op na een Zabbix-upgrade |
+| | [grafana_openldap](https://github.com/Benjamin-Italiaander/grafana_openldap) | Grafana-rollen uit OpenLDAP, met `departmentNumber` als groep |
+| | [curl_json_dump_to_influx_python](https://github.com/Benjamin-Italiaander/curl_json_dump_to_influx_python) | Een kaal sjabloon om JSON van het web op te halen en in InfluxDB te schrijven |
+| | [Slimme_Meter_naar_influxDB_grafnan](https://github.com/Benjamin-Italiaander/Slimme_Meter_naar_influxDB_grafnan) | Leest de slimme meter (P1-poort) uit naar InfluxDB voor Grafana |
+| Mail en web | [postfix-docker-from-source](https://github.com/Benjamin-Italiaander/postfix-docker-from-source) | Bouwt Postfix vanuit de broncode in een Docker-container, voor een snelle en veilige uitgaande mailserver |
+| | [caddy_config_examples](https://github.com/Benjamin-Italiaander/caddy_config_examples) | Voorbeelden van Caddy v2-configuratie, per domein |
+| | [Cloudflare-ufw-rule-creator](https://github.com/Benjamin-Italiaander/Cloudflare-ufw-rule-creator) | Laat de IP-reeksen van Cloudflare door in de UFW-firewall |
+| | [wordpress_chown_chmod](https://github.com/Benjamin-Italiaander/wordpress_chown_chmod) en [wordpress_nginx_proxy_layout](https://github.com/Benjamin-Italiaander/wordpress_nginx_proxy_layout) | Bestandsrechten voor WordPress, en een wp-config-oplossing voor een kapotte opmaak achter een nginx-proxy |
+| | [check-SSL-expiry-in-daysbash-script](https://github.com/Benjamin-Italiaander/check-SSL-expiry-in-daysbash-script) | Hoeveel dagen een certificaat nog geldig is, voor één domein of een hele lijst |
+| Microsoft | [powershell_lockout_source_tracker](https://github.com/Benjamin-Italiaander/powershell_lockout_source_tracker) | Zoekt welke computer steeds een Active Directory-account blokkeert |
+| | [Bulk-Import-users-Azure](https://github.com/Benjamin-Italiaander/Bulk-Import-users-Azure) | Voegt gebruikers in bulk toe aan beveiligingsgroepen in Entra ID (Azure AD) en aan Exchange Online-groepen |
+| Desktop | [kitty_terminal_working_config_example](https://github.com/Benjamin-Italiaander/kitty_terminal_working_config_example) | Mijn kitty-terminalconfiguratie, zie [CLI](cli/nl.md) |
+| | [bookmarks](https://github.com/Benjamin-Italiaander/bookmarks) | `bm`, bladwijzers als Markdown-bestanden, beheerd zoals `pass` |
+| | [calcurse_export_to_html](https://github.com/Benjamin-Italiaander/calcurse_export_to_html) | Exporteert de agenda calcurse naar HTML |
+
+Alle repository's: [github.com/Benjamin-Italiaander](https://github.com/Benjamin-Italiaander?tab=repositories).
