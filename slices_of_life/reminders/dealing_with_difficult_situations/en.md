@@ -33,7 +33,7 @@ When acceptance is not possible and change is not realistic, one healthy choice 
 
 ---
 
-# 🌱 Summary
+## 🌱 Summary
 
 Tolle’s three options help you stay calm, aware, and honest with yourself in any difficult situation:
 

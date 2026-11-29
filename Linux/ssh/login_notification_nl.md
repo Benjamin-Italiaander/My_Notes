@@ -24,7 +24,7 @@ Handig voor:
 
 ---
 
-# Het benodigde mailprogramma installeren
+## Het benodigde mailprogramma installeren
 
 Installeer een eenvoudige mailclient:
 
@@ -35,7 +35,7 @@ apt install bsd-mailx
 
 ---
 
-# Het meldingsscript maken
+## Het meldingsscript maken
 
 Maak het script:
 
@@ -111,7 +111,7 @@ exit 0
 
 ---
 
-# Het script uitvoerbaar maken
+## Het script uitvoerbaar maken
 
 ```bash
 chmod +x /usr/local/bin/login-notify.sh
@@ -119,7 +119,7 @@ chmod +x /usr/local/bin/login-notify.sh
 
 ---
 
-# Meldingen aanzetten voor SSH-logins
+## Meldingen aanzetten voor SSH-logins
 
 Bewerk de PAM-configuratie van SSH:
 
@@ -135,7 +135,7 @@ session optional pam_exec.so seteuid /usr/local/bin/login-notify.sh
 
 ---
 
-# Meldingen aanzetten voor logins op de lokale console (optioneel)
+## Meldingen aanzetten voor logins op de lokale console (optioneel)
 
 Bewerk:
 
@@ -151,7 +151,7 @@ session optional pam_exec.so seteuid /usr/local/bin/login-notify.sh
 
 ---
 
-# De configuratie testen
+## De configuratie testen
 
 Test met:
 
@@ -170,7 +170,7 @@ Je zou een e-mail moeten krijgen met:
 
 ---
 
-# Voorbeeldmail
+## Voorbeeldmail
 
 Onderwerp:
 
@@ -197,7 +197,7 @@ Service    : sshd
 
 ---
 
-# De maillogs volgen
+## De maillogs volgen
 
 ```bash
 tail -f /var/log/mail.log
@@ -205,7 +205,7 @@ tail -f /var/log/mail.log
 
 ---
 
-# Opmerkingen
+## Opmerkingen
 
 * `$PAM_RHOST` kan leeg zijn bij lokale logins.
 * Je hebt een werkend lokaal mailsysteem nodig (Postfix, Exim, enzovoort).

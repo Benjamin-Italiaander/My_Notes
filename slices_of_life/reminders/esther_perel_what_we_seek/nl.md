@@ -98,7 +98,7 @@ Maar wanneer je denkt:
 
 ---
 
-# 2. Overwin deze paradox
+## 2. Overwin deze paradox
 Je overwint de tegenstelling niet door te kiezen voor veiligheid óf verlangen, maar door ze bewust naast elkaar te laten bestaan — met structuur voor verbinding én ruimte voor autonomie.
 
 ---

@@ -14,7 +14,7 @@ For sourdough bread you need a starter. You can always get a piece of starter fr
 
 ---
 
-# Homemade sourdough starter in 1 week
+## Homemade sourdough starter in 1 week
 
 **Make your own natural leavening agent with nothing but flour, water and time.**
 
@@ -54,7 +54,7 @@ Keep it in the fridge when you are not baking; feed it once a week to keep it ac
 
 ---
 
-# Maintenance
+## Maintenance
 
 Maintain your starter by feeding it once a week with 2 parts water and 3 parts flour. Let it double in volume and then either use it, or put it in the fridge to use the next day / feed again in a week.
 
@@ -62,7 +62,7 @@ Maintain your starter by feeding it once a week with 2 parts water and 3 parts f
 
 ---
 
-# Method
+## Method
 
 For this recipe you need **115 grams of active homemade sourdough starter** and **300 grams of water at about 45°C**, plus **350 grams of white wheat flour**, **100 grams of wholemeal wheat flour** and **9 grams of salt** (2% of the flour).
 

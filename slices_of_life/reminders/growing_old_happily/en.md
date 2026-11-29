@@ -60,7 +60,7 @@ Avoiding alcohol, drugs, vaping, and other addictive habits helps you stay clear
 
 ---
 
-# ❤️ Conclusion
+## ❤️ Conclusion
 
 Growing old happily and healthily isn’t about one big secret—it's about **small daily choices** that add up to something powerful.
 Take good care of yourself; your future self will thank you.

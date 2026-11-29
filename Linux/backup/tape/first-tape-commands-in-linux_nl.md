@@ -25,7 +25,7 @@ Tools in dit artikel:
 - dd (bestanden omzetten en kopiëren)
 
 ---  
-# Let op! De eerste keer dat je een LTO-9-tape laadt, start een kalibratie die tot 2 uur kan duren
+## Let op! De eerste keer dat je een LTO-9-tape laadt, start een kalibratie die tot 2 uur kan duren
 Als een LTO-9-tape voor het eerst in een LTO-9-drive wordt geladen, start de drive automatisch een tapekalibratie, waarbij de cartridge wordt geïnitialiseerd en doorgemeten.
 
 BELANGRIJK: volgens IBM kan de LTO-9-kalibratie 20 minuten tot 2 uur duren.
@@ -47,7 +47,7 @@ lsscsi -g
 
 
 
-# De tape-autoloader besturen in Linux
+## De tape-autoloader besturen in Linux
 ## Een tape-autoloader bestaat uit twee apparaten:
 1. de autoloader (mediawisselaar)
 2. de tapedrive
@@ -77,7 +77,7 @@ sudo mt -f /dev/st0 rewind
 
 ---
 
-# Data naar tape schrijven
+## Data naar tape schrijven
 
 ## Terugspoelen of niet: st0 en nst0
 

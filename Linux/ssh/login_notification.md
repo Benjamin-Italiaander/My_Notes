@@ -21,7 +21,7 @@ Useful for:
 
 ---
 
-# Install the Required Mail Utility
+## Install the Required Mail Utility
 
 Install a simple mail client:
 
@@ -32,7 +32,7 @@ apt install bsd-mailx
 
 ---
 
-# Create the Login Notification Script
+## Create the Login Notification Script
 
 Create the script:
 
@@ -108,7 +108,7 @@ exit 0
 
 ---
 
-# Make the Script Executable
+## Make the Script Executable
 
 ```bash
 chmod +x /usr/local/bin/login-notify.sh
@@ -116,7 +116,7 @@ chmod +x /usr/local/bin/login-notify.sh
 
 ---
 
-# Enable Notifications for SSH Logins
+## Enable Notifications for SSH Logins
 
 Edit the SSH PAM configuration:
 
@@ -132,7 +132,7 @@ session optional pam_exec.so seteuid /usr/local/bin/login-notify.sh
 
 ---
 
-# Enable Notifications for Local Console Logins (Optional)
+## Enable Notifications for Local Console Logins (Optional)
 
 Edit:
 
@@ -148,7 +148,7 @@ session optional pam_exec.so seteuid /usr/local/bin/login-notify.sh
 
 ---
 
-# Test the Configuration
+## Test the Configuration
 
 Test with:
 
@@ -167,7 +167,7 @@ You should receive an email notification containing:
 
 ---
 
-# Example Email
+## Example Email
 
 Subject:
 
@@ -194,7 +194,7 @@ Service    : sshd
 
 ---
 
-# Monitor Mail Logs
+## Monitor Mail Logs
 
 ```bash
 tail -f /var/log/mail.log
@@ -202,7 +202,7 @@ tail -f /var/log/mail.log
 
 ---
 
-# Notes
+## Notes
 
 * `$PAM_RHOST` may be empty for local logins.
 * Requires a working local mail system (Postfix, Exim, etc.).

@@ -55,7 +55,7 @@ topic: ["cooking"]
 
 ---
 
-# **Method**
+## **Method**
 
 ### **1. Cook the noodles**
 

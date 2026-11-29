@@ -76,7 +76,7 @@ cd ~/.fetchmail/ssl
 ln -s file.cert "$(openssl x509 -hash -noout -in file.cert)".0
 ```
 
-# Test fetchmail
+## Test fetchmail
 
 Your `~/.fetchmailrc` file should look something like this:
 

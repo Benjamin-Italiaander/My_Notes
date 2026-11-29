@@ -22,7 +22,7 @@ Tools used in this article:
 - dd (convert and copy a file)
 
 ---  
-# Warning! The first time you load an LTO-9 tape, it starts a calibration that can take up to 2 hours
+## Warning! The first time you load an LTO-9 tape, it starts a calibration that can take up to 2 hours
 When LTO-9 media is first loaded into an LTO-9 drive, the drive automatically initiates tape calibration, which includes initialization and characterization of the cartridge.
 
 IMPORTANT: IBM has stated that LTO-9 calibration may require 20 minutes to 2 hours to complete.
@@ -44,7 +44,7 @@ lsscsi -g
 
 
 
-# How to control the tape autoloader in Linux
+## How to control the tape autoloader in Linux
 ## A tape autoloader consists of two devices:
 1. the autoloader (media changer)
 2. the tape drive
@@ -74,7 +74,7 @@ sudo mt -f /dev/st0 rewind
 
 ---
 
-# Writing data to tape
+## Writing data to tape
 
 ## Rewinding or not: st0 and nst0
 

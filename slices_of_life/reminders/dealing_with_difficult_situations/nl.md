@@ -33,7 +33,7 @@ Wanneer accepteren geen optie is en veranderen niet mogelijk is, blijft er één
 
 ---
 
-# 🌱 Samenvatting
+## 🌱 Samenvatting
 
 De drie stappen van Tolle helpen je om bewust, kalm en eerlijk tegenover jezelf te blijven in elke moeilijke situatie:
 

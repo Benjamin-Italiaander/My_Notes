@@ -55,7 +55,7 @@ topic: ["cooking"]
 
 ---
 
-# **Bereidingswijze**
+## **Bereidingswijze**
 
 ### **1. Noedels koken**
 

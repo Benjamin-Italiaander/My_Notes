@@ -98,7 +98,7 @@ But when you think:
 
 ---
 
-# 2. Overcoming this paradox
+## 2. Overcoming this paradox
 
 You don't overcome the tension by choosing security *or* desire, but by consciously letting them exist side by side — with structure for connection *and* space for autonomy.
 

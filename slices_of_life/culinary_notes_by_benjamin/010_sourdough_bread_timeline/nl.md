@@ -58,7 +58,7 @@ Hiervan gebruik je 100 gram voor het brood. De overige 45 gram kun je bewaren vo
 
 ---
 
-# 🕒 2. Complete tijdlijn
+## 🕒 2. Complete tijdlijn
 
 We beginnen op zaterdag om 08:00 uur en bakken het brood op zondagmorgen.
 
@@ -100,7 +100,7 @@ Onderstaand voorbeeld gaat ervan uit dat het brood zaterdag om 19:00 uur in de k
 
 ---
 
-# 🌱 3. Desemstarter activeren
+## 🌱 3. Desemstarter activeren
 
 **Zaterdag – 08:00 uur**
 
@@ -133,7 +133,7 @@ Is de starter om 13:00 uur nog niet voldoende gerezen? Wacht dan langer en versc
 
 ---
 
-# 🥣 4. Deeg mengen
+## 🥣 4. Deeg mengen
 
 **Zaterdag – 13:00 uur**
 
@@ -166,7 +166,7 @@ Tijdens deze rustperiode neemt de bloem het water op en begint de glutenontwikke
 
 ---
 
-# 🔄 5. Stretch & fold
+## 🔄 5. Stretch & fold
 
 Met deze techniek verstevig je het deeg zonder langdurig kneden.
 
@@ -205,7 +205,7 @@ Het deeg moet na de vouwrondes steviger en elastischer aanvoelen.
 
 ---
 
-# ⏳ 6. Eerste rijs – Bulkfermentatie
+## ⏳ 6. Eerste rijs – Bulkfermentatie
 
 **Zaterdag – 13:00 tot ongeveer 18:00–20:00 uur**
 
@@ -241,7 +241,7 @@ Een rechte, transparante bak met volumemarkeringen maakt dit gemakkelijker te be
 
 ---
 
-# 🥖 7. Brood vormen
+## 🥖 7. Brood vormen
 
 **Zaterdag – Naar verwachting 18:00–20:00 uur**
 
@@ -266,7 +266,7 @@ Probeer zoveel mogelijk lucht in het deeg te behouden.
 
 ---
 
-# ❄️ 8. Tweede rijs – Koelkast
+## ❄️ 8. Tweede rijs – Koelkast
 
 **Zaterdagavond tot zondagmorgen**
 
@@ -291,7 +291,7 @@ Plaats het afgedekte rijsmandje in de koelkast.
 
 ---
 
-# 🔥 9. Oven voorverwarmen
+## 🔥 9. Oven voorverwarmen
 
 **Zondag – 08:00 uur**
 
@@ -303,7 +303,7 @@ De pan moet volledig heet zijn voordat het deeg erin gaat.
 
 ---
 
-# 🔪 10. Brood insnijden
+## 🔪 10. Brood insnijden
 
 **Zondag – 08:45 uur**
 
@@ -318,7 +318,7 @@ Een lange, licht schuine snede geeft het brood ruimte om tijdens het bakken open
 
 ---
 
-# 🍞 11. Brood bakken
+## 🍞 11. Brood bakken
 
 ## Eerste fase – Met deksel
 
@@ -357,7 +357,7 @@ Met een kernthermometer kun je controleren of de binnenkant ongeveer 96–98 °C
 
 ---
 
-# 🌬️ 12. Brood laten afkoelen
+## 🌬️ 12. Brood laten afkoelen
 
 **Zondag – 09:30–11:00 uur**
 
@@ -370,7 +370,7 @@ Door het brood te vroeg aan te snijden kan de binnenkant kleverig worden.
 
 ---
 
-# 📊 13. Visuele tijdlijn
+## 📊 13. Visuele tijdlijn
 
 Hieronder zie je het complete proces in één overzicht.
 
@@ -435,7 +435,7 @@ ZONDAG
 
 ---
 
-# 💡 14. Veelvoorkomende problemen
+## 💡 14. Veelvoorkomende problemen
 
 | Probleem | Mogelijke oorzaak | Oplossing |
 |---|---|---|
@@ -449,7 +449,7 @@ ZONDAG
 
 ---
 
-# ✅ 15. Korte checklist
+## ✅ 15. Korte checklist
 
 ## Zaterdag
 

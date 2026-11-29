@@ -14,7 +14,7 @@ Voor zuurdesembrood heb je een starter nodig. Je kunt altijd een stukje starter 
 
 ---
 
-# Zelfgemaakte zuurdesemstarter in 1 week
+## Zelfgemaakte zuurdesemstarter in 1 week
 
 **Maak je eigen natuurlijke rijsmiddel met slechts meel, water en tijd.**
 
@@ -54,7 +54,7 @@ Bewaar hem in de koelkast als je niet bakt; voed hem 1x per week om hem actief t
 
 ---
 
-# Onderhouden
+## Onderhouden
 
 Onderhoud je starter door deze één keer per week te voeden met 2 delen water en 3 delen bloem. Laat hem in volume verdubbelen en gebruik hem óf zet hem koel weg om hem de volgende dag te gebruiken/over een week weer te voeden.
 
@@ -62,7 +62,7 @@ Onderhoud je starter door deze één keer per week te voeden met 2 delen water e
 
 ---
 
-# Bereidingswijze
+## Bereidingswijze
 
 Voor dit recept heb je **115 gram zelf gemaakte actieve zuurdesemstarter** en **300 gram water van ongeveer 45°C** nodig, plus **350 gram tarwebloem**, **100 gram volkoren tarwemeel** en **9 gram zout** (2% van het meel).
 

@@ -35,7 +35,7 @@ These emotions are *real*, but often too painful to feel consciously — especia
 
 ---
 
-# 🔥 2. **Primal pain (the old, stored pain)**
+## 🔥 2. **Primal pain (the old, stored pain)**
 
 Deep, old childhood feelings are activated again in the present.
 
@@ -52,7 +52,7 @@ This primal pain is the core of it all: learning to feel again instead of avoidi
 
 ---
 
-# 🛡️ 3. **Defensive emotions (false, protective emotions)**
+## 🛡️ 3. **Defensive emotions (false, protective emotions)**
 
 These are emotions that *protect* you from feeling the real pain.
 
@@ -72,7 +72,7 @@ This prevents the real pain from surfacing.
 
 ---
 
-# ✨ Summary
+## ✨ Summary
 
 So there are three important layers of emotion:
 
@@ -93,7 +93,7 @@ Recognising this helps you shift from reacting to becoming aware — from anger 
 
 ---
 
-# 🌿 A calm explanation of emotions in PRI therapy
+## 🌿 A calm explanation of emotions in PRI therapy
 
 In PRI therapy we look gently at what happens inside us.
 We discover that emotions don't just appear out of nowhere, but often carry a message.

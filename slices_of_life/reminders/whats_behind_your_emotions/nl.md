@@ -31,7 +31,7 @@ Deze emoties zijn *echt*, maar vaak te pijnlijk om bewust te voelen — vooral a
 
 ---
 
-# 🔥 2. **Oerpijn (de oude, opgeslagen pijn)**
+## 🔥 2. **Oerpijn (de oude, opgeslagen pijn)**
 
 Diepe, oude gevoelens uit de kindertijd worden in het heden weer geactiveerd.
 Deze oerpijn bestaat meestal uit een mix van:
@@ -47,7 +47,7 @@ Deze oerpijn is de kern waar het om draait: het weer leren voelen in plaats van 
 
 ---
 
-# 🛡️ 3. **Afweeremoties (onechte, beschermende emoties)**
+## 🛡️ 3. **Afweeremoties (onechte, beschermende emoties)**
 Dit zijn emoties die je *beschermen* tegen het voelen van de echte pijn.
 Als afweer worden vooral deze drie gezien:
 
@@ -65,7 +65,7 @@ Dit voorkomt dat de echte pijn naar boven komt.
 
 ---
 
-# ✨ Samenvatting
+## ✨ Samenvatting
 
 Er zijn dus drie belangrijke emotielagen:
 
@@ -87,7 +87,7 @@ Dit herkennen helpt je om te verschuiven van reageren naar bewust worden — van
 
 ---
 
-# 🌿 Een rustige toelichting op emoties binnen PRI-therapie
+## 🌿 Een rustige toelichting op emoties binnen PRI-therapie
 
 In PRI-therapie kijken we met mildheid naar wat er in ons gebeurt.
 We ontdekken dat emoties niet zomaar ontstaan, maar dat ze vaak een boodschap dragen.

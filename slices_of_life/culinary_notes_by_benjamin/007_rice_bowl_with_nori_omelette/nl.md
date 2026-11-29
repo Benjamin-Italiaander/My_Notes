@@ -39,7 +39,7 @@ Een kleurrijke bowl met groente, rijst en een nori-omelet: makkelijk, snel, lekk
 
 ---
 
-# Aan de slag
+## Aan de slag
 
 ### 1
 

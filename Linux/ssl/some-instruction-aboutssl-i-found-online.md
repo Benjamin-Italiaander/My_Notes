@@ -16,7 +16,7 @@ I found this useful guide [here](https://gist.github.com/soarez/9688998). Thank 
 For educational reasons I've decided to create my own CA.
 Here is what I learned.
 
-# First things first
+## First things first
 
 Let's get some context first.
 
@@ -881,7 +881,7 @@ $ openssl verify -CAfile ca.crt oats.crt
 oats.crt: OK
 ```
 
-# That is all
+## That is all
 
 I know there is a whole lot of stuff I didn't cover, important things like CRL.
 I'm sorry for that. This whole deal looks really messy and I hope we can ditch

@@ -24,7 +24,7 @@ If you want proof that resources and opportunity are *not* the root cause of suc
 
 ---
 
-# Comfort vs. Growth
+## Comfort vs. Growth
 
 Human beings are wired for **comfort**.
 But the deeper part of us—call it our soul—is wired for **growth**.
@@ -33,7 +33,7 @@ Managing the tension between the comfort zone and the call of our potential is w
 
 ---
 
-# Understanding the Brain
+## Understanding the Brain
 
 What separates us from almost all of the animal kingdom is the front part of the brain—the **neocortex** or frontal lobe. It operates in the alpha and beta brainwave states, but it doesn’t fully activate until around **age seven**.
 
@@ -69,7 +69,7 @@ Many people spend the rest of their lives unconsciously acting out those beliefs
 
 ---
 
-# The First Law of Personal Growth
+## The First Law of Personal Growth
 
 > **People will never rise above the opinion they have of themselves.**
 
@@ -81,7 +81,7 @@ This also relates to the first law of relationships:
 
 ---
 
-# Creatures of Habit
+## Creatures of Habit
 
 The brain is expensive to run. Although it is only about 1/50th of our body weight, it uses around 20% of our energy. To save energy, the brain automates tasks as habits.
 
@@ -101,7 +101,7 @@ The ant may be marching north with goals and motivation, but if the elephant is 
 
 ---
 
-# The Compass Analogy
+## The Compass Analogy
 
 The mind is like a **compass needle** that can point only in one direction at a time.
 
@@ -112,7 +112,7 @@ For most people, that default is **negative**, not positive.
 
 ---
 
-# Environment Trumps Willpower
+## Environment Trumps Willpower
 
 Your environment will always beat your intention over time.
 
@@ -130,7 +130,7 @@ You can want to be positive, but if you live around chronic negativity, you will
 
 ---
 
-# How to Change Your Programming
+## How to Change Your Programming
 
 ### Three Steps
 
@@ -174,7 +174,7 @@ Fix the root, and the symptoms disappear.
 
 ---
 
-# The Goal: Self-Mastery
+## The Goal: Self-Mastery
 
 When we clear old programming, build better habits, and consciously direct our inner compass, we move toward **self-mastery**.
 

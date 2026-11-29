@@ -23,7 +23,7 @@ Als je bewijs wilt dat middelen en kansen niet de hoofdreden van succes of falen
 
 ---
 
-# Comfort versus groei
+## Comfort versus groei
 
 Mensen zijn van nature **gericht op comfort**.
 Maar het diepere deel van ons — onze ziel, onze potentie — is gericht op **groei**.
@@ -32,7 +32,7 @@ Het spanningsveld tussen comfort en groei houdt de meeste mensen gefrustreerd en
 
 ---
 
-# Het brein begrijpen
+## Het brein begrijpen
 
 Wat ons onderscheidt van bijna alle dieren, is het voorste deel van onze hersenen — de **neocortex** of frontale kwab. Die werkt in alfa- en bètagolven, maar wordt pas echt actief rond de **leeftijd van zeven jaar**.
 
@@ -68,7 +68,7 @@ Veel volwassenen leven hun hele leven volgens deze overtuigingen — en sabotere
 
 ---
 
-# De eerste wet van persoonlijke groei
+## De eerste wet van persoonlijke groei
 
 > **Mensen zullen nooit boven de mening uitstijgen die ze over zichzelf hebben.**
 
@@ -80,7 +80,7 @@ Dit sluit aan bij een andere wet:
 
 ---
 
-# Gewoontedieren
+## Gewoontedieren
 
 Het brein is duur in gebruik.
 Het is maar ongeveer 1/50 van ons lichaamsgewicht, maar verbruikt zo'n 20% van onze energie.
@@ -102,7 +102,7 @@ De mier kan wel richting het noorden lopen met doelen en motivatie, maar als de 
 
 ---
 
-# Het kompas
+## Het kompas
 
 De geest is als een **kompasnaald**: hij kan maar één kant tegelijk op wijzen.
 
@@ -113,7 +113,7 @@ Voor de meeste mensen is dat noord **negatief**, niet positief.
 
 ---
 
-# Je omgeving wint altijd van wilskracht
+## Je omgeving wint altijd van wilskracht
 
 Je omgeving wint altijd van je intentie — op de lange termijn.
 
@@ -131,7 +131,7 @@ Je kunt positief willen zijn, maar als je omringd bent door chronische negativit
 
 ---
 
-# Hoe verander je je programmering?
+## Hoe verander je je programmering?
 
 ### Drie stappen
 
@@ -175,7 +175,7 @@ Pak de oorzaak aan, en de symptomen verdwijnen.
 
 ---
 
-# Het doel: zelfmeesterschap
+## Het doel: zelfmeesterschap
 
 Wanneer we oude programmering opruimen, betere gewoontes creëren en bewust onze innerlijke kompasnaald richten, ontwikkelen we **zelfmeesterschap**.
 

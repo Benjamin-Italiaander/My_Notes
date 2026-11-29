@@ -60,7 +60,7 @@ Afstand houden van alcohol, drugs, vapen of andere gewoontes die verslavend zijn
 
 ---
 
-# ❤️ Conclusie
+## ❤️ Conclusie
 
 Gezond en gelukkig oud worden draait niet om één groot geheim, maar om **kleine dagelijkse keuzes** die samen een krachtig effect hebben.
 Zorg goed voor jezelf: je toekomstige zelf zal je dankbaar zijn.

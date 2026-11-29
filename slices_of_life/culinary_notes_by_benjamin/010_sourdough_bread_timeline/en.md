@@ -58,7 +58,7 @@ You use 100 grams of this for the bread. You can keep the remaining 45 grams for
 
 ---
 
-# 🕒 2. Complete timeline
+## 🕒 2. Complete timeline
 
 We start on Saturday at 08:00 and bake the bread on Sunday morning.
 
@@ -100,7 +100,7 @@ The example below assumes the loaf went into the fridge on Saturday at 19:00.
 
 ---
 
-# 🌱 3. Activating the starter
+## 🌱 3. Activating the starter
 
 **Saturday – 08:00**
 
@@ -133,7 +133,7 @@ Has the starter not risen enough by 13:00? Then wait longer and shift the rest o
 
 ---
 
-# 🥣 4. Mixing the dough
+## 🥣 4. Mixing the dough
 
 **Saturday – 13:00**
 
@@ -166,7 +166,7 @@ During this rest the flour absorbs the water and gluten development begins.
 
 ---
 
-# 🔄 5. Stretch & fold
+## 🔄 5. Stretch & fold
 
 This technique strengthens the dough without long kneading.
 
@@ -205,7 +205,7 @@ After the folds, the dough should feel firmer and more elastic.
 
 ---
 
-# ⏳ 6. First rise – Bulk fermentation
+## ⏳ 6. First rise – Bulk fermentation
 
 **Saturday – 13:00 until about 18:00–20:00**
 
@@ -241,7 +241,7 @@ A straight-sided, transparent container with volume markings makes this easier t
 
 ---
 
-# 🥖 7. Shaping the loaf
+## 🥖 7. Shaping the loaf
 
 **Saturday – Expected around 18:00–20:00**
 
@@ -266,7 +266,7 @@ Try to keep as much air in the dough as possible.
 
 ---
 
-# ❄️ 8. Second rise – Fridge
+## ❄️ 8. Second rise – Fridge
 
 **Saturday evening to Sunday morning**
 
@@ -291,7 +291,7 @@ Put the covered proofing basket in the fridge.
 
 ---
 
-# 🔥 9. Preheating the oven
+## 🔥 9. Preheating the oven
 
 **Sunday – 08:00**
 
@@ -303,7 +303,7 @@ The pot must be completely hot before the dough goes in.
 
 ---
 
-# 🔪 10. Scoring the loaf
+## 🔪 10. Scoring the loaf
 
 **Sunday – 08:45**
 
@@ -318,7 +318,7 @@ A long, slightly angled cut gives the loaf room to open up while baking.
 
 ---
 
-# 🍞 11. Baking the bread
+## 🍞 11. Baking the bread
 
 ## First phase – Lid on
 
@@ -357,7 +357,7 @@ With a probe thermometer you can check that the inside has reached about 96–98
 
 ---
 
-# 🌬️ 12. Letting the bread cool
+## 🌬️ 12. Letting the bread cool
 
 **Sunday – 09:30–11:00**
 
@@ -370,7 +370,7 @@ Slicing the bread too early can make the inside gummy.
 
 ---
 
-# 📊 13. Visual timeline
+## 📊 13. Visual timeline
 
 Here is the complete process at a glance.
 
@@ -435,7 +435,7 @@ SUNDAY
 
 ---
 
-# 💡 14. Common problems
+## 💡 14. Common problems
 
 | Problem | Possible cause | Solution |
 |---|---|---|
@@ -449,7 +449,7 @@ SUNDAY
 
 ---
 
-# ✅ 15. Quick checklist
+## ✅ 15. Quick checklist
 
 ## Saturday
 

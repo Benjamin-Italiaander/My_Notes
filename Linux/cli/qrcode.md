@@ -26,7 +26,7 @@ pass work/someaccount | head -n1 | tr -d '\n' | qrencode -t ansiutf8
 
 `tr` removes the newline that is added at the end.
 
-# The other way around: read a QR code in the Linux CLI
+## The other way around: read a QR code in the Linux CLI
 
 One option is [zbar-tools](https://github.com/mchehab/zbar). It is a great tool because you don't need to crop the QR code or anything: you just give the image to `zbarimg` and it finds the QR codes by itself.
 

@@ -27,7 +27,7 @@ pass work/someaccount | head -n1 | tr -d '\n' | qrencode -t ansiutf8
 
 `tr` haalt het regeleinde aan het eind weg.
 
-# Andersom: een QR-code lezen in de Linux-CLI
+## Andersom: een QR-code lezen in de Linux-CLI
 
 Een mogelijkheid is [zbar-tools](https://github.com/mchehab/zbar). Een handige tool, want je hoeft de QR-code niet uit te knippen of zo: je geeft de afbeelding aan `zbarimg` en die vindt de QR-codes zelf.
 

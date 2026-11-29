@@ -19,7 +19,7 @@ Ik vond deze handige handleiding [hier](https://gist.github.com/soarez/9688998).
 Om ervan te leren heb ik besloten mijn eigen CA (certificaatautoriteit) te maken.
 Dit is wat ik heb geleerd.
 
-# Eerst de basis
+## Eerst de basis
 
 Eerst wat achtergrond.
 
@@ -772,7 +772,7 @@ $ openssl verify -CAfile ca.crt oats.crt
 oats.crt: OK
 ```
 
-# Dat was het
+## Dat was het
 
 Ik weet dat ik heel veel niet heb behandeld, belangrijke dingen zoals CRL's (intrekkingslijsten). Sorry daarvoor. Het hele systeem ziet er nogal rommelig uit, en ik hoop dat we het in de toekomst kunnen vervangen door iets beters.
 
