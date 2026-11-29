@@ -14,13 +14,12 @@ original: "README.md"
 
 # 📬 Contact
 
-Je bereikt me het makkelijkst per e-mail:
+Je kunt me bereiken via:
 
-**📧 [[email address removed]](mailto:[email address removed])**
+- 💼 **[LinkedIn](https://www.linkedin.com/in/italiaander)**: stuur me een bericht
+- 🐙 **[GitHub](https://github.com/Benjamin-Italiaander)** en 🦊 **[GitLab](https://gitlab.com/italiaander)**: open een issue voor alles over mijn code en notities
 
-Je vindt me ook op [GitHub](https://github.com/Benjamin-Italiaander), [GitLab](https://gitlab.com/italiaander) en [LinkedIn](https://www.linkedin.com/in/italiaander).
-
-Is wat je wilt sturen vertrouwelijk, versleutel het dan eerst. Gewone e-mail is als een ansichtkaart: elke mailserver onderweg kan hem lezen. Versleuteld met mijn publieke sleutel kan alleen ik hem lezen: openen kan alleen met mijn geheime sleutel, en die heb alleen ik.
+Is wat je wilt sturen vertrouwelijk, versleutel het dan eerst. De meeste berichten zijn als een ansichtkaart: elke server onderweg kan ze lezen. Versleuteld met mijn publieke sleutel kan alleen ik hem lezen: openen kan alleen met mijn geheime sleutel, en die heb alleen ik.
 
 ---
 
@@ -29,7 +28,7 @@ Is wat je wilt sturen vertrouwelijk, versleutel het dan eerst. Gewone e-mail is 
 | | |
 |---|---|
 | **Vingerafdruk** | `0DE0 7C49 1D1C A7E4 F141  6228 0BFE 22F7 B09F 0A6C` |
-| Gebruikers-ID | Benjamin Italiaander (Benjamin) &lt;[email address removed]&gt; |
+| Naam | Benjamin Italiaander |
 | Algoritme | RSA 4096, gemaakt op 31 mei 2023, verloopt niet |
 | Subsleutels | één om te ondertekenen, twee om te versleutelen, één voor authenticatie (SSH) |
 | Download | [benjamin_italiaander_pubkey.asc](benjamin_italiaander_pubkey.asc) |
@@ -46,9 +45,9 @@ Bevestig de vingerafdruk voor iets echt gevoeligs ook via een ander kanaal met m
 
 ## 🔐 Versleutel een bericht in je browser
 
-Typ je bericht hieronder en klik op **Versleutelen**. Het versleutelen gebeurt **op je eigen computer**, met [OpenPGP.js](https://openpgpjs.org/) (de bibliotheek die Proton Mail gebruikt). Er wordt niets naar mij of naar deze website gestuurd: je kopieert de uitkomst zelf in een e-mail aan mij. Je kunt ook bestanden versleutelen; elk bestand wordt een `.gpg`-bestand om als bijlage mee te sturen.
+Typ je bericht hieronder en klik op **Versleutelen**. Het versleutelen gebeurt **op je eigen computer**, met [OpenPGP.js](https://openpgpjs.org/) (de bibliotheek die Proton Mail gebruikt). Er wordt niets naar mij of naar deze website gestuurd: je kopieert de uitkomst en stuurt hem zelf naar mij, bijvoorbeeld in een bericht op LinkedIn. Je kunt ook bestanden versleutelen; elk bestand wordt een `.gpg`-bestand om mee te sturen.
 
-<div class="pgp-encrypt" data-key="/contact/benjamin_italiaander_pubkey.asc" data-fingerprint="0DE07C491D1CA7E4F14162280BFE22F7B09F0A6C" data-email="[email address removed]">
+<div class="pgp-encrypt" data-key="/contact/benjamin_italiaander_pubkey.asc" data-fingerprint="0DE07C491D1CA7E4F14162280BFE22F7B09F0A6C">
 <p><em>Het versleutelhulpmiddel heeft JavaScript nodig. Je kunt ook GnuPG gebruiken, zie hieronder.</em></p>
 </div>
 
@@ -57,7 +56,7 @@ Hoe veilig is dit?
 - Het bericht wordt versleuteld met een verse willekeurige sleutel, en die sleutel met mijn publieke RSA-sleutel (precies zoals in [deel 3 van de cryptografieserie](../math/public_key_cryptography/03_pgp_nl.md#2-versleutelen-een-willekeurige-sleutel-op-slot-voor-elke-lezer)). Alleen mijn geheime sleutel kan het openen.
 - Het hulpmiddel controleert of de sleutel die het laadt de vingerafdruk hierboven heeft, voordat het iets versleutelt.
 - Je moet wel deze webpagina en je eigen computer vertrouwen: malware of een browserextensie kan meelezen wat je typt voordat het versleuteld is. Gebruik voor de meeste zekerheid je eigen GnuPG.
-- De e-mail zelf (wie hem aan wie stuurde, wanneer, en de onderwerpregel) is **niet** versleuteld, alleen de inhoud. Houd het onderwerp neutraal.
+- Alleen de inhoud is versleuteld, niet het bericht eromheen: wie het aan wie stuurde, wanneer, en (bij een e-mail) de onderwerpregel blijven zichtbaar. Houd die neutraal.
 
 **Wil je een versleuteld antwoord?** Zet je eigen publieke sleutel in het bericht, of stuur hem mee als bijlage (`gpg --armor --export jij@example.org > mijnsleutel.asc`).
 
@@ -71,11 +70,11 @@ curl -fsSLO https://tlnd.org/contact/benjamin_italiaander_pubkey.asc
 gpg --show-keys --fingerprint benjamin_italiaander_pubkey.asc
 gpg --import benjamin_italiaander_pubkey.asc
 
-# 2. Versleutel een bericht (de uitkomst gaat in de tekst van je e-mail)
+# 2. Versleutel een bericht (stuur me de tekst van de uitkomst)
 gpg --encrypt --armor --recipient 0DE07C491D1CA7E4F14162280BFE22F7B09F0A6C bericht.txt
 #    → bericht.txt.asc
 
-# 3. Versleutel een bestand (stuur het .gpg-bestand mee als bijlage)
+# 3. Versleutel een bestand (stuur me het .gpg-bestand)
 gpg --encrypt --recipient 0DE07C491D1CA7E4F14162280BFE22F7B09F0A6C document.pdf
 #    → document.pdf.gpg
 
@@ -83,7 +82,7 @@ gpg --encrypt --recipient 0DE07C491D1CA7E4F14162280BFE22F7B09F0A6C document.pdf
 gpg --sign --encrypt --armor --recipient 0DE07C491D1CA7E4F14162280BFE22F7B09F0A6C bericht.txt
 ```
 
-**In Thunderbird** (OpenPGP zit erin ingebouwd): open het OpenPGP-sleutelbeheer en importeer daar de publieke sleutel uit een bestand (in een Engelstalige Thunderbird: *Tools → OpenPGP Key Manager → File → Import Public Key(s) From File*), kies het `.asc`-bestand, en vink *Versleutelen* aan als je mij schrijft. Thunderbird, Outlook en andere mailprogramma's komen aan bod in [S/MIME en OpenPGP in je mailprogramma](../math/public_key_cryptography/05_smime_nl.md).
+**In Thunderbird** (OpenPGP zit erin ingebouwd): open het OpenPGP-sleutelbeheer en importeer daar de publieke sleutel uit een bestand (in een Engelstalige Thunderbird: *Tools → OpenPGP Key Manager → File → Import Public Key(s) From File*), kies het `.asc`-bestand, en vink *Versleutelen* aan als je er een bericht mee schrijft. Thunderbird, Outlook en andere mailprogramma's komen aan bod in [S/MIME en OpenPGP in je mailprogramma](../math/public_key_cryptography/05_smime_nl.md).
 
 ---
 

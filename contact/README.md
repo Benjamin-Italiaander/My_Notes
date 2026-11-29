@@ -11,13 +11,12 @@ pgp_encrypt: true
 
 # 📬 Contact
 
-The easiest way to reach me is by email:
+You can reach me through:
 
-**📧 [[email address removed]](mailto:[email address removed])**
+- 💼 **[LinkedIn](https://www.linkedin.com/in/italiaander)**: send me a message
+- 🐙 **[GitHub](https://github.com/Benjamin-Italiaander)** and 🦊 **[GitLab](https://gitlab.com/italiaander)**: for anything about my code and notes, open an issue
 
-You can also find me on [GitHub](https://github.com/Benjamin-Italiaander), [GitLab](https://gitlab.com/italiaander) and [LinkedIn](https://www.linkedin.com/in/italiaander).
-
-If what you want to send is confidential, encrypt it first. Normal email is like a postcard: every mail server along the way can read it. Encrypted with my public key, only I can read it: opening it takes my private key, which only I have.
+If what you want to send is confidential, encrypt it first. Most messages are like a postcard: every server along the way can read them. Encrypted with my public key, only I can read it: opening it takes my private key, which only I have.
 
 ---
 
@@ -26,7 +25,7 @@ If what you want to send is confidential, encrypt it first. Normal email is like
 | | |
 |---|---|
 | **Fingerprint** | `0DE0 7C49 1D1C A7E4 F141  6228 0BFE 22F7 B09F 0A6C` |
-| User ID | Benjamin Italiaander (Benjamin) &lt;[email address removed]&gt; |
+| Name | Benjamin Italiaander |
 | Algorithm | RSA 4096, created 31 May 2023, does not expire |
 | Subkeys | one for signing, two for encryption, one for authentication (SSH) |
 | Download | [benjamin_italiaander_pubkey.asc](benjamin_italiaander_pubkey.asc) |
@@ -43,9 +42,9 @@ For anything really sensitive, also confirm the fingerprint with me through a di
 
 ## 🔐 Encrypt a message in your browser
 
-Type your message below and click **Encrypt**. The encryption happens **on your own computer**, with [OpenPGP.js](https://openpgpjs.org/) (the library Proton Mail uses). Nothing is sent to me or to this website: you copy the result into an email to me yourself. You can also encrypt files; each becomes a `.gpg` file to attach.
+Type your message below and click **Encrypt**. The encryption happens **on your own computer**, with [OpenPGP.js](https://openpgpjs.org/) (the library Proton Mail uses). Nothing is sent to me or to this website: you copy the result and send it to me yourself, for example in a LinkedIn message. You can also encrypt files; each becomes a `.gpg` file to send along.
 
-<div class="pgp-encrypt" data-key="/contact/benjamin_italiaander_pubkey.asc" data-fingerprint="0DE07C491D1CA7E4F14162280BFE22F7B09F0A6C" data-email="[email address removed]">
+<div class="pgp-encrypt" data-key="/contact/benjamin_italiaander_pubkey.asc" data-fingerprint="0DE07C491D1CA7E4F14162280BFE22F7B09F0A6C">
 <p><em>The encryption tool needs JavaScript. You can also use GnuPG, see below.</em></p>
 </div>
 
@@ -54,7 +53,7 @@ How safe is this?
 - The message is encrypted with a fresh random key, and that key with my public RSA key (exactly as in [part 3 of the cryptography series](../math/public_key_cryptography/03_pgp.md#2-encrypting-a-random-key-locked-for-each-reader)). Only my private key can open it.
 - The tool checks that the key it loads has the fingerprint above before it encrypts anything.
 - You do have to trust this web page and your own computer: malware or a browser extension could read what you type before it is encrypted. For the highest assurance, use your own GnuPG.
-- The email itself (who sent it to whom, when, and the subject line) is **not** encrypted, only the content. Keep the subject neutral.
+- Only the content is encrypted, not the message around it: who sent it to whom, when, and (in an email) the subject line stay visible. Keep those neutral.
 
 **Want an encrypted reply?** Put your own public key in the message, or attach it (`gpg --armor --export you@example.org > mykey.asc`).
 
@@ -68,11 +67,11 @@ curl -fsSLO https://tlnd.org/contact/benjamin_italiaander_pubkey.asc
 gpg --show-keys --fingerprint benjamin_italiaander_pubkey.asc
 gpg --import benjamin_italiaander_pubkey.asc
 
-# 2. Encrypt a message (the result goes into the body of your email)
+# 2. Encrypt a message (send me the text of the result)
 gpg --encrypt --armor --recipient 0DE07C491D1CA7E4F14162280BFE22F7B09F0A6C message.txt
 #    → message.txt.asc
 
-# 3. Encrypt a file (attach the .gpg file)
+# 3. Encrypt a file (send me the .gpg file)
 gpg --encrypt --recipient 0DE07C491D1CA7E4F14162280BFE22F7B09F0A6C document.pdf
 #    → document.pdf.gpg
 
@@ -80,7 +79,7 @@ gpg --encrypt --recipient 0DE07C491D1CA7E4F14162280BFE22F7B09F0A6C document.pdf
 gpg --sign --encrypt --armor --recipient 0DE07C491D1CA7E4F14162280BFE22F7B09F0A6C message.txt
 ```
 
-**In Thunderbird** (OpenPGP is built in): *Tools → OpenPGP Key Manager → File → Import Public Key(s) From File*, choose the `.asc` file, then check *Encrypt* when you write to me. Thunderbird, Outlook and other mail programs are covered in [S/MIME and OpenPGP in your mail program](../math/public_key_cryptography/05_smime.md).
+**In Thunderbird** (OpenPGP is built in): *Tools → OpenPGP Key Manager → File → Import Public Key(s) From File*, choose the `.asc` file, then check *Encrypt* when you write a message with it. Thunderbird, Outlook and other mail programs are covered in [S/MIME and OpenPGP in your mail program](../math/public_key_cryptography/05_smime.md).
 
 ---
 
@@ -89,5 +88,5 @@ gpg --sign --encrypt --armor --recipient 0DE07C491D1CA7E4F14162280BFE22F7B09F0A6
 - [How OpenPGP encrypts and signs](../math/public_key_cryptography/03_pgp.md): what happens inside, step by step
 - [S/MIME: email encryption with certificates](../math/public_key_cryptography/05_smime.md): the other standard for encrypted email
 - [OpenPGP / GnuPG cheat sheet](../Linux/OpenPGP_GnuPG_cheat_sheet.md) and [GnuPG notes](../Linux/GnuPG/README.md)
-- [YubiKey 5 — OpenPGP: GPG and SSH](../Linux/yubikey/05_openpgp_gpg_ssh.md): how I keep my private key in hardware
+- [YubiKey 5 — OpenPGP: GPG and SSH](../Linux/yubikey/05_openpgp_gpg_ssh.md): keeping a private key in hardware
 - [Public-key cryptography, from the mathematics to SSH, PGP and HTTPS](../math/public_key_cryptography/README.md)
