@@ -17,6 +17,7 @@ The mathematics I need to understand what my security tools actually do: why an 
 | understand what SSH, PGP, HTTPS and S/MIME keys really do | [Public-key cryptography: from the mathematics to SSH, PGP and HTTPS](public_key_cryptography/README.md) |
 | practise until it clicks | the ✏️ [practice pages](public_key_cryptography/README.md#-practice-and-deep-dives-for-part-1), starting with [clock arithmetic](public_key_cryptography/01a_clock_arithmetic.md) |
 | know why primes are everywhere in cryptography | [Prime numbers](public_key_cryptography/01c_prime_numbers.md) |
+| know why real keys have 77 to 925 digits | [Why 77 to 925 digits?](public_key_cryptography/01h_why_so_many_digits.md) |
 | see how an authenticator app calculates its codes | [How a TOTP code is calculated](totp_explained_en.md) |
 | know how a password becomes an encryption key | [Key derivation functions](key_derivation_function_en.md) |
 

@@ -319,7 +319,7 @@ No "if this is a doubling" branch means nothing to forget and nothing to leak. E
 
 For numbers modulo $p$, **index calculus** works: pick a *factor base* of small primes, find many $g^k$ that factor into those small primes, and combine them with linear algebra into discrete logarithms. That makes the attack sub-exponential, and is why classic Diffie–Hellman needs 3072 bits.
 
-On an elliptic curve there is no notion of a "small" point and no factoring of points into smaller ones. The best generic attack, **Pollard's rho**, takes about $\sqrt{\pi n / 4}$ steps: for Curve25519 that is about $2^{126}$. That is why 256 bits on a curve match 3072 bits modulo a prime.
+On an elliptic curve there is no notion of a "small" point and no factoring of points into smaller ones. The best generic attack, **Pollard's rho**, takes about $\sqrt{\pi n / 4}$ steps: for Curve25519 that is about $2^{126}$. That is why 256 bits on a curve match 3072 bits modulo a prime (in digits: 77 against 925, see [Why 77 to 925 digits?](01h_why_so_many_digits.md)).
 
 There are weak curves, and standards rule them out:
 

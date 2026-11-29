@@ -202,7 +202,7 @@ Vermenigvuldigen is makkelijk: $47 \cdot 59 = 2773$. Terug is de eenvoudigste me
 
 </details>
 
-Voor een RSA-modulus van 3072 bits zou proefdelen ongeveer $2^{1536}/1064$ pogingen kosten. De beste echte methode (de general number field sieve) is veel sneller, maar nog steeds veel te traag: het record is een getal van 829 bits (RSA-250, 2020), wat ongeveer 2700 CPU-kernjaren kostte.
+Voor een RSA-modulus van 3072 bits zou proefdelen ongeveer $2^{1536}/1064$ pogingen kosten. De beste echte methode (de general number field sieve) is veel sneller, maar nog steeds veel te traag: het record is een getal van 829 bits (RSA-250, 2020), wat ongeveer 2700 CPU-kernjaren kostte. Waarom precies 3072 bits (925 cijfers) genoeg is: [Waarom 77 tot 925 cijfers?](01h_why_so_many_digits_nl.md)
 
 ### De truc van Fermat: als de priemgetallen dicht bij elkaar liggen
 

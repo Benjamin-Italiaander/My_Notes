@@ -41,6 +41,7 @@ De meeste uitleg op internet geeft je óf de formules zonder de protocollen, óf
 | [Diffie–Hellman](01e_diffie_hellman_nl.md) | Ondergroepen, Pohlig–Hellman, aanvallen via een kleine ondergroep en de man in het midden, voorwaartse geheimhouding |
 | [Elliptische krommen en ECDH](01f_elliptic_curves_nl.md) | De formules afleiden, alle punten met de hand, verdubbelen-en-optellen, Curve25519, de Montgomery-ladder, Edwardskrommen |
 | [Digitale handtekeningen](01g_signatures_nl.md) | Schnorr en Fiat–Shamir, ECDSA met de hand, een sleutel terughalen uit een hergebruikte nonce, Ed25519 |
+| [Waarom 77 tot 925 cijfers?](01h_why_so_many_digits_nl.md) | Bits en cijfers, wat 128-bit beveiliging betekent, waarom RSA grotere getallen nodig heeft dan krommen, records, quantumcomputers |
 
 Lees eerst deel 1; deel 2 tot en met 5 kun je in elke volgorde lezen.
 

@@ -232,6 +232,8 @@ You will see exactly the numbers from this page:
 
 $e = 65537 = 2^{16} + 1$ is chosen because it is prime and has only two 1-bits: encrypting and verifying take 16 squarings and 1 multiplication. Your SSH public key `~/.ssh/id_rsa.pub` contains nothing but $e$ and $n$.
 
+Why 2048 or 3072 bits and not 1024 or 15360: [Why 77 to 925 digits?](01h_why_so_many_digits.md)
+
 ---
 
 ### Check yourself in Python

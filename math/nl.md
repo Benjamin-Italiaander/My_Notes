@@ -20,6 +20,7 @@ De wiskunde die ik nodig heb om te begrijpen wat mijn beveiligingstools eigenlij
 | wilt begrijpen wat SSH-, PGP-, HTTPS- en S/MIME-sleutels echt doen | [Publieke-sleutelcryptografie: van de wiskunde naar SSH, PGP en HTTPS](public_key_cryptography/nl.md) |
 | wilt oefenen tot het klikt | de ✏️ [oefenpagina's](public_key_cryptography/nl.md#-oefenen-en-verdiepen-bij-deel-1), te beginnen met [klokrekenen](public_key_cryptography/01a_clock_arithmetic_nl.md) |
 | wilt weten waarom priemgetallen overal in de cryptografie zitten | [Priemgetallen](public_key_cryptography/01c_prime_numbers_nl.md) |
+| wilt weten waarom echte sleutels 77 tot 925 cijfers hebben | [Waarom 77 tot 925 cijfers?](public_key_cryptography/01h_why_so_many_digits_nl.md) |
 | wilt zien hoe een authenticator-app zijn codes berekent | [Hoe een TOTP-code wordt berekend](totp_explained_nl.md) |
 | wilt weten hoe een wachtwoord een versleutelingssleutel wordt | [Sleutelafleidingsfuncties](key_derivation_function_nl.md) |
 

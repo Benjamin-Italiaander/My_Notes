@@ -199,7 +199,7 @@ Multiplying is easy: $47 \cdot 59 = 2773$. Going back, the simplest method is **
 
 </details>
 
-For a 3072-bit RSA modulus, trial division would need about $2^{1536}/1064$ attempts. The best real method (the general number field sieve) is much faster than that, but still far too slow: the record is a 829-bit number (RSA-250, 2020), which took about 2,700 CPU-core years.
+For a 3072-bit RSA modulus, trial division would need about $2^{1536}/1064$ attempts. The best real method (the general number field sieve) is much faster than that, but still far too slow: the record is a 829-bit number (RSA-250, 2020), which took about 2,700 CPU-core years. Why exactly 3072 bits (925 digits) is enough: [Why 77 to 925 digits?](01h_why_so_many_digits.md)
 
 ### Fermat's trick: when the primes are close together
 

@@ -111,7 +111,7 @@ In de buurt van een getal $N$ is dus ongeveer **één op elke $\ln N$ getallen p
 
 <details><summary>Antwoord</summary>
 
-(a) $\ln 2^{1536} = 1536 \cdot \ln 2 \approx 1065$, dus ongeveer **1 op 1065**.
+(a) $\ln 2^{1536} = 1536 \cdot \ln 2 \approx 1065$, dus ongeveer **1 op 1065**. (Waarom 1536 bits, dat is 463 cijfers per priemgetal: [Waarom 77 tot 925 cijfers?](01h_why_so_many_digits_nl.md))
 
 (b) Even getallen overslaan verdubbelt je kans: ongeveer **1 op 532**. Dat zijn een paar honderd snelle tests: een fractie van een seconde.
 

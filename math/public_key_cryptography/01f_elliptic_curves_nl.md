@@ -322,7 +322,7 @@ Geen "is dit een verdubbeling"-tak betekent niets om te vergeten en niets om te 
 
 Voor getallen modulo $p$ werkt **index calculus**: kies een *factorbasis* van kleine priemgetallen, zoek veel $g^k$ die in die kleine priemgetallen ontbinden, en combineer ze met lineaire algebra tot discrete logaritmen. Daardoor is de aanval sub-exponentieel, en daarom heeft klassieke Diffie–Hellman 3072 bits nodig.
 
-Op een elliptische kromme bestaat geen begrip "klein punt" en kun je punten niet in kleinere ontbinden. De beste algemene aanval, **Pollards rho**, kost ongeveer $\sqrt{\pi n / 4}$ stappen: voor Curve25519 is dat ongeveer $2^{126}$. Daarom staan 256 bits op een kromme gelijk aan 3072 bits modulo een priemgetal.
+Op een elliptische kromme bestaat geen begrip "klein punt" en kun je punten niet in kleinere ontbinden. De beste algemene aanval, **Pollards rho**, kost ongeveer $\sqrt{\pi n / 4}$ stappen: voor Curve25519 is dat ongeveer $2^{126}$. Daarom staan 256 bits op een kromme gelijk aan 3072 bits modulo een priemgetal (in cijfers: 77 tegen 925, zie [Waarom 77 tot 925 cijfers?](01h_why_so_many_digits_nl.md)).
 
 Er bestaan zwakke krommen, en standaarden sluiten ze uit:
 

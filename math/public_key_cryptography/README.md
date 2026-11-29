@@ -38,6 +38,7 @@ Most explanations online give you either the formulas without the protocols, or 
 | [Diffie–Hellman](01e_diffie_hellman.md) | Subgroups, Pohlig–Hellman, small-subgroup and man-in-the-middle attacks, forward secrecy |
 | [Elliptic curves and ECDH](01f_elliptic_curves.md) | Deriving the formulas, all points by hand, double-and-add, Curve25519, the Montgomery ladder, Edwards curves |
 | [Digital signatures](01g_signatures.md) | Schnorr and Fiat–Shamir, ECDSA by hand, recovering a key from a reused nonce, Ed25519 |
+| [Why 77 to 925 digits?](01h_why_so_many_digits.md) | Bits and digits, what 128-bit security means, why RSA needs bigger numbers than curves, records, quantum computers |
 
 Read part 1 first; parts 2 to 5 can be read in any order.
 

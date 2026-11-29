@@ -18,7 +18,7 @@ original: "01_the_math.md"
 
 Twee computers die elkaar nooit eerder hebben gezien, praten over een lijn waar iedereen op kan meeluisteren, en spreken toch een geheim af dat niemand anders kent. Dat klinkt onmogelijk, en het grootste deel van de geschiedenis was het dat ook. Sinds de jaren zeventig gebeurt het miljarden keren per dag: bij elke SSH-login, elke HTTPS-pagina, elke ondertekende software-update.
 
-Dit deel legt de wiskunde erachter uit. Elk voorbeeld gebruikt **kleine getallen die je met de hand kunt narekenen** (of in Python: `pow(grondtal, exponent, modulus)`). Echte systemen gebruiken dezelfde formules met getallen van 77 tot 925 cijfers.
+Dit deel legt de wiskunde erachter uit. Elk voorbeeld gebruikt **kleine getallen die je met de hand kunt narekenen** (of in Python: `pow(grondtal, exponent, modulus)`). Echte systemen gebruiken dezelfde formules met getallen van 77 tot 925 cijfers ([waarom precies die groottes?](01h_why_so_many_digits_nl.md)).
 
 Bij elke sectie hoort een **oefenpagina** met veel meer uitgewerkte voorbeelden en oefeningen (antwoorden verborgen), en er is een apart hoofdstuk over [priemgetallen](01c_prime_numbers_nl.md). Let op de ✏️-blokken.
 
@@ -292,6 +292,8 @@ Beveiliging wordt in bits gemeten: "128 bits beveiliging" betekent ongeveer $2^{
 | 256 bits | AES-256 | 15360 | 512 |
 
 Daarom is een publieke Ed25519-sleutel 32 bytes en een vergelijkbare RSA-sleutel 384 bytes.
+
+> 📏 **Verdiepen:** [Waarom 77 tot 925 cijfers?](01h_why_so_many_digits_nl.md): wat 128-bit beveiliging betekent in jaren, waarom RSA twaalf keer meer cijfers nodig heeft dan een kromme, de records van wat er gebroken is, en waarom we niet gewoon grotere getallen nemen.
 
 ---
 

@@ -108,7 +108,7 @@ So near a number $N$, roughly **one in every $\ln N$ numbers is prime**.
 
 <details><summary>Answer</summary>
 
-(a) $\ln 2^{1536} = 1536 \cdot \ln 2 \approx 1065$, so about **1 in 1065**.
+(a) $\ln 2^{1536} = 1536 \cdot \ln 2 \approx 1065$, so about **1 in 1065**. (Why 1536 bits, that is 463 digits per prime: [Why 77 to 925 digits?](01h_why_so_many_digits.md))
 
 (b) Skipping even numbers doubles your chances: about **1 in 532**. That is a few hundred quick tests: a fraction of a second.
 

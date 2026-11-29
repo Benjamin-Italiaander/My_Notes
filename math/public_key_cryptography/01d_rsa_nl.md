@@ -235,6 +235,8 @@ Je ziet precies de getallen van deze pagina:
 
 $e = 65537 = 2^{16} + 1$ is gekozen omdat het priem is en maar twee 1-bits heeft: versleutelen en controleren kosten 16 kwadrateringen en 1 vermenigvuldiging. Je publieke SSH-sleutel `~/.ssh/id_rsa.pub` bevat niets anders dan $e$ en $n$.
 
+Waarom 2048 of 3072 bits en niet 1024 of 15360: [Waarom 77 tot 925 cijfers?](01h_why_so_many_digits_nl.md)
+
 ---
 
 ### Reken het zelf na in Python

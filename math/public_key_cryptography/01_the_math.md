@@ -15,7 +15,7 @@ math: true
 
 Two computers that have never met, talking over a line that everybody can listen to, agree on a secret that nobody else knows. That sounds impossible, and for most of history it was. Since the 1970s it is done billions of times a day: every SSH login, every HTTPS page, every signed software update.
 
-This part explains the mathematics behind it. Every example uses **small numbers that you can check by hand** (or in Python: `pow(base, exponent, modulus)`). Real systems use the same formulas with numbers of 77 to 925 digits.
+This part explains the mathematics behind it. Every example uses **small numbers that you can check by hand** (or in Python: `pow(base, exponent, modulus)`). Real systems use the same formulas with numbers of 77 to 925 digits ([why exactly those sizes?](01h_why_so_many_digits.md)).
 
 Every section has a **practice page** with many more worked examples and exercises (answers hidden), and there is a separate chapter on [prime numbers](01c_prime_numbers.md). Look for the ✏️ boxes.
 
@@ -289,6 +289,8 @@ Security is measured in bits: "128-bit security" means about $2^{128}$ operation
 | 256 bits | AES-256 | 15360 | 512 |
 
 That is why an Ed25519 public key is 32 bytes and a comparable RSA key 384 bytes.
+
+> 📏 **Go deeper:** [Why 77 to 925 digits?](01h_why_so_many_digits.md): what 128-bit security means in years, why RSA needs twelve times more digits than a curve, the records of what has been broken, and why we don't simply use bigger numbers.
 
 ---
 
