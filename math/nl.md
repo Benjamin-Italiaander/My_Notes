@@ -47,4 +47,4 @@ import math; math.gcd(2773, 2491)   # 47             (een gedeeld priemgetal)
 
 - [SSH-notities](../Linux/ssh/nl.md) en [SSL/OpenSSL-notities](../Linux/ssl/nl.md): de commando's die deze wiskunde gebruiken
 - [YubiKey onder Linux](../Linux/yubikey/nl.md): geheime sleutels in hardware bewaren
-- [Contact](../contact/nl.md): stuur me een bericht dat is versleuteld met mijn publieke sleutel
+- [Contact](../contact/nl.md): hoe je me iets vertrouwelijks stuurt

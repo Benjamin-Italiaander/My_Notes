@@ -238,7 +238,7 @@ S/MIME in Zimbra is a server-side feature that your **administrator must switch 
 ## 8. Which one should you use?
 
 - Inside an **organisation** that hands out certificates (or works with Outlook): **S/MIME**. It works without plug-ins and the IT department manages it.
-- Between **individuals**, without paying a CA and without expiry dates: **OpenPGP**. My [contact page](../../contact/README.md) uses OpenPGP, with a tool to encrypt a message to me right in your browser.
+- Between **individuals**, without paying a CA and without expiry dates: **OpenPGP**.
 - Both protect the content, not the metadata. For a conversation instead of an email, a messenger with forward secrecy (Signal, [part 4](04_tls_wireguard_fido2_signal.md)) is a better fit: email has no forward secrecy, so whoever later steals your private key can read every message ever encrypted to it.
 
 ---

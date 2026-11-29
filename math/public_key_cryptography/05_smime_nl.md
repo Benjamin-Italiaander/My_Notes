@@ -241,7 +241,7 @@ S/MIME is in Zimbra een functie van de server die je **beheerder moet aanzetten*
 ## 8. Welke moet je gebruiken?
 
 - Binnen een **organisatie** die certificaten uitdeelt (of met Outlook werkt): **S/MIME**. Het werkt zonder plug-ins en de IT-afdeling beheert het.
-- Tussen **particulieren**, zonder een CA te betalen en zonder vervaldatum: **OpenPGP**. Mijn [contactpagina](../../contact/nl.md) gebruikt OpenPGP, met een hulpmiddel om een bericht aan mij meteen in je browser te versleutelen.
+- Tussen **particulieren**, zonder een CA te betalen en zonder vervaldatum: **OpenPGP**.
 - Beide beschermen de inhoud, niet de metadata. Voor een gesprek in plaats van een e-mail past een messenger met voorwaartse geheimhouding beter (Signal, [deel 4](04_tls_wireguard_fido2_signal_nl.md)): e-mail heeft geen voorwaartse geheimhouding, dus wie later je geheime sleutel steelt, kan elk bericht lezen dat er ooit aan versleuteld is.
 
 ---

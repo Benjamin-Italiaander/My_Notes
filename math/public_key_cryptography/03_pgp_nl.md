@@ -215,7 +215,7 @@ gpg --list-packets <(gpg --export alice@example.com)  # the key bundle
 
 Gerelateerde notities: [GnuPG](../../Linux/GnuPG/nl.md) · [OpenPGP-spiekbriefje](../../Linux/OpenPGP_GnuPG_cheat_sheet_nl.md) · [YubiKey met OpenPGP](../../Linux/yubikey/05_openpgp_gpg_ssh_nl.md) · [age, een eenvoudiger alternatief](../../Linux/yubikey/06_age_piv_nl.md)
 
-> 📬 **Stuur me een versleuteld bericht:** mijn publieke sleutel, de vingerafdruk ervan en een hulpmiddel dat een bericht aan mij meteen in je browser versleutelt, staan op mijn [contactpagina](../../contact/nl.md). De andere standaard voor versleutelde e-mail, met certificaten in plaats van een web of trust, is [5. S/MIME](05_smime_nl.md).
+> 📬 **Stuur me een versleuteld bericht:** zie mijn [contactpagina](../../contact/nl.md). De andere standaard voor versleutelde e-mail, met certificaten in plaats van een web of trust, is [5. S/MIME](05_smime_nl.md).
 
 ---
 

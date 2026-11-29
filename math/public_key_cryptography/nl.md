@@ -62,4 +62,4 @@ Lees eerst deel 1; deel 2 tot en met 5 kun je in elke volgorde lezen.
 - [Sleutelafleidingsfuncties](../key_derivation_function_nl.md): van een wachtwoord of een gedeeld geheim naar sleutels
 - [SSH-notities](../../Linux/ssh/ssh_keygen_nl.md) en [SSH-server beveiligen](../../Linux/ssh/ssh_server_hardening_nl.md)
 - [YubiKey onder Linux](../../Linux/yubikey/nl.md): de privésleutels uit deze serie in hardware bewaren
-- [Contact](../../contact/nl.md): mijn publieke OpenPGP-sleutel, en een hulpmiddel om een bericht aan mij in je browser te versleutelen
+- [Contact](../../contact/nl.md): hoe je me iets vertrouwelijks stuurt

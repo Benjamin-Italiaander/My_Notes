@@ -58,4 +58,4 @@ gpg --expert --edit-card
 
 ---
 
-📬 Want to send me something encrypted? My public key and an in-browser encryption tool are on my [contact page](../contact/README.md). How OpenPGP works inside: [Public-key cryptography 3 — OpenPGP](../math/public_key_cryptography/03_pgp.md).
+📬 Want to send me something encrypted? See my [contact page](../contact/README.md). How OpenPGP works inside: [Public-key cryptography 3 — OpenPGP](../math/public_key_cryptography/03_pgp.md).

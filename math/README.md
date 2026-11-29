@@ -44,4 +44,4 @@ import math; math.gcd(2773, 2491)   # 47           (a shared prime)
 
 - [SSH notes](../Linux/ssh/README.md) and [SSL/OpenSSL notes](../Linux/ssl/README.md): the commands that use this mathematics
 - [YubiKey on Linux](../Linux/yubikey/README.md): keeping private keys in hardware
-- [Contact](../contact/README.md): send me a message encrypted with my public key
+- [Contact](../contact/README.md): how to send me something confidential

@@ -59,4 +59,4 @@ Read part 1 first; parts 2 to 5 can be read in any order.
 - [Key derivation functions](../key_derivation_function_en.md): from a password or a shared secret to keys
 - [SSH notes](../../Linux/ssh/ssh_keygen.md) and [SSH server hardening](../../Linux/ssh/ssh_server_hardening.md)
 - [YubiKey on Linux](../../Linux/yubikey/README.md): keeping the private keys from this series in hardware
-- [Contact](../../contact/README.md): my OpenPGP public key, and a tool to encrypt a message to me in your browser
+- [Contact](../../contact/README.md): how to send me something confidential
