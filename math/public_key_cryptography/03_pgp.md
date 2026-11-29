@@ -212,6 +212,10 @@ gpg --list-packets <(gpg --export alice@example.com)  # the key bundle
 
 Related notes: [GnuPG](../../Linux/GnuPG/README.md) · [OpenPGP cheat sheet](../../Linux/OpenPGP_GnuPG_cheat_sheet.md) · [YubiKey with OpenPGP](../../Linux/yubikey/05_openpgp_gpg_ssh.md) · [age, a simpler alternative](../../Linux/yubikey/06_age_piv.md)
 
+> 📬 **Send me an encrypted message:** my public key, its fingerprint and a tool that encrypts a message to me right in your browser are on my [contact page](../../contact/README.md). The other standard for encrypted email, with certificates instead of a web of trust, is [5. S/MIME](05_smime.md).
+
+---
+
 ### Sources
 
 - [RFC 4880](https://www.rfc-editor.org/rfc/rfc4880) (OpenPGP), [RFC 6637](https://www.rfc-editor.org/rfc/rfc6637) (elliptic curves in OpenPGP), [RFC 9580](https://www.rfc-editor.org/rfc/rfc9580) (OpenPGP, 2024), [RFC 3394](https://www.rfc-editor.org/rfc/rfc3394) (AES key wrap).

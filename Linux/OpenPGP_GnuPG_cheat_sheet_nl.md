@@ -58,3 +58,7 @@ De YubiKey bewerken met gpg:
 ```
 gpg --expert --edit-card
 ```
+
+---
+
+📬 Wil je me iets versleuteld sturen? Mijn publieke sleutel en een versleutelhulpmiddel in je browser staan op mijn [contactpagina](../contact/nl.md). Hoe OpenPGP vanbinnen werkt: [Publieke-sleutelcryptografie 3 — OpenPGP](../math/public_key_cryptography/03_pgp_nl.md).

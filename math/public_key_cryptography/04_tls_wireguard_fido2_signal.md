@@ -11,7 +11,7 @@ math: true
 
 # 🌐 4. TLS, WireGuard, FIDO2 and Signal
 
-[← 3. OpenPGP](03_pgp.md) · [Overview](README.md)
+[← 3. OpenPGP](03_pgp.md) · [Overview](README.md) · Next: [5. S/MIME →](05_smime.md)
 
 [SSH](02_ssh.md) and [OpenPGP](03_pgp.md) use the same building blocks from [part 1](01_the_math.md), but combine them differently, because they solve different problems. Four more protocols you use every day make the differences even clearer. For each: what problem it solves, and which choice in the design follows from that.
 

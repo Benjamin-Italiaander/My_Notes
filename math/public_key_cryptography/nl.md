@@ -28,6 +28,7 @@ De meeste uitleg op internet geeft je óf de formules zonder de protocollen, óf
 | 2 | [Hoe een SSH-verbinding wordt opgebouwd](02_ssh_nl.md) | Een echte `ssh -vv`-sessie stap voor stap: onderhandeling, post-quantum sleuteluitwisseling, hostsleutel, `known_hosts`, sessiesleutels, jouw sleutel |
 | 3 | [Hoe OpenPGP versleutelt en ondertekent](03_pgp_nl.md) | Versleutelen zonder live verbinding: subsleutels, de sessiesleutel, ECDH met een wegwerpsleutel, handtekeningen, vingerafdrukken, vertrouwen |
 | 4 | [TLS, WireGuard, FIDO2 en Signal](04_tls_wireguard_fido2_signal_nl.md) | Certificaten, Diffie–Hellman zonder handtekeningen, inloggen dat niet te phishen is, en sleutels die bij elk bericht veranderen |
+| 5 | [S/MIME: e-mailversleuteling met certificaten](05_smime_nl.md) | Hoe S/MIME mail ondertekent en versleutelt, de wiskunde erin, waar je een certificaat krijgt, en het instellen in Thunderbird, Outlook, Zimbra en Evolution |
 
 ### ✏️ Oefenen en verdiepen bij deel 1
 
@@ -41,7 +42,7 @@ De meeste uitleg op internet geeft je óf de formules zonder de protocollen, óf
 | [Elliptische krommen en ECDH](01f_elliptic_curves_nl.md) | De formules afleiden, alle punten met de hand, verdubbelen-en-optellen, Curve25519, de Montgomery-ladder, Edwardskrommen |
 | [Digitale handtekeningen](01g_signatures_nl.md) | Schnorr en Fiat–Shamir, ECDSA met de hand, een sleutel terughalen uit een hergebruikte nonce, Ed25519 |
 
-Lees eerst deel 1; deel 2 tot en met 4 kun je in elke volgorde lezen.
+Lees eerst deel 1; deel 2 tot en met 5 kun je in elke volgorde lezen.
 
 ---
 
@@ -61,3 +62,4 @@ Lees eerst deel 1; deel 2 tot en met 4 kun je in elke volgorde lezen.
 - [Sleutelafleidingsfuncties](../key_derivation_function_nl.md): van een wachtwoord of een gedeeld geheim naar sleutels
 - [SSH-notities](../../Linux/ssh/ssh_keygen_nl.md) en [SSH-server beveiligen](../../Linux/ssh/ssh_server_hardening_nl.md)
 - [YubiKey onder Linux](../../Linux/yubikey/nl.md): de privésleutels uit deze serie in hardware bewaren
+- [Contact](../../contact/nl.md): mijn publieke OpenPGP-sleutel, en een hulpmiddel om een bericht aan mij in je browser te versleutelen

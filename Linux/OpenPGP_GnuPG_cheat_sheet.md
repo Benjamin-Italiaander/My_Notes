@@ -55,3 +55,7 @@ Edit the YubiKey with gpg:
 ```
 gpg --expert --edit-card
 ```
+
+---
+
+📬 Want to send me something encrypted? My public key and an in-browser encryption tool are on my [contact page](../contact/README.md). How OpenPGP works inside: [Public-key cryptography 3 — OpenPGP](../math/public_key_cryptography/03_pgp.md).

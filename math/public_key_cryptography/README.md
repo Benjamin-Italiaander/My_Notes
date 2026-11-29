@@ -25,6 +25,7 @@ Most explanations online give you either the formulas without the protocols, or 
 | 2 | [How an SSH connection is built](02_ssh.md) | A real `ssh -vv` session step by step: negotiation, post-quantum key exchange, host key, `known_hosts`, session keys, your key |
 | 3 | [How OpenPGP encrypts and signs](03_pgp.md) | Encryption without a live connection: subkeys, the session key, ECDH with a throwaway key, signatures, fingerprints, trust |
 | 4 | [TLS, WireGuard, FIDO2 and Signal](04_tls_wireguard_fido2_signal.md) | Certificates, Diffie–Hellman without signatures, phishing-proof logins, and keys that change with every message |
+| 5 | [S/MIME: email encryption with certificates](05_smime.md) | How S/MIME signs and encrypts mail, the mathematics inside, where to get a certificate, and setting it up in Thunderbird, Outlook, Zimbra and Evolution |
 
 ### ✏️ Practice and deep dives for part 1
 
@@ -38,7 +39,7 @@ Most explanations online give you either the formulas without the protocols, or 
 | [Elliptic curves and ECDH](01f_elliptic_curves.md) | Deriving the formulas, all points by hand, double-and-add, Curve25519, the Montgomery ladder, Edwards curves |
 | [Digital signatures](01g_signatures.md) | Schnorr and Fiat–Shamir, ECDSA by hand, recovering a key from a reused nonce, Ed25519 |
 
-Read part 1 first; parts 2 to 4 can be read in any order.
+Read part 1 first; parts 2 to 5 can be read in any order.
 
 ---
 
@@ -58,3 +59,4 @@ Read part 1 first; parts 2 to 4 can be read in any order.
 - [Key derivation functions](../key_derivation_function_en.md): from a password or a shared secret to keys
 - [SSH notes](../../Linux/ssh/ssh_keygen.md) and [SSH server hardening](../../Linux/ssh/ssh_server_hardening.md)
 - [YubiKey on Linux](../../Linux/yubikey/README.md): keeping the private keys from this series in hardware
+- [Contact](../../contact/README.md): my OpenPGP public key, and a tool to encrypt a message to me in your browser

@@ -14,7 +14,7 @@ original: "04_tls_wireguard_fido2_signal.md"
 
 # 🌐 4. TLS, WireGuard, FIDO2 en Signal
 
-[← 3. OpenPGP](03_pgp_nl.md) · [Overzicht](nl.md)
+[← 3. OpenPGP](03_pgp_nl.md) · [Overzicht](nl.md) · Volgende: [5. S/MIME →](05_smime_nl.md)
 
 [SSH](02_ssh_nl.md) en [OpenPGP](03_pgp_nl.md) gebruiken dezelfde bouwstenen uit [deel 1](01_the_math_nl.md), maar combineren ze anders, omdat ze verschillende problemen oplossen. Vier andere protocollen die je elke dag gebruikt maken de verschillen nog duidelijker. Per protocol: welk probleem het oplost, en welke ontwerpkeuze daaruit volgt.
 
